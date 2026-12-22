@@ -2,11 +2,9 @@
 title: "Sara Lee Foster"
 ---
 
-# Sara Lee Foster
-
 April 25, 1985 – July 26, 1985
 
-Burial place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
+Burial Place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
 
 ```mermaid
 flowchart TB
@@ -39,5 +37,5 @@ Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, fathe
 
 ## Sources
 
-- cemetery: [[records/oak-grove|Oak Grove Cemetery burial listing, Delaware, Ohio]] — [open record](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm)
+- Cemetery: [[records/oak-grove|Oak Grove Cemetery burial listing, Delaware, Ohio]] — [open record](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm)
 - [Oak Grove Cemetery burial listing](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm) — The listing gives Sara Lee Foster, born April 25, 1985, died July 26, 1985, father Steven A. Foster.

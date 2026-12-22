@@ -2,8 +2,6 @@
 title: "Stephanie"
 ---
 
-# Stephanie
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Listed as spouse of Stuart Wayne Brown; surname not given.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

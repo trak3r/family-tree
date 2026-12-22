@@ -2,8 +2,6 @@
 title: "Shirley Ann Tennancour"
 ---
 
-# Shirley Ann Tennancour
-
 b. May 19, 1956
 
 ```mermaid
@@ -51,4 +49,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

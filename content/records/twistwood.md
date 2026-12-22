@@ -2,15 +2,13 @@
 title: "Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi"
 ---
 
-# Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi
-
-Kind: cemetery
+Kind: Cemetery
 
 [Open the public record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
 
 Lists Bessie Blanche Boutwell Combest, George Franklin Combest, Helen Joyce Combest Davis, Lottie Combest Reynolds, Charles Wilson Davis, Sam Davis Reynolds, David Sam Reynolds, and Willie P. Griffin.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/bessie-blanche-boutwell|Bessie Blanche Boutwell]]
 - [[people/charles-wilson-davis|Charles Wilson Davis]]

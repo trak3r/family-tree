@@ -2,8 +2,6 @@
 title: "James Evans Davis"
 ---
 
-# James Evans Davis
-
 b. December 8, 1905
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

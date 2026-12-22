@@ -2,8 +2,6 @@
 title: "Sherri Gayle Bailey"
 ---
 
-# Sherri Gayle Bailey
-
 b. May 4, 1970
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

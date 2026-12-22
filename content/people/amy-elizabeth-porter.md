@@ -2,8 +2,6 @@
 title: "Amy Elizabeth Porter"
 ---
 
-# Amy Elizabeth Porter
-
 b. October 1, 1985
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

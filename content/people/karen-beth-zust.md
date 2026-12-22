@@ -2,8 +2,6 @@
 title: "Karen Beth Zust"
 ---
 
-# Karen Beth Zust
-
 b. February 20, 1970
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

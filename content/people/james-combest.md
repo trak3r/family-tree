@@ -2,13 +2,11 @@
 title: "James Combest"
 ---
 
-# James Combest
-
 May 22, 1839 – April 3, 1931
 
-Birth place: [[places/dallas-county-alabama|Dallas County, Alabama]]
+Birth Place: [[places/dallas-county-alabama|Dallas County, Alabama]]
 
-Burial place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
+Burial Place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
 
 Also recorded as James Madison Combest, James M Combest.
 
@@ -47,6 +45,6 @@ The chart gives only James Combest. Find a Grave names him James Madison Combest
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
 - [Find a Grave memorial](https://www.findagrave.com/memorial/24206958/james_madison-combest) — Find a Grave gives birth on May 22, 1839, in Dallas County, Alabama, death on April 3, 1931, and burial at Hickory Grove.

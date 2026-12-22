@@ -2,8 +2,6 @@
 title: "Joe Duane Foster"
 ---
 
-# Joe Duane Foster
-
 March 27, 1928 – December 17, 1993
 
 ```mermaid
@@ -47,4 +45,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

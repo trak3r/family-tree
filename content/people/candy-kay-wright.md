@@ -2,8 +2,6 @@
 title: "Candy Kay Wright"
 ---
 
-# Candy Kay Wright
-
 b. September 12, 1960
 
 ```mermaid
@@ -31,4 +29,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

@@ -2,11 +2,9 @@
 title: "Charles Wilson Davis"
 ---
 
-# Charles Wilson Davis
-
 October 19, 1923 – September 4, 1991
 
-Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB
@@ -49,6 +47,6 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
 - [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists Charles Wilson Davis, died September 4, 1991. It gives his birth as September 19, 1923; the tree uses October 19, 1923.

@@ -2,8 +2,6 @@
 title: "Mischell Gean Bailey"
 ---
 
-# Mischell Gean Bailey
-
 b. November 18, 1968
 
 ```mermaid
@@ -43,4 +41,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

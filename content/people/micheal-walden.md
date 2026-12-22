@@ -2,8 +2,6 @@
 title: "Micheal Walden"
 ---
 
-# Micheal Walden
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Chart gives November 13 with no year.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

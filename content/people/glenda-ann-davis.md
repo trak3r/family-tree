@@ -2,8 +2,6 @@
 title: "Glenda Ann Davis"
 ---
 
-# Glenda Ann Davis
-
 b. July 14, 1951
 
 ```mermaid
@@ -47,4 +45,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

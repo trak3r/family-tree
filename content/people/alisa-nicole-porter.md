@@ -2,8 +2,6 @@
 title: "Alisa Nicole Porter"
 ---
 
-# Alisa Nicole Porter
-
 b. June 18, 1983
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

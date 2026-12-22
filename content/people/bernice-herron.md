@@ -2,8 +2,6 @@
 title: "Bernice Herron"
 ---
 
-# Bernice Herron
-
 November 25, 1915 – November 1968
 
 ```mermaid
@@ -48,4 +46,4 @@ Day of death is hard to read; chart shows 11/?/68.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

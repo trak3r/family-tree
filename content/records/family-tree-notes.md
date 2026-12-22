@@ -2,13 +2,11 @@
 title: "Family-tree placement notes"
 ---
 
-# Family-tree placement notes
-
-Kind: notes
+Kind: Notes
 
 Corroborates Thomas Davis with Joy Robertson and Eva Davis, parents Larry Davis and Marie Brown, grandparents Jack Davis, Bess Combest, Max Brown, and Rita Brown, and great-grandfather George Combest.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/bessie-mae-combest|Bessie Mae Combest]]
 - [[people/eva-renee-davis|Eva Renee Davis]]

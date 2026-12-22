@@ -2,8 +2,6 @@
 title: "Mary Elizabeth Flavin"
 ---
 
-# Mary Elizabeth Flavin
-
 1877 – 1962
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- Compiled Tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]

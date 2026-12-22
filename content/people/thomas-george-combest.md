@@ -2,8 +2,6 @@
 title: "Thomas George Combest"
 ---
 
-# Thomas George Combest
-
 b. May 28, 1951
 
 ```mermaid
@@ -60,5 +58,5 @@ Drawn three times on the chart, once with Charlene and twice with Sherry Gail An
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)

@@ -2,8 +2,6 @@
 title: "Rita Ann Stack Brown"
 ---
 
-# Rita Ann Stack Brown
-
 1922 – 2011
 
 Also recorded as Rita Brown.
@@ -49,5 +47,5 @@ flowchart TB
 
 ## Sources
 
-- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
-- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- Compiled Tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- Notes: [[records/family-tree-notes|Family-tree placement notes]]

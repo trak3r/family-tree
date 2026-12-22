@@ -2,8 +2,6 @@
 title: "Eva Renee Davis"
 ---
 
-# Eva Renee Davis
-
 b. May 30, 1998
 
 Also recorded as Eva Davis.
@@ -39,5 +37,5 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Notes: [[records/family-tree-notes|Family-tree placement notes]]

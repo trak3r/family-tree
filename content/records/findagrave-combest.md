@@ -2,13 +2,11 @@
 title: "Find a Grave memorials for the Combest family"
 ---
 
-# Find a Grave memorials for the Combest family
-
-Kind: memorial
+Kind: Memorial
 
 Checked December 22, 2026. Includes Lewis L. Combest, Frances M. Norris Combest, Carolyn Lewis Combest Bailey, George Franklin Combest, Bessie Blanche Boutwell Combest, Helen Joyce Combest Davis, and Hazel M. Combest Porter.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/bessie-blanche-boutwell|Bessie Blanche Boutwell]]
 - [[people/carolyn-lewis-combest|Carolyn Lewis Combest]]

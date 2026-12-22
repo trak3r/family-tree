@@ -2,8 +2,6 @@
 title: "Chris David Reynolds"
 ---
 
-# Chris David Reynolds
-
 b. May 3, 1965
 
 ```mermaid
@@ -47,4 +45,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

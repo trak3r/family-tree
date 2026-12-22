@@ -1,6 +1,6 @@
 extends: default
 configuration:
-  pageTitle: Davis family tree
+  pageTitle: Davis Family Tree
   baseUrl: trak3r.github.io/family-tree
   ignorePatterns:
     - private

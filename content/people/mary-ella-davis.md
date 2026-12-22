@@ -2,8 +2,6 @@
 title: "Mary Ella Davis"
 ---
 
-# Mary Ella Davis
-
 b. September 15, 1928
 
 ```mermaid
@@ -57,4 +55,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

@@ -2,8 +2,6 @@
 title: "Joy Amber Robertson"
 ---
 
-# Joy Amber Robertson
-
 b. February 8, 1972
 
 Also recorded as Joy Robertson.
@@ -39,6 +37,6 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
-- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Notes: [[records/family-tree-notes|Family-tree placement notes]]

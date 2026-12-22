@@ -2,8 +2,6 @@
 title: "Billie Faye Combest"
 ---
 
-# Billie Faye Combest
-
 b. April 8, 1941
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

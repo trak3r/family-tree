@@ -2,8 +2,6 @@
 title: "Robert Davis"
 ---
 
-# Robert Davis
-
 b. August 25, 1950
 
 ```mermaid
@@ -37,5 +35,5 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

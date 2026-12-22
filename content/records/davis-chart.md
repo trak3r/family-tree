@@ -2,15 +2,13 @@
 title: "Handwritten Davis pedigree"
 ---
 
-# Handwritten Davis pedigree
-
-Kind: chart
+Kind: Chart
 
 Family document. The photograph is not published.
 
 Handwritten pedigree on graph paper, photographed August 29, 2021.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/barbara-ann-davis|Barbara Ann Davis]]
 - [[people/bernice-herron|Bernice Herron]]

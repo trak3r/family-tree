@@ -2,13 +2,11 @@
 title: "Carolyn Lewis Combest"
 ---
 
-# Carolyn Lewis Combest
-
 June 22, 1943 – August 11, 2003
 
-Birth place: [[places/dixons-mills|Dixons Mills, Alabama]]
+Birth Place: [[places/dixons-mills|Dixons Mills, Alabama]]
 
-Burial place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
+Burial Place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
 
 Also recorded as Carolyn Combest Bailey, Carolyn Lewis Combest Bailey.
 
@@ -65,7 +63,7 @@ Democrat-Reporter and Find a Grave give August 11, 2003, in Gulfport. A Sun Hera
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
-- obituary: [[records/democrat-reporter-2003|Democrat-Reporter, August 21, 2003, Carolyn Lewis Combest Bailey obituary]] — [open record](https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- Obituary: [[records/democrat-reporter-2003|Democrat-Reporter, August 21, 2003, Carolyn Lewis Combest Bailey obituary]] — [open record](https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php)
 - [Democrat-Reporter obituary, August 21, 2003](https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php) — The published obituary is the 2003 Democrat-Reporter notice already cited for her death.

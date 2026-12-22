@@ -2,8 +2,6 @@
 title: "John Thomas Davis"
 ---
 
-# John Thomas Davis
-
 b. December 21, 1894
 
 ```mermaid
@@ -51,4 +49,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

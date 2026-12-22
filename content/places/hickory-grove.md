@@ -2,9 +2,7 @@
 title: "Hickory Grove, Jasper County, Mississippi"
 ---
 
-# Hickory Grove, Jasper County, Mississippi
-
-## Buried here
+## Buried Here
 
 - [[people/demarius-lewis|Demarius Lewis]]
 - [[people/james-combest|James Combest]]

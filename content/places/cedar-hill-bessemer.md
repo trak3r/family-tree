@@ -2,8 +2,6 @@
 title: "Cedar Hill Cemetery, Bessemer, Alabama"
 ---
 
-# Cedar Hill Cemetery, Bessemer, Alabama
-
-## Buried here
+## Buried Here
 
 - [[people/hazel-mary-combest|Hazel Mary Combest]]

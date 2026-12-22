@@ -2,8 +2,6 @@
 title: "Steven Addison Foster II"
 ---
 
-# Steven Addison Foster II
-
 b. December 14, 1978
 
 ```mermaid
@@ -37,4 +35,4 @@ Born after Steven’s 1975 marriage to Dessie C. Howard and before his 1982 marr
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

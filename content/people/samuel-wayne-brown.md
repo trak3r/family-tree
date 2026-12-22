@@ -2,8 +2,6 @@
 title: "Samuel Wayne Brown Brown"
 ---
 
-# Samuel Wayne Brown Brown
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Chart repeats Brown in the name.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

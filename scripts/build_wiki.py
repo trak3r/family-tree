@@ -59,6 +59,12 @@ def yaml_quote(value: str) -> str:
     return json.dumps(value, ensure_ascii=False)
 
 
+def kind_label(kind: str | None) -> str:
+    if not kind:
+        return ""
+    return " ".join(word.capitalize() for word in kind.split())
+
+
 def wiki_link(person: dict) -> str:
     return f"[[people/{person['id']}|{person['name']}]]"
 
@@ -246,7 +252,7 @@ def source_lines(person: dict, sources: dict[str, dict]) -> list[str]:
             lines.append(f"- {source_id}")
             continue
         title = source["title"]
-        kind = source.get("kind")
+        kind = kind_label(source.get("kind"))
         label = f"{kind}: " if kind else ""
         line = f"- {label}[[records/{source_id}|{title}]]"
         if source.get("url"):
@@ -280,8 +286,6 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
         f"title: {yaml_quote(title)}",
         "---",
         "",
-        f"# {person['name']}",
-        "",
     ]
 
     span = lifespan(person)
@@ -290,11 +294,11 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
     birth = place_link(person.get("birthPlaceId"), person.get("birthPlace"), places)
     if birth:
         lines.append("")
-        lines.append(f"Birth place: {birth}")
+        lines.append(f"Birth Place: {birth}")
     burial = place_link(person.get("burialPlaceId"), person.get("burialPlace"), places)
     if burial:
         lines.append("")
-        lines.append(f"Burial place: {burial}")
+        lines.append(f"Burial Place: {burial}")
     if person.get("aka"):
         lines.append("")
         lines.append("Also recorded as " + ", ".join(person["aka"]) + ".")
@@ -349,20 +353,19 @@ def home_page(data: dict, people: dict[str, dict]) -> str:
         f"title: {yaml_quote(data['meta']['title'])}",
         "---",
         "",
-        f"# {data['meta']['title']}",
-        "",
         "This wiki is a navigable family tree. Each person has a page with dates, parents, spouses, children, and sources.",
         "",
         f"Start with {wiki_link(home)}.",
         "",
-        "Browse [[people/|all people]], [[places/|places]], and [[sources|sources]], or use search and the graph to move between relatives.",
-        "",
-        "## Open questions",
+        "Browse [[people/|People]], [[places/|Places]], and [[sources|Sources]], or use search and the graph to move between relatives.",
         "",
     ]
-    for question in data.get("openQuestions", []):
-        lines.append(f"- {question}")
-    lines.append("")
+    questions = data.get("openQuestions") or []
+    if questions:
+        lines.extend(["## Open Questions", ""])
+        for question in questions:
+            lines.append(f"- {question}")
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -371,8 +374,6 @@ def people_index(data: dict, name_counts: Counter) -> str:
         "---",
         'title: "People"',
         "---",
-        "",
-        "# People",
         "",
     ]
     for person in sorted(data["people"], key=lambda item: (item["name"].lower(), item["id"])):
@@ -390,14 +391,12 @@ def sources_page(data: dict) -> str:
         'title: "Sources"',
         "---",
         "",
-        "# Sources",
-        "",
         "These notes identify the documents and later checks used for the tree. The original photographs are not published here.",
         "",
     ]
     for source in data["sources"]:
         title = source["title"]
-        kind = source.get("kind")
+        kind = kind_label(source.get("kind"))
         heading = f"[[records/{source['id']}|{title}]]"
         if kind:
             heading = f"{kind}: {heading}"
@@ -432,11 +431,9 @@ def record_page(source: dict, people: list[dict], name_counts: Counter) -> str:
         f"title: {yaml_quote(source['title'])}",
         "---",
         "",
-        f"# {source['title']}",
-        "",
     ]
     if source.get("kind"):
-        lines.append(f"Kind: {source['kind']}")
+        lines.append(f"Kind: {kind_label(source['kind'])}")
         lines.append("")
     if source.get("url"):
         lines.append(f"[Open the public record]({source['url']})")
@@ -447,7 +444,7 @@ def record_page(source: dict, people: list[dict], name_counts: Counter) -> str:
     if source.get("notes"):
         lines.append(source["notes"])
         lines.append("")
-    lines.extend(["## People who cite this record", ""])
+    lines.extend(["## People Who Cite This Record", ""])
     cited = cited_by(source, people)
     if not cited:
         lines.append("None recorded.")
@@ -470,8 +467,6 @@ def places_index(data: dict) -> str:
         'title: "Places"',
         "---",
         "",
-        "# Places",
-        "",
         "These are birthplaces and burial places already named by a source. A country or county marker is the center of that area, not a street address. People with no recorded place are left off the map.",
         "",
         '<iframe class="place-map" src="../static/places-map.html" title="Map of recorded birthplaces and cemeteries"></iframe>',
@@ -490,8 +485,6 @@ def place_page(place: dict, people: list[dict], name_counts: Counter) -> str:
         f"title: {yaml_quote(place['name'])}",
         "---",
         "",
-        f"# {place['name']}",
-        "",
     ]
     if place.get("notes"):
         lines.append(place["notes"])
@@ -500,18 +493,35 @@ def place_page(place: dict, people: list[dict], name_counts: Counter) -> str:
         lines.append("The map marker is the center of this area. The source does not name a smaller place.")
         lines.append("")
     if born:
-        lines.extend(["## Born here", ""])
+        lines.extend(["## Born Here", ""])
         for person in sorted(born, key=lambda item: item["name"].lower()):
             lines.append(f"- [[people/{person['id']}|{page_title(person, name_counts)}]]")
         lines.append("")
     if buried:
-        lines.extend(["## Buried here", ""])
+        lines.extend(["## Buried Here", ""])
         for person in sorted(buried, key=lambda item: item["name"].lower()):
             lines.append(f"- [[people/{person['id']}|{page_title(person, name_counts)}]]")
         lines.append("")
     if not born and not buried:
         lines.append("No person is attached to this place yet.")
         lines.append("")
+    return "\n".join(lines)
+
+
+def records_index(data: dict) -> str:
+    lines = [
+        "---",
+        'title: "Records"',
+        "---",
+        "",
+        "Each source has its own page. Private family documents are named here, and their photographs are not published.",
+        "",
+    ]
+    for source in data["sources"]:
+        kind = kind_label(source.get("kind"))
+        prefix = f"{kind}: " if kind else ""
+        lines.append(f"- {prefix}[[records/{source['id']}|{source['title']}]]")
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -579,6 +589,7 @@ def main() -> None:
     (CONTENT / "sources.md").write_text(sources_page(data))
     (PEOPLE_DIR / "index.md").write_text(people_index(data, name_counts))
     (PLACES_DIR / "index.md").write_text(places_index(data))
+    (RECORDS_DIR / "index.md").write_text(records_index(data))
 
     for person in data["people"]:
         (PEOPLE_DIR / f"{person['id']}.md").write_text(person_page(person, data, people, name_counts))

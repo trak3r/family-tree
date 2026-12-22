@@ -2,8 +2,6 @@
 title: "Pamela Joy Woodley"
 ---
 
-# Pamela Joy Woodley
-
 b. October 5, 1957
 
 ```mermaid
@@ -59,4 +57,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

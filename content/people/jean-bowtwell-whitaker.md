@@ -2,8 +2,6 @@
 title: "Jean Bowtwell Whitaker"
 ---
 
-# Jean Bowtwell Whitaker
-
 b. January 25, 1950
 
 ```mermaid
@@ -31,4 +29,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

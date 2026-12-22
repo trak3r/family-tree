@@ -2,11 +2,9 @@
 title: "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi"
 ---
 
-# Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
-
 The Rosehill Twistwood transcription places the cemetery south of Rose Hill.
 
-## Buried here
+## Buried Here
 
 - [[people/bessie-blanche-boutwell|Bessie Blanche Boutwell]]
 - [[people/charles-wilson-davis|Charles Wilson Davis]]

@@ -2,8 +2,6 @@
 title: "James Alan Zust"
 ---
 
-# James Alan Zust
-
 b. March 13, 1945
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

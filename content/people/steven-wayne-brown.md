@@ -2,8 +2,6 @@
 title: "Steven Wayne Brown"
 ---
 
-# Steven Wayne Brown
-
 b. June 19, 1968
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

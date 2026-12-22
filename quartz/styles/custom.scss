@@ -54,11 +54,14 @@ h3,
   color: var(--dark);
 }
 
-article h1.article-title,
-.center > h1:first-of-type {
+h1.article-title {
   border-bottom: 1px solid var(--paper-rule);
   padding-bottom: 0.35rem;
   margin-bottom: 0.8rem;
+}
+
+.markdown-preview-view > .el-h1:first-child {
+  display: none;
 }
 
 article a {

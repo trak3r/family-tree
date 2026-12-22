@@ -2,8 +2,6 @@
 title: "Dennis Lamar Porter"
 ---
 
-# Dennis Lamar Porter
-
 b. January 13, 1953
 
 ```mermaid
@@ -69,4 +67,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

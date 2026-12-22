@@ -2,8 +2,6 @@
 title: "Nicholas"
 ---
 
-# Nicholas
-
 Dates not recorded.
 
 ```mermaid
@@ -37,4 +35,4 @@ Listed as child of Mischell Gean Bailey; surname not given.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

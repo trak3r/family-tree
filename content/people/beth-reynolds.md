@@ -2,8 +2,6 @@
 title: "Beth Reynolds"
 ---
 
-# Beth Reynolds
-
 b. February 2, 1940
 
 ```mermaid
@@ -51,4 +49,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

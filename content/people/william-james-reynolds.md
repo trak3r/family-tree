@@ -2,8 +2,6 @@
 title: "William James Reynolds"
 ---
 
-# William James Reynolds
-
 b. June 24, 1935
 
 ```mermaid
@@ -51,4 +49,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

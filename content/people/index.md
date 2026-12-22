@@ -2,8 +2,6 @@
 title: "People"
 ---
 
-# People
-
 - [[people/alisa-nicole-porter|Alisa Nicole Porter]] — b. June 18, 1983
 - [[people/amy-elizabeth-porter|Amy Elizabeth Porter]] — b. October 1, 1985
 - [[people/andrew-jackson-brown|Andrew Jackson Brown]] — 1855 – 1922

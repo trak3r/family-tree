@@ -2,8 +2,6 @@
 title: "Charlene"
 ---
 
-# Charlene
-
 Dates not recorded.
 
 ```mermaid
@@ -36,5 +34,5 @@ Listed as a spouse of Thomas George Combest; surname not given on the chart. Cry
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)

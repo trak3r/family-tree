@@ -2,11 +2,9 @@
 title: "Lewis Lafayette Combest"
 ---
 
-# Lewis Lafayette Combest
-
 February 13, 1918 – March 25, 2001
 
-Burial place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
+Burial Place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
 
 Also recorded as Lewis L. Combest, Lewis Combest.
 
@@ -59,6 +57,6 @@ Handwritten mar 2001 beside the chart name. Find a Grave gives March 25, 2001, a
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
 - [Find a Grave memorial](https://www.findagrave.com/memorial/42806104/lewis_l-combest) — Find a Grave gives birth on February 13, 1918, death on March 25, 2001, and burial at Dunning Cemetery.

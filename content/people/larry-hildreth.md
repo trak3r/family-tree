@@ -2,8 +2,6 @@
 title: "Larry Hildreth"
 ---
 
-# Larry Hildreth
-
 b. August 26, 1952
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

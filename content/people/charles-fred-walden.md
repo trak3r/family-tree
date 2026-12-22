@@ -2,8 +2,6 @@
 title: "Charles Fred Walden"
 ---
 
-# Charles Fred Walden
-
 b. September 29, 1954
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

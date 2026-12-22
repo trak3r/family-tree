@@ -2,11 +2,9 @@
 title: "Harriet Schimmel"
 ---
 
-# Harriet Schimmel
-
 October 8, 1878 – November 15, 1953
 
-Birth place: [[places/germany|Germany]]
+Birth Place: [[places/germany|Germany]]
 
 ```mermaid
 flowchart TB
@@ -49,5 +47,5 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
-- notes: [[records/ancestry-notes|Ancestry notes for the Davis and Schimmel lines]]
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Notes: [[records/ancestry-notes|Ancestry notes for the Davis and Schimmel lines]]

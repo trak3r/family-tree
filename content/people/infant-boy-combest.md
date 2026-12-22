@@ -2,8 +2,6 @@
 title: "Infant boy Combest"
 ---
 
-# Infant boy Combest
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Drawn on its own line directly under Hazel Mary Combest, at the same indent as G
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

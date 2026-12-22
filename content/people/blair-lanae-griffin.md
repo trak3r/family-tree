@@ -2,8 +2,6 @@
 title: "Blair LaNae Griffin"
 ---
 
-# Blair LaNae Griffin
-
 b. August 24, 1985
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

@@ -2,11 +2,9 @@
 title: "Helen Joyce Combest"
 ---
 
-# Helen Joyce Combest
-
 November 2, 1928 – July 9, 2005
 
-Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB
@@ -63,8 +61,8 @@ Twin of Hazel Mary Combest. The tree uses July 9, 2005, from Twistwood, Find a G
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
-- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- Cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
 - [Find a Grave memorial](https://www.findagrave.com/memorial/27941529/helen_joyce-davis) — Find a Grave gives birth on November 2, 1928, death on July 9, 2005, and burial at Rose Hill Cemetery.
 - [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists Helen Joyce Combest Davis, born November 2, 1928, died July 9, 2005.

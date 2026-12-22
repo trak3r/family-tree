@@ -2,8 +2,6 @@
 title: "Sherry Gail Anderson"
 ---
 
-# Sherry Gail Anderson
-
 b. October 13, 1951
 
 Also recorded as Gail Keele, Sherry Gail Anderson.
@@ -50,5 +48,5 @@ One line on the chart says October 13, 1952; other lines say 1951.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)

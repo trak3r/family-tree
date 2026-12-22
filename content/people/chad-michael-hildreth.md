@@ -2,8 +2,6 @@
 title: "Chad Michael Hildreth"
 ---
 
-# Chad Michael Hildreth
-
 b. November 24, 1976
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

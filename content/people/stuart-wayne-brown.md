@@ -2,8 +2,6 @@
 title: "Stuart Wayne Brown"
 ---
 
-# Stuart Wayne Brown
-
 b. August 24, 1971
 
 ```mermaid
@@ -47,4 +45,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

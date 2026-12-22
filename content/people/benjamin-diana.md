@@ -2,8 +2,6 @@
 title: "Benjamin"
 ---
 
-# Benjamin
-
 Dates not recorded.
 
 ```mermaid
@@ -37,4 +35,4 @@ Listed as child of Diana Lynn Reynolds; surname not given.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

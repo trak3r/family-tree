@@ -2,8 +2,6 @@
 title: "Charles Micheal Davis"
 ---
 
-# Charles Micheal Davis
-
 b. September 19, 1949
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

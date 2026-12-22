@@ -2,8 +2,6 @@
 title: "Charles Joseph Tennancour"
 ---
 
-# Charles Joseph Tennancour
-
 August 15, 1923 – December 29, 1983
 
 ```mermaid
@@ -44,4 +42,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

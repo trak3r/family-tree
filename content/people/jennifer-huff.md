@@ -2,8 +2,6 @@
 title: "Jennifer Huff"
 ---
 
-# Jennifer Huff
-
 Dates not recorded.
 
 Also recorded as Jennifer L. Huff.
@@ -38,5 +36,5 @@ The handwritten pedigree names her Jennifer Huff. The Ohio marriage index record
 
 ## Sources
 
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
-- index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)

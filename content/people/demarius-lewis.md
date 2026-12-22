@@ -2,13 +2,11 @@
 title: "Demarius Lewis"
 ---
 
-# Demarius Lewis
-
 November 9, 1845 – April 18, 1915
 
-Birth place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
+Birth Place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
 
-Burial place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
+Burial Place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
 
 Also recorded as Damaris Lewis Combest, Demarius Lewis.
 
@@ -47,6 +45,6 @@ The chart spells the name Demarius Lewis. Find a Grave lists Damaris Lewis Combe
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
 - [Find a Grave memorial](https://www.findagrave.com/memorial/24206915/damaris-combest) — Find a Grave lists Damaris Lewis Combest, born November 9, 1845, died April 18, 1915, buried at Hickory Grove.

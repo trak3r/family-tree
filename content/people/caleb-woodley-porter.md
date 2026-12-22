@@ -2,8 +2,6 @@
 title: "Caleb Woodley Porter"
 ---
 
-# Caleb Woodley Porter
-
 b. July 22, 1990
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

@@ -2,8 +2,6 @@
 title: "Sandra Lee Tennancour"
 ---
 
-# Sandra Lee Tennancour
-
 b. May 4, 1954
 
 ```mermaid
@@ -47,4 +45,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

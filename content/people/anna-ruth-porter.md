@@ -2,8 +2,6 @@
 title: "Anna Ruth Porter"
 ---
 
-# Anna Ruth Porter
-
 b. November 27, 1994
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

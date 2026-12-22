@@ -2,8 +2,6 @@
 title: "Larry Davis"
 ---
 
-# Larry Davis
-
 b. August 1, 1946
 
 ```mermaid
@@ -47,7 +45,7 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
-- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
-- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Compiled Tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- Notes: [[records/family-tree-notes|Family-tree placement notes]]

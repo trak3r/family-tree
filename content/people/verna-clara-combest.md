@@ -2,8 +2,6 @@
 title: "Verna Clara Combest"
 ---
 
-# Verna Clara Combest
-
 October 27, 1921 – August 27, 1992
 
 ```mermaid
@@ -54,4 +52,4 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

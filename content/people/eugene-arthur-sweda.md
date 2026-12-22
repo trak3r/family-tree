@@ -2,8 +2,6 @@
 title: "Eugene Arthur Sweda"
 ---
 
-# Eugene Arthur Sweda
-
 December 22, 1928 – December 13, 1993
 
 ```mermaid
@@ -31,4 +29,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

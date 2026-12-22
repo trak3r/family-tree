@@ -2,8 +2,6 @@
 title: "Mark Allen Nixon"
 ---
 
-# Mark Allen Nixon
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Listed under Glenda Ann Davis and Douglas Smith Martin; surname differs from bot
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

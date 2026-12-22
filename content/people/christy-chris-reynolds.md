@@ -2,8 +2,6 @@
 title: "Christy (christy-chris-reynolds)"
 ---
 
-# Christy
-
 Dates not recorded.
 
 ```mermaid
@@ -41,4 +39,4 @@ Listed as spouse of Chris David Reynolds; surname not given.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

@@ -2,13 +2,11 @@
 title: "Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014"
 ---
 
-# Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014
-
-Kind: obituary
+Kind: Obituary
 
 [Open the public record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/charlene-combest|Charlene]]
 - [[people/crystal-combest|Crystal Combest]]

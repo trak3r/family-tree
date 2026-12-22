@@ -2,8 +2,6 @@
 title: "Bessie Mae Combest"
 ---
 
-# Bessie Mae Combest
-
 b. May 11, 1926
 
 Also recorded as Bess Combest.
@@ -74,6 +72,6 @@ flowchart TB
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
-- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Notes: [[records/family-tree-notes|Family-tree placement notes]]

@@ -2,8 +2,6 @@
 title: "Robert J. Brown Jr."
 ---
 
-# Robert J. Brown Jr.
-
 Dates not recorded.
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- Compiled Tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]

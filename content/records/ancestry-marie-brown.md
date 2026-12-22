@@ -2,13 +2,11 @@
 title: "Ancestry.com Marie Brown family tree, page 1 of 2"
 ---
 
-# Ancestry.com Marie Brown family tree, page 1 of 2
-
-Kind: compiled tree
+Kind: Compiled Tree
 
 Printed February 17, 2012. Page 2 was not available.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/andrew-jackson-brown|Andrew Jackson Brown]]
 - [[people/augustus-w-steitz|Augustus W. Steitz]]

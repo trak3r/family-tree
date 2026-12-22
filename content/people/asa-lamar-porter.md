@@ -2,8 +2,6 @@
 title: "Asa Lamar Porter"
 ---
 
-# Asa Lamar Porter
-
 b. July 21, 1992
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

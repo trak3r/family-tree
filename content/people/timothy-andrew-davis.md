@@ -2,8 +2,6 @@
 title: "Timothy Andrew Davis"
 ---
 
-# Timothy Andrew Davis
-
 b. January 3, 1957
 
 ```mermaid
@@ -44,5 +42,5 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
-- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

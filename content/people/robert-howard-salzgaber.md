@@ -2,8 +2,6 @@
 title: "Robert Howard Salzgaber"
 ---
 
-# Robert Howard Salzgaber
-
 December 8, 1918 – October 1978
 
 ```mermaid
@@ -41,4 +39,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

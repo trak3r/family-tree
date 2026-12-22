@@ -2,8 +2,6 @@
 title: "Dixons Mills, Alabama"
 ---
 
-# Dixons Mills, Alabama
-
-## Born here
+## Born Here
 
 - [[people/carolyn-lewis-combest|Carolyn Lewis Combest]]

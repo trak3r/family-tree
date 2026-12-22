@@ -2,8 +2,6 @@
 title: "Crystal Ann Callahan"
 ---
 
-# Crystal Ann Callahan
-
 Dates not recorded.
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

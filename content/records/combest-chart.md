@@ -2,15 +2,13 @@
 title: "Combes / Combest descendant chart"
 ---
 
-# Combes / Combest descendant chart
-
-Kind: chart
+Kind: Chart
 
 Family document. The photograph is not published.
 
 Printed descendant chart photographed August 29, 2021.
 
-## People who cite this record
+## People Who Cite This Record
 
 - [[people/alisa-nicole-porter|Alisa Nicole Porter]]
 - [[people/amy-elizabeth-porter|Amy Elizabeth Porter]]

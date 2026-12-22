@@ -2,8 +2,6 @@
 title: "Gregory Allen Herrin"
 ---
 
-# Gregory Allen Herrin
-
 b. June 8, 1966
 
 ```mermaid
@@ -37,4 +35,4 @@ None recorded.
 
 ## Sources
 
-- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

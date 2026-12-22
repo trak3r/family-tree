@@ -2,9 +2,7 @@
 title: "Dunning Cemetery, Marengo County, Alabama"
 ---
 
-# Dunning Cemetery, Marengo County, Alabama
-
-## Buried here
+## Buried Here
 
 - [[people/carolyn-lewis-combest|Carolyn Lewis Combest]]
 - [[people/frances-myrl-norris|Frances Myrl Norris]]

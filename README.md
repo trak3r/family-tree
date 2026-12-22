@@ -56,4 +56,4 @@ python3 scripts/build_wiki.py
 
 ## Sources
 
-Readable notes from the family documents are in `sources/transcriptions.md`. Uncertain readings are listed in `data/family.json` under `openQuestions`.
+Readable notes from the family documents are in `sources/transcriptions.md`. Person pages keep chart placements that a public record has not confirmed.

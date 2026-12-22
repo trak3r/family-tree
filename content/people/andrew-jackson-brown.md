@@ -2,8 +2,6 @@
 title: "Andrew Jackson Brown"
 ---
 
-# Andrew Jackson Brown
-
 1855 – 1922
 
 ```mermaid
@@ -47,4 +45,4 @@ flowchart TB
 
 ## Sources
 
-- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- Compiled Tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
