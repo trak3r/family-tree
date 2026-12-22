@@ -18,19 +18,21 @@ They do not include:
 
 ## View the wiki locally
 
+This repository holds the wiki content and design files. The preview script clones Quartz into `.quartz/` on the first run.
+
 Generate the person pages:
 
 ```bash
 python3 scripts/build_wiki.py
 ```
 
-From a Quartz 5 checkout, copy this repository’s `content/` folder, `quartz.config.yaml`, `quartz/styles/custom.scss`, and `quartz/static/` into that checkout, then build and serve:
+Preview the wiki:
 
 ```bash
-npx quartz build --serve
+./scripts/serve_wiki.sh
 ```
 
-Then open [http://localhost:8080](http://localhost:8080).
+Then open the URL the command prints. The first run installs Quartz and its plugins, so it needs network access.
 
 The original local viewer is still in this repository. Serve the folder so the browser can load `data/family.json`:
 
