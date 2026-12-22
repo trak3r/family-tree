@@ -6,6 +6,8 @@ title: "David Sam Reynolds"
 
 May 20, 1947 – May 20, 1947
 
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+
 ```mermaid
 flowchart TB
   subgraph parents["Parents"]
@@ -37,4 +39,6 @@ None recorded.
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists David Sam Reynolds, born and died May 20, 1947.

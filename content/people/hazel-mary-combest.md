@@ -6,6 +6,10 @@ title: "Hazel Mary Combest"
 
 November 2, 1928 – October 10, 2018
 
+Birth place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
+
+Burial place: [[places/cedar-hill-bessemer|Cedar Hill Cemetery, Bessemer, Alabama]]
+
 ```mermaid
 flowchart TB
   subgraph parents["Parents"]
@@ -55,5 +59,6 @@ Twin of Helen Joyce Combest. Find a Grave and the memorial obituary give October
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Find a Grave memorials for the Combest family
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- [Find a Grave memorial](https://www.findagrave.com/memorial/193989547/hazel_m-porter) — Find a Grave gives birth on November 2, 1928, death on October 10, 2018, and burial at Cedar Hill Cemetery in Bessemer.

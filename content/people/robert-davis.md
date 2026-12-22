@@ -37,5 +37,5 @@ None recorded.
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Handwritten Davis pedigree
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

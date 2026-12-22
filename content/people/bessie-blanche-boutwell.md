@@ -6,6 +6,8 @@ title: "Bessie Blanche Boutwell"
 
 November 9, 1889 – September 20, 1986
 
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+
 ```mermaid
 flowchart TB
   subgraph home[" "]
@@ -69,6 +71,8 @@ The chart cuts the death year off after 198. The Twistwood transcription and Fin
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Find a Grave memorials for the Combest family
-- [Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- [Find a Grave memorial](https://www.findagrave.com/memorial/27919435/bessie_blanche-combest) — Find a Grave gives birth on November 9, 1889, death on September 20, 1986, and burial at Rose Hill Cemetery.
+- [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists Bessie Blanche Boutwell Combest, born November 9, 1889, died September 20, 1986.

@@ -8,7 +8,7 @@ This wiki is a navigable family tree. Each person has a page with dates, parents
 
 Start with [[people/thomas-edward-davis|Thomas Edward Davis]].
 
-Browse [[people/|all people]], or use search and the graph to move between relatives.
+Browse [[people/|all people]], [[places/|places]], and [[sources|sources]], or use search and the graph to move between relatives.
 
 ## Open questions
 

@@ -43,5 +43,6 @@ Chart gives no dates. Obituary gives November 27, 1974 to June 4, 2014, and name
 
 ## Sources
 
-- Combes / Combest descendant chart
-- [Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- [Chancellor Funeral Home obituary, 2014](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn) — The funeral-home obituary is the 2014 notice already cited for Crystal Combest Cliburn.

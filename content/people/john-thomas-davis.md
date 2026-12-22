@@ -51,4 +51,4 @@ flowchart TB
 
 ## Sources
 
-- Handwritten Davis pedigree
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

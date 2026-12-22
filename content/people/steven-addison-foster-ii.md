@@ -37,4 +37,4 @@ Born after Steven’s 1975 marriage to Dessie C. Howard and before his 1982 marr
 
 ## Sources
 
-- Handwritten Davis pedigree
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

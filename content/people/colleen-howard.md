@@ -44,6 +44,7 @@ The handwritten pedigree names her Colleen Howard. The Ohio marriage index recor
 
 ## Sources
 
-- Handwritten Davis pedigree
-- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
-- [Alma Howard obituary, Delaware Gazette, March 2014](https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095)
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)
+- obituary: [[records/alma-howard-obit|Alma Howard obituary, Delaware Gazette, March 2014]] — [open record](https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095)
+- [Alma Howard obituary, Delaware Gazette, March 2014](https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095) — The obituary names Alma Howard's daughter Dessie Colleen.

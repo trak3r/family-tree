@@ -41,4 +41,4 @@ Chart gives November 13 with no year.
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

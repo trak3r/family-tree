@@ -69,4 +69,4 @@ flowchart TB
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

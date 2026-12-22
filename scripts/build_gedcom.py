@@ -106,6 +106,9 @@ def main() -> None:
                 lines.append(f"2 DATE {date}")
             if person.get("deathNote"):
                 lines.append(f"2 NOTE {esc(person['deathNote'])}")
+        if person.get("burialPlace"):
+            lines.append("1 BURI")
+            lines.append(f"2 PLAC {esc(person['burialPlace'])}")
         for note_key in ("notes",):
             if person.get(note_key):
                 lines.append(f"1 NOTE {esc(person[note_key])}")

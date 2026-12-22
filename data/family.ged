@@ -10,8 +10,11 @@
 1 SEX M
 1 BIRT
 2 DATE 22 MAY 1839
+2 PLAC Dallas County, Alabama
 1 DEAT
 2 DATE 3 APR 1931
+1 BURI
+2 PLAC Hickory Grove, Jasper County, Mississippi
 1 NOTE The chart gives only James Combest. Find a Grave names him James Madison Combest and places burial at Hickory Grove, Jasper County, Mississippi.
 1 NOTE Also known as James Madison Combest
 1 NOTE Also known as James M Combest
@@ -23,8 +26,11 @@
 1 SEX F
 1 BIRT
 2 DATE 9 NOV 1845
+2 PLAC Jasper County, Mississippi
 1 DEAT
 2 DATE 18 APR 1915
+1 BURI
+2 PLAC Hickory Grove, Jasper County, Mississippi
 1 NOTE The chart spells the name Demarius Lewis. Find a Grave lists Damaris Lewis Combest, buried at Hickory Grove.
 1 NOTE Also known as Damaris Lewis Combest
 1 NOTE Also known as Demarius Lewis
@@ -39,6 +45,8 @@
 1 DEAT
 2 DATE 24 MAY 1971
 2 NOTE The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. The chart reads May 5, 1971.
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 NOTE Also known as George Combest
 1 SOUR combest-chart
 1 SOUR family-tree-notes
@@ -53,6 +61,8 @@
 2 DATE 9 NOV 1889
 1 DEAT
 2 DATE 20 SEP 1986
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 NOTE The chart cuts the death year off after 198. The Twistwood transcription and Find a Grave give September 20, 1986, Rose Hill Cemetery.
 1 SOUR combest-chart
 1 SOUR findagrave-combest
@@ -65,7 +75,11 @@
 2 DATE 15 MAY 1913
 1 DEAT
 2 DATE 5 DEC 1989
+1 BURI
+2 PLAC New Phalti Cemetery, Paulding, Jasper County, Mississippi
 1 SOUR combest-chart
+1 SOUR findagrave-combest
+1 SOUR new-phalti
 1 FAMC @FGEORGE_BESSIE@
 1 FAMS @FWILLIAM_CHRISTINE@
 0 @ICHRISTINE_CHATHAM@ INDI
@@ -80,11 +94,15 @@
 1 SEX F
 1 BIRT
 2 DATE 28 FEB 1916
+2 PLAC Jasper County, Mississippi
 1 DEAT
 2 DATE 2 AUG 2013
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 NOTE Cemetery transcription and her 2013 obituary give August 2, 2013. The obituary names children Jimmy Reynolds and Beth Brown, and does not name Carolyn.
 1 SOUR combest-chart
 1 SOUR twistwood
+1 SOUR findagrave-combest
 1 FAMC @FGEORGE_BESSIE@
 1 FAMS @FLOTTIE_SAM@
 0 @ISAM_DAVIS_REYNOLDS@ INDI
@@ -94,7 +112,10 @@
 2 DATE 2 MAR 1908
 1 DEAT
 2 DATE 31 OCT 1997
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 SOUR combest-chart
+1 SOUR twistwood
 1 FAMS @FLOTTIE_SAM@
 0 @ILEWIS_LAFAYETTE_COMBEST@ INDI
 1 NAME Lewis Lafayette /Combest/
@@ -103,6 +124,8 @@
 2 DATE 13 FEB 1918
 1 DEAT
 2 DATE 25 MAR 2001
+1 BURI
+2 PLAC Dunning Cemetery, Marengo County, Alabama
 1 NOTE Handwritten mar 2001 beside the chart name. Find a Grave gives March 25, 2001, and burial at Dunning Cemetery, Marengo County, Alabama.
 1 NOTE Also known as Lewis L. Combest
 1 NOTE Also known as Lewis Combest
@@ -117,6 +140,8 @@
 2 DATE 13 OCT 1918
 1 DEAT
 2 DATE 12 JUL 2000
+1 BURI
+2 PLAC Dunning Cemetery, Marengo County, Alabama
 1 NOTE Chart gives Frances Myrl Norris. Find a Grave lists Frances M. Norris Combest, born October 13, 1918, died July 12, 2000, buried at Dunning Cemetery. A 1997 Dixons Mills news item calls her Frances Norris Combest.
 1 NOTE Also known as Frances M. Norris Combest
 1 NOTE Also known as Frances Norris Combest
@@ -162,6 +187,8 @@
 2 DATE 2 NOV 1928
 1 DEAT
 2 DATE 9 JUL 2005
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 NOTE Twin of Hazel Mary Combest. The tree uses July 9, 2005, from Twistwood, Find a Grave, and a Social Security record cited there. The handwritten 8/05? beside her name is treated as a misreading of that July death.
 1 SOUR combest-chart
 1 SOUR findagrave-combest
@@ -175,15 +202,21 @@
 2 DATE 19 OCT 1923
 1 DEAT
 2 DATE 4 SEP 1991
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 SOUR combest-chart
+1 SOUR twistwood
 1 FAMS @FHELEN_CHARLES@
 0 @IHAZEL_MARY_COMBEST@ INDI
 1 NAME Hazel Mary /Combest/
 1 SEX F
 1 BIRT
 2 DATE 2 NOV 1928
+2 PLAC Jasper County, Mississippi
 1 DEAT
 2 DATE 10 OCT 2018
+1 BURI
+2 PLAC Cedar Hill Cemetery, Bessemer, Alabama
 1 NOTE Twin of Helen Joyce Combest. Find a Grave and the memorial obituary give October 10, 2018.
 1 SOUR combest-chart
 1 SOUR findagrave-combest
@@ -483,7 +516,10 @@
 2 DATE 20 MAY 1947
 1 DEAT
 2 DATE 20 MAY 1947
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 SOUR combest-chart
+1 SOUR twistwood
 1 FAMC @FLOTTIE_SAM@
 0 @ICAROLYN_LEWIS_COMBEST@ INDI
 1 NAME Carolyn Lewis /Combest/
@@ -495,6 +531,8 @@
 1 DEAT
 2 DATE 11 AUG 2003
 2 NOTE Democrat-Reporter and Find a Grave give August 11, 2003, in Gulfport. A Sun Herald death-notice index gives August 14, 2003.
+1 BURI
+2 PLAC Dunning Cemetery, Marengo County, Alabama
 1 NOTE The chart draws her on Lottie Reynolds's branch and still uses the Combest surname. Her 2003 obituary, Find a Grave, and a 1998 Dixons Mills news item place her as the daughter of Lewis and Frances Combest and the sister of Thomas Combest. She married James Bailey. Buried at Dunning Cemetery.
 1 NOTE Also known as Carolyn Combest Bailey
 1 NOTE Also known as Carolyn Lewis Combest Bailey
@@ -700,7 +738,10 @@
 2 DATE 16 APR 1952
 1 DEAT
 2 DATE 2 MAR 1992
+1 BURI
+2 PLAC Rose Hill / Twistwood Cemetery, Jasper County, Mississippi
 1 SOUR combest-chart
+1 SOUR twistwood
 1 FAMS @FCHERYL_WILLIE@
 0 @IDUSTIN_DAVIS_GRIFFIN@ INDI
 1 NAME Dustin Davis /Griffin/
@@ -1014,6 +1055,8 @@
 2 DATE 17 DEC 1956
 1 DEAT
 2 DATE 15 NOV 1992
+1 BURI
+2 PLAC Oak Grove Cemetery, Delaware, Ohio
 1 NOTE The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster. The Ohio marriage index records his marriage to Dessie C. Howard on July 28, 1975, in Delaware County, and his marriage to Jennifer L. Huff on May 27, 1982, in Franklin County. The chart calls the first wife Colleen Howard.
 1 SOUR davis-chart
 1 SOUR oak-grove
@@ -1192,6 +1235,8 @@
 2 DATE 25 APR 1985
 1 DEAT
 2 DATE 26 JUL 1985
+1 BURI
+2 PLAC Oak Grove Cemetery, Delaware, Ohio
 1 NOTE Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. She was born after Steven’s 1982 marriage to Jennifer L. Huff. No record found so far names her mother.
 1 SOUR oak-grove
 1 FAMC @FSTEVEN_FOSTER_CHILDREN@

@@ -6,6 +6,8 @@ title: "William Henry Combest"
 
 May 15, 1913 – December 5, 1989
 
+Burial place: [[places/new-phalti|New Phalti Cemetery, Paulding, Jasper County, Mississippi]]
+
 ```mermaid
 flowchart TB
   subgraph parents["Parents"]
@@ -51,4 +53,8 @@ flowchart TB
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- cemetery: [[records/new-phalti|New Phalti Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html)
+- [Find a Grave memorial](https://www.findagrave.com/memorial/29765995/william_h-combest) — Find a Grave gives birth on May 5, 1913, death on December 5, 1989, and burial at New Phalti Baptist Church Cemetery.
+- [New Phalti Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html) — The transcription lists William H. Combest, born May 5, 1913, died December 5, 1989.

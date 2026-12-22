@@ -1,0 +1,107 @@
+@use "./variables.scss" as *;
+
+:root {
+  --paper-ink: #3a2c1c;
+  --paper-rule: #b08958;
+  --paper-sheet: #f6edd8;
+  --paper-edge: #e4d2ae;
+}
+
+:root[saved-theme="dark"] {
+  --paper-ink: #f0e2c8;
+  --paper-rule: #8a7048;
+  --paper-sheet: #241c14;
+  --paper-edge: #3a2e22;
+}
+
+body {
+  color: var(--paper-ink);
+  background-color: var(--light);
+  background-image:
+    url("/family-tree/static/paper-grain.svg"),
+    radial-gradient(ellipse at top, rgba(255, 248, 230, 0.55), transparent 55%),
+    linear-gradient(180deg, rgba(120, 84, 36, 0.08), rgba(90, 58, 22, 0.16));
+  background-size: 180px 180px, auto, auto;
+  background-attachment: fixed;
+}
+
+:root[saved-theme="dark"] body {
+  background-image:
+    url("/family-tree/static/paper-grain.svg"),
+    radial-gradient(ellipse at top, rgba(90, 64, 32, 0.28), transparent 55%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.38));
+}
+
+.page > #quartz-body .center,
+.page > #quartz-body .sidebar {
+  background: color-mix(in srgb, var(--paper-sheet) 88%, transparent);
+}
+
+.center {
+  border: 1px solid var(--paper-edge);
+  box-shadow:
+    0 0 0 1px rgba(90, 58, 22, 0.08),
+    8px 10px 24px rgba(70, 46, 18, 0.12);
+  padding: 0.4rem 1.1rem 1.4rem;
+}
+
+h1,
+h2,
+h3,
+.article-title {
+  font-variant-numeric: oldstyle-nums;
+  letter-spacing: 0.01em;
+  color: var(--dark);
+}
+
+article h1.article-title,
+.center > h1:first-of-type {
+  border-bottom: 1px solid var(--paper-rule);
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.8rem;
+}
+
+article a {
+  color: #6b3f1d;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+:root[saved-theme="dark"] article a {
+  color: #e2c08a;
+}
+
+.mermaid,
+.mermaid-diagram {
+  --pele-bg: transparent;
+  --pele-fg: var(--paper-ink);
+  --pele-line: #6d5434;
+  --pele-surface: #f3e6c4;
+  --pele-surface-alt: #ead7ad;
+  --pele-border: #8a6a3c;
+  --pele-accent: #6b3f1d;
+}
+
+:root[saved-theme="dark"] .mermaid,
+:root[saved-theme="dark"] .mermaid-diagram {
+  --pele-fg: #f0e2c8;
+  --pele-line: #c4a574;
+  --pele-surface: #32281c;
+  --pele-surface-alt: #3c3022;
+  --pele-border: #a88858;
+  --pele-accent: #e2c08a;
+}
+
+.place-map {
+  width: 100%;
+  height: 28rem;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--paper-rule);
+  background: #e7d7b4;
+}
+
+.record-kind {
+  color: var(--gray);
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}

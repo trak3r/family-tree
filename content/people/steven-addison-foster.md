@@ -6,6 +6,8 @@ title: "Steven Addison Foster"
 
 December 17, 1956 – November 15, 1992
 
+Burial place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
+
 ```mermaid
 flowchart TB
   subgraph parents["Parents"]
@@ -67,6 +69,7 @@ The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Ste
 
 ## Sources
 
-- Handwritten Davis pedigree
-- [Oak Grove Cemetery burial listing, Delaware, Ohio](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm)
-- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- cemetery: [[records/oak-grove|Oak Grove Cemetery burial listing, Delaware, Ohio]] — [open record](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm)
+- index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)
+- [Oak Grove Cemetery burial listing](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm) — The listing gives Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster.

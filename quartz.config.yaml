@@ -6,3 +6,30 @@ configuration:
     - private
     - templates
     - .obsidian
+  theme:
+    typography:
+      header: Libre Baskerville
+      body: Source Serif 4
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#f3e6c4"
+        lightgray: "#e2d0a8"
+        gray: "#7a6548"
+        darkgray: "#4a3a28"
+        dark: "#2c2116"
+        secondary: "#6b3f1d"
+        tertiary: "#8a6232"
+        highlight: rgba(138, 98, 50, 0.16)
+        textHighlight: "#e6c56a88"
+      darkMode:
+        light: "#1c1610"
+        lightgray: "#3a2e22"
+        gray: "#b8a484"
+        darkgray: "#e4d3b4"
+        dark: "#f3e6cc"
+        secondary: "#e2c08a"
+        tertiary: "#c4a574"
+        highlight: rgba(196, 165, 116, 0.18)
+        textHighlight: "#8a6a2a88"
+

@@ -6,6 +6,8 @@ title: "Frances Myrl Norris"
 
 October 13, 1918 – July 12, 2000
 
+Burial place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
+
 Also recorded as Frances M. Norris Combest, Frances Norris Combest.
 
 ```mermaid
@@ -47,5 +49,5 @@ Chart gives Frances Myrl Norris. Find a Grave lists Frances M. Norris Combest, b
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Find a Grave memorials for the Combest family
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]

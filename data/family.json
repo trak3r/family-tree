@@ -9,71 +9,91 @@
     {
       "id": "combest-chart",
       "title": "Combes / Combest descendant chart",
-      "notes": "Printed descendant chart photographed August 29, 2021."
+      "notes": "Printed descendant chart photographed August 29, 2021.",
+      "kind": "chart"
     },
     {
       "id": "davis-chart",
       "title": "Handwritten Davis pedigree",
-      "notes": "Handwritten pedigree on graph paper, photographed August 29, 2021."
+      "notes": "Handwritten pedigree on graph paper, photographed August 29, 2021.",
+      "kind": "chart"
     },
     {
       "id": "ancestry-marie-brown",
       "title": "Ancestry.com Marie Brown family tree, page 1 of 2",
-      "notes": "Printed February 17, 2012. Page 2 was not available."
+      "notes": "Printed February 17, 2012. Page 2 was not available.",
+      "kind": "compiled tree"
     },
     {
       "id": "family-tree-notes",
       "title": "Family-tree placement notes",
-      "notes": "Corroborates Thomas Davis with Joy Robertson and Eva Davis, parents Larry Davis and Marie Brown, grandparents Jack Davis, Bess Combest, Max Brown, and Rita Brown, and great-grandfather George Combest."
+      "notes": "Corroborates Thomas Davis with Joy Robertson and Eva Davis, parents Larry Davis and Marie Brown, grandparents Jack Davis, Bess Combest, Max Brown, and Rita Brown, and great-grandfather George Combest.",
+      "kind": "notes"
     },
     {
       "id": "ancestry-notes",
       "title": "Ancestry notes for the Davis and Schimmel lines",
-      "notes": "Supports the handwritten notes that Thomas Davis was from Wales and Harriet Schimmel was from Germany."
+      "notes": "Supports the handwritten notes that Thomas Davis was from Wales and Harriet Schimmel was from Germany.",
+      "kind": "notes"
     },
     {
       "id": "findagrave-combest",
       "title": "Find a Grave memorials for the Combest family",
-      "notes": "Checked December 22, 2026. Includes Lewis L. Combest, Frances M. Norris Combest, Carolyn Lewis Combest Bailey, George Franklin Combest, Bessie Blanche Boutwell Combest, Helen Joyce Combest Davis, and Hazel M. Combest Porter."
+      "notes": "Checked December 22, 2026. Includes Lewis L. Combest, Frances M. Norris Combest, Carolyn Lewis Combest Bailey, George Franklin Combest, Bessie Blanche Boutwell Combest, Helen Joyce Combest Davis, and Hazel M. Combest Porter.",
+      "kind": "memorial"
     },
     {
       "id": "twistwood",
       "title": "Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi",
       "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
-      "notes": "Lists Bessie Blanche Boutwell Combest, George Franklin Combest, and Helen Joyce Combest Davis."
+      "notes": "Lists Bessie Blanche Boutwell Combest, George Franklin Combest, Helen Joyce Combest Davis, Lottie Combest Reynolds, Charles Wilson Davis, Sam Davis Reynolds, David Sam Reynolds, and Willie P. Griffin.",
+      "kind": "cemetery"
     },
     {
       "id": "democrat-reporter-2003",
       "title": "Democrat-Reporter, August 21, 2003, Carolyn Lewis Combest Bailey obituary",
-      "url": "https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php"
+      "url": "https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php",
+      "kind": "obituary"
     },
     {
       "id": "crystal-cliburn-obit",
       "title": "Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014",
-      "url": "https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn"
+      "url": "https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn",
+      "kind": "obituary"
     },
     {
       "id": "oak-grove",
       "title": "Oak Grove Cemetery burial listing, Delaware, Ohio",
-      "url": "https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm"
+      "url": "https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm",
+      "kind": "cemetery"
     },
     {
       "id": "ohio-marriage-index",
       "title": "Ohio marriage index, Henschen and Associates",
       "url": "https://hacourts.henschen.com/VitStats/",
-      "notes": "Checked December 22, 2026. Records Steven A. Foster’s marriages to Dessie C. Howard in 1975 and Jennifer L. Huff in 1982, and Dessie C. Foster’s 1982 remarriage."
+      "notes": "Checked December 22, 2026. Records Steven A. Foster’s marriages to Dessie C. Howard in 1975 and Jennifer L. Huff in 1982, and Dessie C. Foster’s 1982 remarriage.",
+      "kind": "index"
     },
     {
       "id": "delaware-marriage-2001",
       "title": "Delaware County, Ohio, marriage record, May 12, 2001",
       "url": "https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf",
-      "notes": "Case 00201177PML. The bride’s birth date is November 22, 1974. The record names her father as Foster, Steven A., and her mother as Howard, Dessie C."
+      "notes": "Case 00201177PML. The bride’s birth date is November 22, 1974. The record names her father as Foster, Steven A., and her mother as Howard, Dessie C.",
+      "kind": "marriage"
     },
     {
       "id": "alma-howard-obit",
       "title": "Alma Howard obituary, Delaware Gazette, March 2014",
       "url": "https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095",
-      "notes": "Names her daughter Dessie Colleen, of the Galena and Sunbury Howard family."
+      "notes": "Names her daughter Dessie Colleen, of the Galena and Sunbury Howard family.",
+      "kind": "obituary"
+    },
+    {
+      "id": "new-phalti",
+      "title": "New Phalti Cemetery transcription, Jasper County, Mississippi",
+      "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html",
+      "kind": "cemetery",
+      "notes": "Lists William H. Combest, born May 5, 1913, died December 5, 1989. The tree uses May 15, 1913, from the family chart."
     }
   ],
   "people": [
@@ -91,7 +111,18 @@
       ],
       "birth": "1839-05-22",
       "death": "1931-04-03",
-      "notes": "The chart gives only James Combest. Find a Grave names him James Madison Combest and places burial at Hickory Grove, Jasper County, Mississippi."
+      "notes": "The chart gives only James Combest. Find a Grave names him James Madison Combest and places burial at Hickory Grove, Jasper County, Mississippi.",
+      "birthPlace": "Dallas County, Alabama",
+      "birthPlaceId": "dallas-county-alabama",
+      "burialPlace": "Hickory Grove, Jasper County, Mississippi",
+      "burialPlaceId": "hickory-grove",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/24206958/james_madison-combest",
+          "fact": "Find a Grave gives birth on May 22, 1839, in Dallas County, Alabama, death on April 3, 1931, and burial at Hickory Grove."
+        }
+      ]
     },
     {
       "id": "demarius-lewis",
@@ -107,7 +138,18 @@
       ],
       "birth": "1845-11-09",
       "death": "1915-04-18",
-      "notes": "The chart spells the name Demarius Lewis. Find a Grave lists Damaris Lewis Combest, buried at Hickory Grove."
+      "notes": "The chart spells the name Demarius Lewis. Find a Grave lists Damaris Lewis Combest, buried at Hickory Grove.",
+      "birthPlace": "Jasper County, Mississippi",
+      "birthPlaceId": "jasper-county-mississippi",
+      "burialPlace": "Hickory Grove, Jasper County, Mississippi",
+      "burialPlaceId": "hickory-grove",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/24206915/damaris-combest",
+          "fact": "Find a Grave lists Damaris Lewis Combest, born November 9, 1845, died April 18, 1915, buried at Hickory Grove."
+        }
+      ]
     },
     {
       "id": "george-franklin-combest",
@@ -124,7 +166,21 @@
         "findagrave-combest",
         "twistwood"
       ],
-      "deathNote": "The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. The chart reads May 5, 1971."
+      "deathNote": "The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. The chart reads May 5, 1971.",
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/27919420/george_franklin-combest",
+          "fact": "Find a Grave gives birth on November 12, 1881, death on May 24, 1971, and burial at Rose Hill Cemetery."
+        },
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists George Franklin Combest, born November 12, 1881, died May 24, 1971."
+        }
+      ]
     },
     {
       "id": "bessie-blanche-boutwell",
@@ -137,7 +193,21 @@
         "twistwood"
       ],
       "death": "1986-09-20",
-      "notes": "The chart cuts the death year off after 198. The Twistwood transcription and Find a Grave give September 20, 1986, Rose Hill Cemetery."
+      "notes": "The chart cuts the death year off after 198. The Twistwood transcription and Find a Grave give September 20, 1986, Rose Hill Cemetery.",
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/27919435/bessie_blanche-combest",
+          "fact": "Find a Grave gives birth on November 9, 1889, death on September 20, 1986, and burial at Rose Hill Cemetery."
+        },
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Bessie Blanche Boutwell Combest, born November 9, 1889, died September 20, 1986."
+        }
+      ]
     },
     {
       "id": "william-henry-combest",
@@ -146,7 +216,23 @@
       "birth": "1913-05-15",
       "death": "1989-12-05",
       "sources": [
-        "combest-chart"
+        "combest-chart",
+        "findagrave-combest",
+        "new-phalti"
+      ],
+      "burialPlace": "New Phalti Cemetery, Paulding, Jasper County, Mississippi",
+      "burialPlaceId": "new-phalti",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/29765995/william_h-combest",
+          "fact": "Find a Grave gives birth on May 5, 1913, death on December 5, 1989, and burial at New Phalti Baptist Church Cemetery."
+        },
+        {
+          "title": "New Phalti Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html",
+          "fact": "The transcription lists William H. Combest, born May 5, 1913, died December 5, 1989."
+        }
       ]
     },
     {
@@ -165,10 +251,27 @@
       "birth": "1916-02-28",
       "sources": [
         "combest-chart",
-        "twistwood"
+        "twistwood",
+        "findagrave-combest"
       ],
       "death": "2013-08-02",
-      "notes": "Cemetery transcription and her 2013 obituary give August 2, 2013. The obituary names children Jimmy Reynolds and Beth Brown, and does not name Carolyn."
+      "notes": "Cemetery transcription and her 2013 obituary give August 2, 2013. The obituary names children Jimmy Reynolds and Beth Brown, and does not name Carolyn.",
+      "birthPlace": "Jasper County, Mississippi",
+      "birthPlaceId": "jasper-county-mississippi",
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/27919909/lottie-reynolds",
+          "fact": "Find a Grave gives birth on February 28, 1916, death on August 2, 2013, and burial at Rose Hill Cemetery."
+        },
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Lottie Combest Reynolds, born February 28, 1916, died August 2, 2013."
+        }
+      ]
     },
     {
       "id": "sam-davis-reynolds",
@@ -177,7 +280,17 @@
       "birth": "1908-03-02",
       "death": "1997-10-31",
       "sources": [
-        "combest-chart"
+        "combest-chart",
+        "twistwood"
+      ],
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Sam Davis Reynolds, born March 2, 1908, died October 31, 1997."
+        }
       ]
     },
     {
@@ -194,7 +307,16 @@
         "Lewis L. Combest",
         "Lewis Combest"
       ],
-      "notes": "Handwritten mar 2001 beside the chart name. Find a Grave gives March 25, 2001, and burial at Dunning Cemetery, Marengo County, Alabama."
+      "notes": "Handwritten mar 2001 beside the chart name. Find a Grave gives March 25, 2001, and burial at Dunning Cemetery, Marengo County, Alabama.",
+      "burialPlace": "Dunning Cemetery, Marengo County, Alabama",
+      "burialPlaceId": "dunning-cemetery",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/42806104/lewis_l-combest",
+          "fact": "Find a Grave gives birth on February 13, 1918, death on March 25, 2001, and burial at Dunning Cemetery."
+        }
+      ]
     },
     {
       "id": "frances-myrl-norris",
@@ -210,7 +332,9 @@
         "Frances M. Norris Combest",
         "Frances Norris Combest"
       ],
-      "notes": "Chart gives Frances Myrl Norris. Find a Grave lists Frances M. Norris Combest, born October 13, 1918, died July 12, 2000, buried at Dunning Cemetery. A 1997 Dixons Mills news item calls her Frances Norris Combest."
+      "notes": "Chart gives Frances Myrl Norris. Find a Grave lists Frances M. Norris Combest, born October 13, 1918, died July 12, 2000, buried at Dunning Cemetery. A 1997 Dixons Mills news item calls her Frances Norris Combest.",
+      "burialPlace": "Dunning Cemetery, Marengo County, Alabama",
+      "burialPlaceId": "dunning-cemetery"
     },
     {
       "id": "verna-clara-combest",
@@ -257,7 +381,21 @@
         "findagrave-combest",
         "twistwood"
       ],
-      "death": "2005-07-09"
+      "death": "2005-07-09",
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/27941529/helen_joyce-davis",
+          "fact": "Find a Grave gives birth on November 2, 1928, death on July 9, 2005, and burial at Rose Hill Cemetery."
+        },
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Helen Joyce Combest Davis, born November 2, 1928, died July 9, 2005."
+        }
+      ]
     },
     {
       "id": "charles-wilson-davis",
@@ -266,7 +404,17 @@
       "birth": "1923-10-19",
       "death": "1991-09-04",
       "sources": [
-        "combest-chart"
+        "combest-chart",
+        "twistwood"
+      ],
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Charles Wilson Davis, died September 4, 1991. It gives his birth as September 19, 1923; the tree uses October 19, 1923."
+        }
       ]
     },
     {
@@ -279,7 +427,18 @@
         "combest-chart",
         "findagrave-combest"
       ],
-      "death": "2018-10-10"
+      "death": "2018-10-10",
+      "birthPlace": "Jasper County, Mississippi",
+      "birthPlaceId": "jasper-county-mississippi",
+      "burialPlace": "Cedar Hill Cemetery, Bessemer, Alabama",
+      "burialPlaceId": "cedar-hill-bessemer",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/193989547/hazel_m-porter",
+          "fact": "Find a Grave gives birth on November 2, 1928, death on October 10, 2018, and burial at Cedar Hill Cemetery in Bessemer."
+        }
+      ]
     },
     {
       "id": "lamar-cowart-porter",
@@ -654,7 +813,17 @@
       "birth": "1947-05-20",
       "death": "1947-05-20",
       "sources": [
-        "combest-chart"
+        "combest-chart",
+        "twistwood"
+      ],
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists David Sam Reynolds, born and died May 20, 1947."
+        }
       ]
     },
     {
@@ -675,6 +844,16 @@
       "aka": [
         "Carolyn Combest Bailey",
         "Carolyn Lewis Combest Bailey"
+      ],
+      "birthPlaceId": "dixons-mills",
+      "burialPlace": "Dunning Cemetery, Marengo County, Alabama",
+      "burialPlaceId": "dunning-cemetery",
+      "records": [
+        {
+          "title": "Democrat-Reporter obituary, August 21, 2003",
+          "url": "https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php",
+          "fact": "The published obituary is the 2003 Democrat-Reporter notice already cited for her death."
+        }
       ]
     },
     {
@@ -763,7 +942,14 @@
       "aka": [
         "Crystal Combest Cliburn"
       ],
-      "notes": "Chart gives no dates. Obituary gives November 27, 1974 to June 4, 2014, and names parents Thomas and Gail and sister Megan."
+      "notes": "Chart gives no dates. Obituary gives November 27, 1974 to June 4, 2014, and names parents Thomas and Gail and sister Megan.",
+      "records": [
+        {
+          "title": "Chancellor Funeral Home obituary, 2014",
+          "url": "https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn",
+          "fact": "The funeral-home obituary is the 2014 notice already cited for Crystal Combest Cliburn."
+        }
+      ]
     },
     {
       "id": "megan-combest",
@@ -924,7 +1110,17 @@
       "birth": "1952-04-16",
       "death": "1992-03-02",
       "sources": [
-        "combest-chart"
+        "combest-chart",
+        "twistwood"
+      ],
+      "burialPlace": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "burialPlaceId": "rose-hill-twistwood",
+      "records": [
+        {
+          "title": "Rosehill Twistwood Cemetery transcription",
+          "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html",
+          "fact": "The Rosehill Twistwood transcription lists Willie P. Griffin, born April 16, 1952, died March 2, 1992."
+        }
       ]
     },
     {
@@ -1037,7 +1233,8 @@
       "sources": [
         "davis-chart",
         "ancestry-notes"
-      ]
+      ],
+      "birthPlaceId": "wales"
     },
     {
       "id": "harriet-schimmel",
@@ -1049,7 +1246,8 @@
       "sources": [
         "davis-chart",
         "ancestry-notes"
-      ]
+      ],
+      "birthPlaceId": "germany"
     },
     {
       "id": "john-thomas-davis",
@@ -1313,7 +1511,16 @@
         "ohio-marriage-index"
       ],
       "death": "1992-11-15",
-      "notes": "The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster. The Ohio marriage index records his marriage to Dessie C. Howard on July 28, 1975, in Delaware County, and his marriage to Jennifer L. Huff on May 27, 1982, in Franklin County. The chart calls the first wife Colleen Howard."
+      "notes": "The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster. The Ohio marriage index records his marriage to Dessie C. Howard on July 28, 1975, in Delaware County, and his marriage to Jennifer L. Huff on May 27, 1982, in Franklin County. The chart calls the first wife Colleen Howard.",
+      "burialPlace": "Oak Grove Cemetery, Delaware, Ohio",
+      "burialPlaceId": "oak-grove",
+      "records": [
+        {
+          "title": "Oak Grove Cemetery burial listing",
+          "url": "https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm",
+          "fact": "The listing gives Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster."
+        }
+      ]
     },
     {
       "id": "colleen-howard",
@@ -1328,6 +1535,13 @@
         "davis-chart",
         "ohio-marriage-index",
         "alma-howard-obit"
+      ],
+      "records": [
+        {
+          "title": "Alma Howard obituary, Delaware Gazette, March 2014",
+          "url": "https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095",
+          "fact": "The obituary names Alma Howard's daughter Dessie Colleen."
+        }
       ]
     },
     {
@@ -1363,6 +1577,13 @@
         "davis-chart",
         "delaware-marriage-2001",
         "ohio-marriage-index"
+      ],
+      "records": [
+        {
+          "title": "Delaware County marriage record, May 12, 2001",
+          "url": "https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf",
+          "fact": "The marriage record names a bride born November 22, 1974, with father Foster, Steven A., and mother Howard, Dessie C."
+        }
       ]
     },
     {
@@ -1523,6 +1744,15 @@
       "notes": "Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. She was born after Steven’s 1982 marriage to Jennifer L. Huff. No record found so far names her mother.",
       "sources": [
         "oak-grove"
+      ],
+      "burialPlace": "Oak Grove Cemetery, Delaware, Ohio",
+      "burialPlaceId": "oak-grove",
+      "records": [
+        {
+          "title": "Oak Grove Cemetery burial listing",
+          "url": "https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm",
+          "fact": "The listing gives Sara Lee Foster, born April 25, 1985, died July 26, 1985, father Steven A. Foster."
+        }
       ]
     }
   ],
@@ -2123,5 +2353,100 @@
   "openQuestions": [
     "Infant boy Combest is drawn as a sibling of Hazel Mary, but his name and dates are still unknown.",
     "Steven Addison Foster II and Sara Lee Foster are still not assigned to a mother. Stacy Lynn Foster’s 2001 marriage record names her mother as Dessie C. Howard, the wife Steven married in 1975. Steven married Jennifer L. Huff in 1982. No record found so far names the mother of Steven Addison II, born in 1978, or of Sara Lee, born in 1985."
+  ],
+  "places": [
+    {
+      "id": "wales",
+      "name": "Wales",
+      "kind": "birth",
+      "lat": 52.1307,
+      "lon": -3.7837,
+      "precision": "country",
+      "notes": "The handwritten notes say Thomas Davis was from Wales and do not name a town."
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "kind": "birth",
+      "lat": 51.1657,
+      "lon": 10.4515,
+      "precision": "country",
+      "notes": "The handwritten notes say Harriet Schimmel was from Germany and do not name a town."
+    },
+    {
+      "id": "dallas-county-alabama",
+      "name": "Dallas County, Alabama",
+      "kind": "birth",
+      "lat": 32.33353,
+      "lon": -87.11436,
+      "precision": "county",
+      "notes": "Find a Grave gives Dallas County, Alabama, as the birthplace of James Madison Combest."
+    },
+    {
+      "id": "jasper-county-mississippi",
+      "name": "Jasper County, Mississippi",
+      "kind": "birth",
+      "lat": 32.016748,
+      "lon": -89.119176,
+      "precision": "county",
+      "notes": "Find a Grave gives Jasper County, Mississippi, as a birthplace and does not name a town."
+    },
+    {
+      "id": "dixons-mills",
+      "name": "Dixons Mills, Alabama",
+      "kind": "birth",
+      "lat": 32.0582,
+      "lon": -87.7875,
+      "precision": "town"
+    },
+    {
+      "id": "hickory-grove",
+      "name": "Hickory Grove, Jasper County, Mississippi",
+      "kind": "cemetery",
+      "lat": 32.12561,
+      "lon": -89.00668,
+      "precision": "cemetery"
+    },
+    {
+      "id": "rose-hill-twistwood",
+      "name": "Rose Hill / Twistwood Cemetery, Jasper County, Mississippi",
+      "kind": "cemetery",
+      "lat": 32.133457,
+      "lon": -88.982242,
+      "precision": "cemetery",
+      "notes": "The Rosehill Twistwood transcription places the cemetery south of Rose Hill."
+    },
+    {
+      "id": "new-phalti",
+      "name": "New Phalti Cemetery, Paulding, Jasper County, Mississippi",
+      "kind": "cemetery",
+      "lat": 32.035695,
+      "lon": -88.990634,
+      "precision": "cemetery"
+    },
+    {
+      "id": "dunning-cemetery",
+      "name": "Dunning Cemetery, Marengo County, Alabama",
+      "kind": "cemetery",
+      "lat": 32.0658,
+      "lon": -87.7756,
+      "precision": "cemetery"
+    },
+    {
+      "id": "cedar-hill-bessemer",
+      "name": "Cedar Hill Cemetery, Bessemer, Alabama",
+      "kind": "cemetery",
+      "lat": 33.3936,
+      "lon": -86.9767,
+      "precision": "cemetery"
+    },
+    {
+      "id": "oak-grove",
+      "name": "Oak Grove Cemetery, Delaware, Ohio",
+      "kind": "cemetery",
+      "lat": 40.2867,
+      "lon": -83.0747,
+      "precision": "cemetery"
+    }
   ]
 }

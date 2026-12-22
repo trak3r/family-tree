@@ -38,5 +38,5 @@ The handwritten pedigree names her Jennifer Huff. The Ohio marriage index record
 
 ## Sources
 
-- Handwritten Davis pedigree
-- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)

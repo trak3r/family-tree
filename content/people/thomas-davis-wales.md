@@ -6,7 +6,7 @@ title: "Thomas Davis (December 1874 – September 10, 1955)"
 
 December 1874 – September 10, 1955
 
-Birth place: Wales
+Birth place: [[places/wales|Wales]]
 
 ```mermaid
 flowchart TB
@@ -49,5 +49,5 @@ None recorded.
 
 ## Sources
 
-- Handwritten Davis pedigree
-- Ancestry notes for the Davis and Schimmel lines
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- notes: [[records/ancestry-notes|Ancestry notes for the Davis and Schimmel lines]]

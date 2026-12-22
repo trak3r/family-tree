@@ -22,7 +22,7 @@ Generate the person pages:
 python3 scripts/build_wiki.py
 ```
 
-From a Quartz 5 checkout, copy this repository’s `content/` folder and `quartz.config.yaml` into that checkout, then build and serve:
+From a Quartz 5 checkout, copy this repository’s `content/` folder, `quartz.config.yaml`, `quartz/styles/custom.scss`, and `quartz/static/` into that checkout, then build and serve:
 
 ```bash
 npx quartz build --serve

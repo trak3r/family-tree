@@ -12,6 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "family.json"
 CONTENT = ROOT / "content"
 PEOPLE_DIR = CONTENT / "people"
+RECORDS_DIR = CONTENT / "records"
+PLACES_DIR = CONTENT / "places"
+MAP_PATH = ROOT / "quartz" / "static" / "places-map.html"
 
 MONTHS = [
     "January",
@@ -233,7 +236,8 @@ def link_list(people: list[dict]) -> list[str]:
 
 def source_lines(person: dict, sources: dict[str, dict]) -> list[str]:
     ids = person.get("sources") or []
-    if not ids:
+    records = person.get("records") or []
+    if not ids and not records:
         return ["None recorded."]
     lines = []
     for source_id in ids:
@@ -242,11 +246,29 @@ def source_lines(person: dict, sources: dict[str, dict]) -> list[str]:
             lines.append(f"- {source_id}")
             continue
         title = source["title"]
+        kind = source.get("kind")
+        label = f"{kind}: " if kind else ""
+        line = f"- {label}[[records/{source_id}|{title}]]"
         if source.get("url"):
-            lines.append(f"- [{title}]({source['url']})")
-        else:
-            lines.append(f"- {title}")
+            line += f" — [open record]({source['url']})"
+        elif source.get("notes") and "photograph" in source["notes"].lower():
+            line += " — family document, not published"
+        lines.append(line)
+    for record in records:
+        fact = record.get("fact")
+        line = f"- [{record['title']}]({record['url']})"
+        if fact:
+            line += f" — {fact}"
+        lines.append(line)
     return lines
+
+
+def place_link(place_id: str | None, label: str | None, places: dict[str, dict]) -> str | None:
+    if not label:
+        return None
+    if place_id and place_id in places:
+        return f"[[places/{place_id}|{label}]]"
+    return label
 
 
 def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: Counter) -> str:
@@ -264,9 +286,15 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
 
     span = lifespan(person)
     lines.append(span if span else "Dates not recorded.")
-    if person.get("birthPlace"):
+    places = {place["id"]: place for place in data.get("places", [])}
+    birth = place_link(person.get("birthPlaceId"), person.get("birthPlace"), places)
+    if birth:
         lines.append("")
-        lines.append(f"Birth place: {person['birthPlace']}")
+        lines.append(f"Birth place: {birth}")
+    burial = place_link(person.get("burialPlaceId"), person.get("burialPlace"), places)
+    if burial:
+        lines.append("")
+        lines.append(f"Burial place: {burial}")
     if person.get("aka"):
         lines.append("")
         lines.append("Also recorded as " + ", ".join(person["aka"]) + ".")
@@ -327,7 +355,7 @@ def home_page(data: dict, people: dict[str, dict]) -> str:
         "",
         f"Start with {wiki_link(home)}.",
         "",
-        "Browse [[people/|all people]], or use search and the graph to move between relatives.",
+        "Browse [[people/|all people]], [[places/|places]], and [[sources|sources]], or use search and the graph to move between relatives.",
         "",
         "## Open questions",
         "",
@@ -369,15 +397,172 @@ def sources_page(data: dict) -> str:
     ]
     for source in data["sources"]:
         title = source["title"]
-        if source.get("url"):
-            lines.append(f"## [{title}]({source['url']})")
-        else:
-            lines.append(f"## {title}")
+        kind = source.get("kind")
+        heading = f"[[records/{source['id']}|{title}]]"
+        if kind:
+            heading = f"{kind}: {heading}"
+        lines.append(f"## {heading}")
         lines.append("")
+        if source.get("url"):
+            lines.append(f"[Open the public record]({source['url']})")
+            lines.append("")
+        elif source.get("notes") and "photograph" in source["notes"].lower():
+            lines.append("Family document. The photograph is not published.")
+            lines.append("")
         if source.get("notes"):
             lines.append(source["notes"])
             lines.append("")
     return "\n".join(lines)
+
+
+def cited_by(source: dict, people: list[dict]) -> list[dict]:
+    cited = []
+    for person in people:
+        if source["id"] in (person.get("sources") or []):
+            cited.append(person)
+            continue
+        if source.get("url") and any(record.get("url") == source["url"] for record in person.get("records") or []):
+            cited.append(person)
+    return cited
+
+
+def record_page(source: dict, people: list[dict], name_counts: Counter) -> str:
+    lines = [
+        "---",
+        f"title: {yaml_quote(source['title'])}",
+        "---",
+        "",
+        f"# {source['title']}",
+        "",
+    ]
+    if source.get("kind"):
+        lines.append(f"Kind: {source['kind']}")
+        lines.append("")
+    if source.get("url"):
+        lines.append(f"[Open the public record]({source['url']})")
+        lines.append("")
+    elif source.get("notes") and "photograph" in source["notes"].lower():
+        lines.append("Family document. The photograph is not published.")
+        lines.append("")
+    if source.get("notes"):
+        lines.append(source["notes"])
+        lines.append("")
+    lines.extend(["## People who cite this record", ""])
+    cited = cited_by(source, people)
+    if not cited:
+        lines.append("None recorded.")
+    else:
+        for person in sorted(cited, key=lambda item: item["name"].lower()):
+            lines.append(f"- [[{'people/' + person['id']}|{page_title(person, name_counts)}]]")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def people_at_place(place_id: str, people: list[dict]) -> tuple[list[dict], list[dict]]:
+    born = [person for person in people if person.get("birthPlaceId") == place_id]
+    buried = [person for person in people if person.get("burialPlaceId") == place_id]
+    return born, buried
+
+
+def places_index(data: dict) -> str:
+    lines = [
+        "---",
+        'title: "Places"',
+        "---",
+        "",
+        "# Places",
+        "",
+        "These are birthplaces and burial places already named by a source. A country or county marker is the center of that area, not a street address. People with no recorded place are left off the map.",
+        "",
+        '<iframe class="place-map" src="../static/places-map.html" title="Map of recorded birthplaces and cemeteries"></iframe>',
+        "",
+    ]
+    for place in data.get("places", []):
+        lines.append(f"- [[places/{place['id']}|{place['name']}]]")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def place_page(place: dict, people: list[dict], name_counts: Counter) -> str:
+    born, buried = people_at_place(place["id"], people)
+    lines = [
+        "---",
+        f"title: {yaml_quote(place['name'])}",
+        "---",
+        "",
+        f"# {place['name']}",
+        "",
+    ]
+    if place.get("notes"):
+        lines.append(place["notes"])
+        lines.append("")
+    if place.get("precision") in {"country", "county"}:
+        lines.append("The map marker is the center of this area. The source does not name a smaller place.")
+        lines.append("")
+    if born:
+        lines.extend(["## Born here", ""])
+        for person in sorted(born, key=lambda item: item["name"].lower()):
+            lines.append(f"- [[people/{person['id']}|{page_title(person, name_counts)}]]")
+        lines.append("")
+    if buried:
+        lines.extend(["## Buried here", ""])
+        for person in sorted(buried, key=lambda item: item["name"].lower()):
+            lines.append(f"- [[people/{person['id']}|{page_title(person, name_counts)}]]")
+        lines.append("")
+    if not born and not buried:
+        lines.append("No person is attached to this place yet.")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def places_map(data: dict) -> str:
+    markers = []
+    for place in data.get("places", []):
+        if place.get("lat") is None or place.get("lon") is None:
+            continue
+        markers.append(
+            {
+                "name": place["name"],
+                "lat": place["lat"],
+                "lon": place["lon"],
+                "href": f"../places/{place['id']}",
+            }
+        )
+    payload = json.dumps(markers, ensure_ascii=False)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recorded places</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    html, body, #map {{ height: 100%; margin: 0; }}
+    body {{ background: #f3e6c4; }}
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const places = {payload};
+    const map = L.map("map");
+    L.tileLayer("https://tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png", {{
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap"
+    }}).addTo(map);
+    const bounds = [];
+    for (const place of places) {{
+      const marker = L.marker([place.lat, place.lon]).addTo(map);
+      marker.bindPopup('<a href="' + place.href + '" target="_top">' + place.name + '</a>');
+      bounds.push([place.lat, place.lon]);
+    }}
+    if (bounds.length) map.fitBounds(bounds, {{ padding: [24, 24] }});
+    else map.setView([32.5, -89], 5);
+  </script>
+</body>
+</html>
+"""
 
 
 def main() -> None:
@@ -385,16 +570,25 @@ def main() -> None:
     people = {person["id"]: person for person in data["people"]}
     name_counts = Counter(person["name"] for person in data["people"])
 
-    if PEOPLE_DIR.exists():
-        shutil.rmtree(PEOPLE_DIR)
-    PEOPLE_DIR.mkdir(parents=True)
+    for folder in (PEOPLE_DIR, RECORDS_DIR, PLACES_DIR):
+        if folder.exists():
+            shutil.rmtree(folder)
+        folder.mkdir(parents=True)
 
     (CONTENT / "index.md").write_text(home_page(data, people))
     (CONTENT / "sources.md").write_text(sources_page(data))
     (PEOPLE_DIR / "index.md").write_text(people_index(data, name_counts))
+    (PLACES_DIR / "index.md").write_text(places_index(data))
 
     for person in data["people"]:
         (PEOPLE_DIR / f"{person['id']}.md").write_text(person_page(person, data, people, name_counts))
+    for source in data["sources"]:
+        (RECORDS_DIR / f"{source['id']}.md").write_text(record_page(source, data["people"], name_counts))
+    for place in data.get("places", []):
+        (PLACES_DIR / f"{place['id']}.md").write_text(place_page(place, data["people"], name_counts))
+
+    MAP_PATH.parent.mkdir(parents=True, exist_ok=True)
+    MAP_PATH.write_text(places_map(data))
 
     print(f"Wrote {len(data['people'])} person pages to {PEOPLE_DIR}")
 

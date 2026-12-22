@@ -41,4 +41,4 @@ Listed under Glenda Ann Davis and Douglas Smith Martin; surname differs from bot
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

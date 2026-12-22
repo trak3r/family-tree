@@ -6,6 +6,8 @@ title: "Willie Pleamon Griffin"
 
 April 16, 1952 – March 2, 1992
 
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+
 ```mermaid
 flowchart TB
   subgraph home[" "]
@@ -41,4 +43,6 @@ None recorded.
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists Willie P. Griffin, born April 16, 1952, died March 2, 1992.

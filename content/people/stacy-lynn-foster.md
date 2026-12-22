@@ -41,6 +41,7 @@ A Delaware County marriage record from May 12, 2001, names a bride born November
 
 ## Sources
 
-- Handwritten Davis pedigree
-- [Delaware County, Ohio, marriage record, May 12, 2001](https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf)
-- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- marriage: [[records/delaware-marriage-2001|Delaware County, Ohio, marriage record, May 12, 2001]] — [open record](https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf)
+- index: [[records/ohio-marriage-index|Ohio marriage index, Henschen and Associates]] — [open record](https://hacourts.henschen.com/VitStats/)
+- [Delaware County marriage record, May 12, 2001](https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf) — The marriage record names a bride born November 22, 1974, with father Foster, Steven A., and mother Howard, Dessie C.

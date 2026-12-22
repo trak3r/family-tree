@@ -49,5 +49,5 @@ flowchart TB
 
 ## Sources
 
-- Ancestry.com Marie Brown family tree, page 1 of 2
-- Family-tree placement notes
+- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]
+- notes: [[records/family-tree-notes|Family-tree placement notes]]

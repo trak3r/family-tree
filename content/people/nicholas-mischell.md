@@ -37,4 +37,4 @@ Listed as child of Mischell Gean Bailey; surname not given.
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

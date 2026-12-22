@@ -39,5 +39,5 @@ None recorded.
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Family-tree placement notes
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- notes: [[records/family-tree-notes|Family-tree placement notes]]

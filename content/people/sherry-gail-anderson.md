@@ -50,5 +50,5 @@ One line on the chart says October 13, 1952; other lines say 1951.
 
 ## Sources
 
-- Combes / Combest descendant chart
-- [Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)

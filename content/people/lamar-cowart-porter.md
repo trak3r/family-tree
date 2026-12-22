@@ -45,5 +45,5 @@ Hazel Porter's 2018 memorial obituary gives 2012 and does not give a month or da
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Find a Grave memorials for the Combest family
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]

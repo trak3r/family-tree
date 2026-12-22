@@ -6,6 +6,8 @@ title: "George Franklin Combest"
 
 November 12, 1881 – May 24, 1971
 
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+
 Also recorded as George Combest.
 
 ```mermaid
@@ -81,7 +83,9 @@ The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. T
 
 ## Sources
 
-- Combes / Combest descendant chart
-- Family-tree placement notes
-- Find a Grave memorials for the Combest family
-- [Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- notes: [[records/family-tree-notes|Family-tree placement notes]]
+- memorial: [[records/findagrave-combest|Find a Grave memorials for the Combest family]]
+- cemetery: [[records/twistwood|Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi]] — [open record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
+- [Find a Grave memorial](https://www.findagrave.com/memorial/27919420/george_franklin-combest) — Find a Grave gives birth on November 12, 1881, death on May 24, 1971, and burial at Rose Hill Cemetery.
+- [Rosehill Twistwood Cemetery transcription](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html) — The Rosehill Twistwood transcription lists George Franklin Combest, born November 12, 1881, died May 24, 1971.

@@ -48,4 +48,4 @@ Day of death is hard to read; chart shows 11/?/68.
 
 ## Sources
 
-- Handwritten Davis pedigree
+- chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published

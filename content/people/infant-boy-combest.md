@@ -41,4 +41,4 @@ Drawn on its own line directly under Hazel Mary Combest, at the same indent as G
 
 ## Sources
 
-- Combes / Combest descendant chart
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published

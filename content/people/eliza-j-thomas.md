@@ -37,4 +37,4 @@ None recorded.
 
 ## Sources
 
-- Ancestry.com Marie Brown family tree, page 1 of 2
+- compiled tree: [[records/ancestry-marie-brown|Ancestry.com Marie Brown family tree, page 1 of 2]]

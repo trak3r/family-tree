@@ -36,5 +36,5 @@ Listed as a spouse of Thomas George Combest; surname not given on the chart. Cry
 
 ## Sources
 
-- Combes / Combest descendant chart
-- [Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
+- chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
+- obituary: [[records/crystal-cliburn-obit|Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014]] — [open record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
