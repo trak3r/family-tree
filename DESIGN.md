@@ -28,3 +28,6 @@ Dark paper uses `#1c1610` ground, `#241c14` sheet, and `#e2c08a` accent.
 - Folder indexes hide Quartz’s automatic listing when the page already lists the same items.
 - Dates and reading time stay off; they record generation time, not family history.
 - Frequent wiki actions stay immediate. Honor reduced motion.
+- Header, article, and side panels share one sheet: same inset, border, padding, and radius.
+- Empty article rules stay hidden. Below desktop width, graph and backlinks stack in one sheet.
+- An empty side panel stays hidden, and the article uses that space.
