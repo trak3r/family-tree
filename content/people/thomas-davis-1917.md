@@ -6,6 +6,39 @@ title: "Thomas Davis (September 29, 1917 – February 2, 1972)"
 
 September 29, 1917 – February 2, 1972
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_thomas_davis_wales["Thomas Davis"]
+    p_harriet_schimmel["Harriet Schimmel"]
+    p_thomas_davis_wales --- p_harriet_schimmel
+  end
+  self_thomas_davis_1917["Thomas Davis"]
+  parents --> self_thomas_davis_1917
+  s_bernice_herron["Bernice Herron"]
+  self_thomas_davis_1917 --- s_bernice_herron
+  click s_bernice_herron "./bernice-herron"
+  subgraph u1r1[" "]
+    direction LR
+    c_julia_mae_davis["Julia Mae Davis"]
+    c_barbara_ann_davis["Barbara Ann Davis"]
+    c_donna_sue_davis["Donna Sue Davis"]
+    c_julia_mae_davis ~~~ c_barbara_ann_davis ~~~ c_donna_sue_davis
+  end
+  click c_julia_mae_davis "./julia-mae-davis"
+  click c_barbara_ann_davis "./barbara-ann-davis"
+  click c_donna_sue_davis "./donna-sue-davis"
+  s_bernice_herron --> u1r1
+  s_lois_roth["Lois Roth"]
+  self_thomas_davis_1917 --- s_lois_roth
+  click s_lois_roth "./lois-roth"
+  click p_thomas_davis_wales "./thomas-davis-wales"
+  click p_harriet_schimmel "./harriet-schimmel"
+  class self_thomas_davis_1917 self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/thomas-davis-wales|Thomas Davis]] (December 1874 – September 10, 1955)

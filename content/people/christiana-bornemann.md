@@ -6,6 +6,23 @@ title: "Christiana Bornemann"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_christiana_bornemann["Christiana Bornemann"] --- s_augustus_w_steitz["Augustus W. Steitz"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_conrad_steitz["Conrad Steitz"]
+  end
+  click c_conrad_steitz "./conrad-steitz"
+  home --> kidsr1
+  click s_augustus_w_steitz "./augustus-w-steitz"
+  class self_christiana_bornemann self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

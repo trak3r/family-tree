@@ -8,6 +8,32 @@ b. April 22, 1947
 
 Also recorded as Marie Brown.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_max_thomas_brown["Max Thomas Brown"]
+    p_rita_ann_stack_brown["Rita Ann Stack Brown"]
+    p_max_thomas_brown --- p_rita_ann_stack_brown
+  end
+  subgraph home[" "]
+    direction LR
+    self_marie_cecile_brown["Marie Cecile Brown"] --- s_larry_davis["Larry Davis"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_thomas_edward_davis["Thomas Edward Davis"]
+  end
+  click c_thomas_edward_davis "./thomas-edward-davis"
+  home --> kidsr1
+  click s_larry_davis "./larry-davis"
+  click p_max_thomas_brown "./max-thomas-brown"
+  click p_rita_ann_stack_brown "./rita-ann-stack-brown"
+  class self_marie_cecile_brown self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/max-thomas-brown|Max Thomas Brown]] (1917 – 1994)

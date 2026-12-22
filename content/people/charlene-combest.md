@@ -6,6 +6,17 @@ title: "Charlene"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_charlene_combest["Charlene"] --- s_thomas_george_combest["Thomas George Combest"]
+  end
+  click s_thomas_george_combest "./thomas-george-combest"
+  class self_charlene_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

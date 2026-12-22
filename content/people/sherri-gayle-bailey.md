@@ -6,6 +6,22 @@ title: "Sherri Gayle Bailey"
 
 b. May 4, 1970
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_james_bailey["James Bailey"]
+    p_carolyn_lewis_combest["Carolyn Lewis Combest"]
+    p_james_bailey --- p_carolyn_lewis_combest
+  end
+  self_sherri_gayle_bailey["Sherri Gayle Bailey"]
+  parents --> self_sherri_gayle_bailey
+  click p_james_bailey "./james-bailey"
+  click p_carolyn_lewis_combest "./carolyn-lewis-combest"
+  class self_sherri_gayle_bailey self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/james-bailey|James Bailey]] (b. January 3, 1943)

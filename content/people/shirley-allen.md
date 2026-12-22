@@ -6,6 +6,17 @@ title: "Shirley Allen"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_shirley_allen["Shirley Allen"] --- s_timothy_andrew_davis["Timothy Andrew Davis"]
+  end
+  click s_timothy_andrew_davis "./timothy-andrew-davis"
+  class self_shirley_allen self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

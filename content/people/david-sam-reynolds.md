@@ -6,6 +6,22 @@ title: "David Sam Reynolds"
 
 May 20, 1947 – May 20, 1947
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_sam_davis_reynolds["Sam Davis Reynolds"]
+    p_lottie_demarius_combest["Lottie Demarius Combest"]
+    p_sam_davis_reynolds --- p_lottie_demarius_combest
+  end
+  self_david_sam_reynolds["David Sam Reynolds"]
+  parents --> self_david_sam_reynolds
+  click p_sam_davis_reynolds "./sam-davis-reynolds"
+  click p_lottie_demarius_combest "./lottie-demarius-combest"
+  class self_david_sam_reynolds self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/sam-davis-reynolds|Sam Davis Reynolds]] (March 2, 1908 – October 31, 1997)

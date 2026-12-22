@@ -6,6 +6,32 @@ title: "Larry Davis"
 
 b. August 1, 1946
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_jack_edward_davis["Jack Edward Davis"]
+    p_bessie_mae_combest["Bessie Mae Combest"]
+    p_jack_edward_davis --- p_bessie_mae_combest
+  end
+  subgraph home[" "]
+    direction LR
+    self_larry_davis["Larry Davis"] --- s_marie_cecile_brown["Marie Cecile Brown"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_thomas_edward_davis["Thomas Edward Davis"]
+  end
+  click c_thomas_edward_davis "./thomas-edward-davis"
+  home --> kidsr1
+  click s_marie_cecile_brown "./marie-cecile-brown"
+  click p_jack_edward_davis "./jack-edward-davis"
+  click p_bessie_mae_combest "./bessie-mae-combest"
+  class self_larry_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/jack-edward-davis|Jack Edward Davis]] (January 22, 1922 – March 23, 1958)

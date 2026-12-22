@@ -6,6 +6,22 @@ title: "Barry Hercial Porter"
 
 October 2, 1955 – October 13, 1970
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_lamar_cowart_porter["Lamar Cowart Porter"]
+    p_hazel_mary_combest["Hazel Mary Combest"]
+    p_lamar_cowart_porter --- p_hazel_mary_combest
+  end
+  self_barry_hercial_porter["Barry Hercial Porter"]
+  parents --> self_barry_hercial_porter
+  click p_lamar_cowart_porter "./lamar-cowart-porter"
+  click p_hazel_mary_combest "./hazel-mary-combest"
+  class self_barry_hercial_porter self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/lamar-cowart-porter|Lamar Cowart Porter]] (April 28, 1927 – 2012)

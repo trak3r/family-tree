@@ -6,6 +6,32 @@ title: "Andrew Jackson Brown"
 
 1855 – 1922
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_robert_j_brown_jr["Robert J. Brown Jr."]
+    p_elizabeth_a_norris["Elizabeth A. Norris"]
+    p_robert_j_brown_jr --- p_elizabeth_a_norris
+  end
+  subgraph home[" "]
+    direction LR
+    self_andrew_jackson_brown["Andrew Jackson Brown"] --- s_belle_f_osborn["Belle F Osborn"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_joseph_andrew_brown["Joseph Andrew Brown"]
+  end
+  click c_joseph_andrew_brown "./joseph-andrew-brown"
+  home --> kidsr1
+  click s_belle_f_osborn "./belle-f-osborn"
+  click p_robert_j_brown_jr "./robert-j-brown-jr"
+  click p_elizabeth_a_norris "./elizabeth-a-norris"
+  class self_andrew_jackson_brown self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/robert-j-brown-jr|Robert J. Brown Jr.]]

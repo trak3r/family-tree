@@ -6,6 +6,35 @@ title: "Cheryl Davis"
 
 b. February 22, 1958
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_charles_wilson_davis["Charles Wilson Davis"]
+    p_helen_joyce_combest["Helen Joyce Combest"]
+    p_charles_wilson_davis --- p_helen_joyce_combest
+  end
+  subgraph home[" "]
+    direction LR
+    self_cheryl_davis["Cheryl Davis"] --- s_willie_pleamon_griffin["Willie Pleamon Griffin"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_dustin_davis_griffin["Dustin Davis Griffin"]
+    c_blair_lanae_griffin["Blair LaNae Griffin"]
+    c_dustin_davis_griffin ~~~ c_blair_lanae_griffin
+  end
+  click c_dustin_davis_griffin "./dustin-davis-griffin"
+  click c_blair_lanae_griffin "./blair-lanae-griffin"
+  home --> kidsr1
+  click s_willie_pleamon_griffin "./willie-pleamon-griffin"
+  click p_charles_wilson_davis "./charles-wilson-davis"
+  click p_helen_joyce_combest "./helen-joyce-combest"
+  class self_cheryl_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/charles-wilson-davis|Charles Wilson Davis]] (October 19, 1923 – September 4, 1991)

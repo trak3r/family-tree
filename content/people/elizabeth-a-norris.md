@@ -6,6 +6,23 @@ title: "Elizabeth A. Norris"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_elizabeth_a_norris["Elizabeth A. Norris"] --- s_robert_j_brown_jr["Robert J. Brown Jr."]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_andrew_jackson_brown["Andrew Jackson Brown"]
+  end
+  click c_andrew_jackson_brown "./andrew-jackson-brown"
+  home --> kidsr1
+  click s_robert_j_brown_jr "./robert-j-brown-jr"
+  class self_elizabeth_a_norris self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

@@ -8,6 +8,23 @@ b. February 8, 1972
 
 Also recorded as Joy Robertson.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_joy_amber_robertson["Joy Amber Robertson"] --- s_thomas_edward_davis["Thomas Edward Davis"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_eva_renee_davis["Eva Renee Davis"]
+  end
+  click c_eva_renee_davis "./eva-renee-davis"
+  home --> kidsr1
+  click s_thomas_edward_davis "./thomas-edward-davis"
+  class self_joy_amber_robertson self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

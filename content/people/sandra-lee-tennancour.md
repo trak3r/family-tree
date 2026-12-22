@@ -6,6 +6,32 @@ title: "Sandra Lee Tennancour"
 
 b. May 4, 1954
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_charles_joseph_tennancour["Charles Joseph Tennancour"]
+    p_verna_clara_combest["Verna Clara Combest"]
+    p_charles_joseph_tennancour --- p_verna_clara_combest
+  end
+  subgraph home[" "]
+    direction LR
+    self_sandra_lee_tennancour["Sandra Lee Tennancour"] --- s_charles_fred_walden["Charles Fred Walden"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_micheal_walden["Micheal Walden"]
+  end
+  click c_micheal_walden "./micheal-walden"
+  home --> kidsr1
+  click s_charles_fred_walden "./charles-fred-walden"
+  click p_charles_joseph_tennancour "./charles-joseph-tennancour"
+  click p_verna_clara_combest "./verna-clara-combest"
+  class self_sandra_lee_tennancour self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/charles-joseph-tennancour|Charles Joseph Tennancour]] (August 15, 1923 – December 29, 1983)

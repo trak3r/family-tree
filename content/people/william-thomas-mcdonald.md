@@ -6,6 +6,22 @@ title: "William Thomas McDonald"
 
 b. November 20, 1967
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_william_phillip_mcdonald["William Phillip McDonald"]
+    p_julia_mae_davis["Julia Mae Davis"]
+    p_william_phillip_mcdonald --- p_julia_mae_davis
+  end
+  self_william_thomas_mcdonald["William Thomas McDonald"]
+  parents --> self_william_thomas_mcdonald
+  click p_william_phillip_mcdonald "./william-phillip-mcdonald"
+  click p_julia_mae_davis "./julia-mae-davis"
+  class self_william_thomas_mcdonald self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/william-phillip-mcdonald|William Phillip McDonald]]

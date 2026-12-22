@@ -6,6 +6,28 @@ title: "Sam Davis Reynolds"
 
 March 2, 1908 – October 31, 1997
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_sam_davis_reynolds["Sam Davis Reynolds"] --- s_lottie_demarius_combest["Lottie Demarius Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_beth_reynolds["Beth Reynolds"]
+    c_william_james_reynolds["William James Reynolds"]
+    c_david_sam_reynolds["David Sam Reynolds"]
+    c_beth_reynolds ~~~ c_william_james_reynolds ~~~ c_david_sam_reynolds
+  end
+  click c_beth_reynolds "./beth-reynolds"
+  click c_william_james_reynolds "./william-james-reynolds"
+  click c_david_sam_reynolds "./david-sam-reynolds"
+  home --> kidsr1
+  click s_lottie_demarius_combest "./lottie-demarius-combest"
+  class self_sam_davis_reynolds self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

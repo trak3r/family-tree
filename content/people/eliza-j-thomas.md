@@ -6,6 +6,23 @@ title: "Eliza J Thomas"
 
 1860 – 1921
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_eliza_j_thomas["Eliza J Thomas"] --- s_conrad_steitz["Conrad Steitz"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_cecil_clyde_steitz["Cecil Clyde Steitz"]
+  end
+  click c_cecil_clyde_steitz "./cecil-clyde-steitz"
+  home --> kidsr1
+  click s_conrad_steitz "./conrad-steitz"
+  class self_eliza_j_thomas self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

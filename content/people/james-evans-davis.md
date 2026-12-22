@@ -6,6 +6,22 @@ title: "James Evans Davis"
 
 b. December 8, 1905
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_thomas_davis_wales["Thomas Davis"]
+    p_harriet_schimmel["Harriet Schimmel"]
+    p_thomas_davis_wales --- p_harriet_schimmel
+  end
+  self_james_evans_davis["James Evans Davis"]
+  parents --> self_james_evans_davis
+  click p_thomas_davis_wales "./thomas-davis-wales"
+  click p_harriet_schimmel "./harriet-schimmel"
+  class self_james_evans_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/thomas-davis-wales|Thomas Davis]] (December 1874 – September 10, 1955)

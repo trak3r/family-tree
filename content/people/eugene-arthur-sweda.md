@@ -6,6 +6,17 @@ title: "Eugene Arthur Sweda"
 
 December 22, 1928 – December 13, 1993
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_eugene_arthur_sweda["Eugene Arthur Sweda"] --- s_bessie_mae_combest["Bessie Mae Combest"]
+  end
+  click s_bessie_mae_combest "./bessie-mae-combest"
+  class self_eugene_arthur_sweda self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

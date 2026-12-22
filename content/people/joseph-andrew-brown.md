@@ -6,6 +6,32 @@ title: "Joseph Andrew Brown"
 
 1891 – 1967
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_andrew_jackson_brown["Andrew Jackson Brown"]
+    p_belle_f_osborn["Belle F Osborn"]
+    p_andrew_jackson_brown --- p_belle_f_osborn
+  end
+  subgraph home[" "]
+    direction LR
+    self_joseph_andrew_brown["Joseph Andrew Brown"] --- s_cecil_clyde_steitz["Cecil Clyde Steitz"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_max_thomas_brown["Max Thomas Brown"]
+  end
+  click c_max_thomas_brown "./max-thomas-brown"
+  home --> kidsr1
+  click s_cecil_clyde_steitz "./cecil-clyde-steitz"
+  click p_andrew_jackson_brown "./andrew-jackson-brown"
+  click p_belle_f_osborn "./belle-f-osborn"
+  class self_joseph_andrew_brown self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/andrew-jackson-brown|Andrew Jackson Brown]] (1855 – 1922)

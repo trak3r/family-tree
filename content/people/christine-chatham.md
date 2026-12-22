@@ -6,6 +6,26 @@ title: "Christine Chatham"
 
 b. August 21, 1916
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_christine_chatham["Christine Chatham"] --- s_william_henry_combest["William Henry Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_billie_faye_combest["Billie Faye Combest"]
+    c_patricia_kaye_combest["Patricia Kaye Combest"]
+    c_billie_faye_combest ~~~ c_patricia_kaye_combest
+  end
+  click c_billie_faye_combest "./billie-faye-combest"
+  click c_patricia_kaye_combest "./patricia-kaye-combest"
+  home --> kidsr1
+  click s_william_henry_combest "./william-henry-combest"
+  class self_christine_chatham self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

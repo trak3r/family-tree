@@ -6,6 +6,22 @@ title: "Dena Lee Stephens"
 
 b. May 9, 1969
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_daniel_stephens["Daniel Stephens"]
+    p_donna_sue_davis["Donna Sue Davis"]
+    p_daniel_stephens --- p_donna_sue_davis
+  end
+  self_dena_lee_stephens["Dena Lee Stephens"]
+  parents --> self_dena_lee_stephens
+  click p_daniel_stephens "./daniel-stephens"
+  click p_donna_sue_davis "./donna-sue-davis"
+  class self_dena_lee_stephens self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/daniel-stephens|Daniel Stephens]]

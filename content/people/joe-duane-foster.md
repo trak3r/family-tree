@@ -6,6 +6,30 @@ title: "Joe Duane Foster"
 
 March 27, 1928 – December 17, 1993
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_joe_duane_foster["Joe Duane Foster"] --- s_mary_ella_davis["Mary Ella Davis"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_susan_ann_foster["Susan Ann Foster"]
+    c_bonna_joe_foster["Bonna Joe Foster"]
+    c_steven_addison_foster["Steven Addison Foster"]
+    c_john_martin_foster["John Martin Foster"]
+    c_susan_ann_foster ~~~ c_bonna_joe_foster ~~~ c_steven_addison_foster ~~~ c_john_martin_foster
+  end
+  click c_susan_ann_foster "./susan-ann-foster"
+  click c_bonna_joe_foster "./bonna-joe-foster"
+  click c_steven_addison_foster "./steven-addison-foster"
+  click c_john_martin_foster "./john-martin-foster"
+  home --> kidsr1
+  click s_mary_ella_davis "./mary-ella-davis"
+  class self_joe_duane_foster self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

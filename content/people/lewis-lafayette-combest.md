@@ -8,6 +8,35 @@ February 13, 1918 – March 25, 2001
 
 Also recorded as Lewis L. Combest, Lewis Combest.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_george_franklin_combest["George Franklin Combest"]
+    p_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+    p_george_franklin_combest --- p_bessie_blanche_boutwell
+  end
+  subgraph home[" "]
+    direction LR
+    self_lewis_lafayette_combest["Lewis Lafayette Combest"] --- s_frances_myrl_norris["Frances Myrl Norris"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_carolyn_lewis_combest["Carolyn Lewis Combest"]
+    c_thomas_george_combest["Thomas George Combest"]
+    c_carolyn_lewis_combest ~~~ c_thomas_george_combest
+  end
+  click c_carolyn_lewis_combest "./carolyn-lewis-combest"
+  click c_thomas_george_combest "./thomas-george-combest"
+  home --> kidsr1
+  click s_frances_myrl_norris "./frances-myrl-norris"
+  click p_george_franklin_combest "./george-franklin-combest"
+  click p_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  class self_lewis_lafayette_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)

@@ -6,6 +6,23 @@ title: "Christy (christy-chris-reynolds)"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_christy_chris_reynolds["Christy"] --- s_chris_david_reynolds["Chris David Reynolds"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_brittany_reynolds["Brittany Reynolds"]
+  end
+  click c_brittany_reynolds "./brittany-reynolds"
+  home --> kidsr1
+  click s_chris_david_reynolds "./chris-david-reynolds"
+  class self_christy_chris_reynolds self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

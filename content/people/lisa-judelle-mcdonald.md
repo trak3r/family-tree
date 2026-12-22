@@ -6,6 +6,22 @@ title: "Lisa Judelle McDonald"
 
 b. May 4, 1970
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_william_phillip_mcdonald["William Phillip McDonald"]
+    p_julia_mae_davis["Julia Mae Davis"]
+    p_william_phillip_mcdonald --- p_julia_mae_davis
+  end
+  self_lisa_judelle_mcdonald["Lisa Judelle McDonald"]
+  parents --> self_lisa_judelle_mcdonald
+  click p_william_phillip_mcdonald "./william-phillip-mcdonald"
+  click p_julia_mae_davis "./julia-mae-davis"
+  class self_lisa_judelle_mcdonald self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/william-phillip-mcdonald|William Phillip McDonald]]

@@ -6,6 +6,26 @@ title: "James Alan Zust"
 
 b. March 13, 1945
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_james_alan_zust["James Alan Zust"] --- s_susan_ann_foster["Susan Ann Foster"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_karen_beth_zust["Karen Beth Zust"]
+    c_keith_alan_zust["Keith Alan Zust"]
+    c_karen_beth_zust ~~~ c_keith_alan_zust
+  end
+  click c_karen_beth_zust "./karen-beth-zust"
+  click c_keith_alan_zust "./keith-alan-zust"
+  home --> kidsr1
+  click s_susan_ann_foster "./susan-ann-foster"
+  class self_james_alan_zust self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

@@ -6,6 +6,19 @@ title: "Sara Lee Foster"
 
 April 25, 1985 – July 26, 1985
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_steven_addison_foster["Steven Addison Foster"]
+  end
+  self_sara_lee_foster["Sara Lee Foster"]
+  parents --> self_sara_lee_foster
+  click p_steven_addison_foster "./steven-addison-foster"
+  class self_sara_lee_foster self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992)

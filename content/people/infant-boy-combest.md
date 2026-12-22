@@ -6,6 +6,22 @@ title: "Infant boy Combest"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_george_franklin_combest["George Franklin Combest"]
+    p_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+    p_george_franklin_combest --- p_bessie_blanche_boutwell
+  end
+  self_infant_boy_combest["Infant boy Combest"]
+  parents --> self_infant_boy_combest
+  click p_george_franklin_combest "./george-franklin-combest"
+  click p_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  class self_infant_boy_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)

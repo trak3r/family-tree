@@ -6,6 +6,26 @@ title: "Nellie Mae Davis"
 
 b. May 19, 1911
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_thomas_davis_wales["Thomas Davis"]
+    p_harriet_schimmel["Harriet Schimmel"]
+    p_thomas_davis_wales --- p_harriet_schimmel
+  end
+  subgraph home[" "]
+    direction LR
+    self_nellie_mae_davis["Nellie Mae Davis"] --- s_wilber_theodore_lentz["Wilber Theodore Lentz"]
+  end
+  parents --> home
+  click s_wilber_theodore_lentz "./wilber-theodore-lentz"
+  click p_thomas_davis_wales "./thomas-davis-wales"
+  click p_harriet_schimmel "./harriet-schimmel"
+  class self_nellie_mae_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/thomas-davis-wales|Thomas Davis]] (December 1874 – September 10, 1955)

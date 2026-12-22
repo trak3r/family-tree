@@ -8,6 +8,53 @@ November 12, 1881 – May 24, 1971
 
 Also recorded as George Combest.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_james_combest["James Combest"]
+    p_demarius_lewis["Demarius Lewis"]
+    p_james_combest --- p_demarius_lewis
+  end
+  subgraph home[" "]
+    direction LR
+    self_george_franklin_combest["George Franklin Combest"] --- s_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_william_henry_combest["William Henry Combest"]
+    c_lottie_demarius_combest["Lottie Demarius Combest"]
+    c_lewis_lafayette_combest["Lewis Lafayette Combest"]
+    c_verna_clara_combest["Verna Clara Combest"]
+    c_william_henry_combest ~~~ c_lottie_demarius_combest ~~~ c_lewis_lafayette_combest ~~~ c_verna_clara_combest
+  end
+  click c_william_henry_combest "./william-henry-combest"
+  click c_lottie_demarius_combest "./lottie-demarius-combest"
+  click c_lewis_lafayette_combest "./lewis-lafayette-combest"
+  click c_verna_clara_combest "./verna-clara-combest"
+  subgraph kidsr2[" "]
+    direction LR
+    c_bessie_mae_combest["Bessie Mae Combest"]
+    c_helen_joyce_combest["Helen Joyce Combest"]
+    c_hazel_mary_combest["Hazel Mary Combest"]
+    c_infant_boy_combest["Infant boy Combest"]
+    c_bessie_mae_combest ~~~ c_helen_joyce_combest ~~~ c_hazel_mary_combest ~~~ c_infant_boy_combest
+  end
+  click c_bessie_mae_combest "./bessie-mae-combest"
+  click c_helen_joyce_combest "./helen-joyce-combest"
+  click c_hazel_mary_combest "./hazel-mary-combest"
+  click c_infant_boy_combest "./infant-boy-combest"
+  home --> kidsr1
+  home --> kidsr2
+  kidsr1 ~~~ kidsr2
+  click s_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  click p_james_combest "./james-combest"
+  click p_demarius_lewis "./demarius-lewis"
+  class self_george_franklin_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/james-combest|James Combest]] (May 22, 1839 – April 3, 1931)

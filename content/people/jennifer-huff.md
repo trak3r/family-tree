@@ -8,6 +8,17 @@ Dates not recorded.
 
 Also recorded as Jennifer L. Huff.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_jennifer_huff["Jennifer Huff"] --- s_steven_addison_foster["Steven Addison Foster"]
+  end
+  click s_steven_addison_foster "./steven-addison-foster"
+  class self_jennifer_huff self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

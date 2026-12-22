@@ -8,6 +8,26 @@ October 13, 1918 – July 12, 2000
 
 Also recorded as Frances M. Norris Combest, Frances Norris Combest.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_frances_myrl_norris["Frances Myrl Norris"] --- s_lewis_lafayette_combest["Lewis Lafayette Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_carolyn_lewis_combest["Carolyn Lewis Combest"]
+    c_thomas_george_combest["Thomas George Combest"]
+    c_carolyn_lewis_combest ~~~ c_thomas_george_combest
+  end
+  click c_carolyn_lewis_combest "./carolyn-lewis-combest"
+  click c_thomas_george_combest "./thomas-george-combest"
+  home --> kidsr1
+  click s_lewis_lafayette_combest "./lewis-lafayette-combest"
+  class self_frances_myrl_norris self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

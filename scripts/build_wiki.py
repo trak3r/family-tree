@@ -104,6 +104,127 @@ def children_of(person_id: str, families: list[dict], people: dict[str, dict]) -
     return children
 
 
+def mermaid_id(prefix: str, person_id: str) -> str:
+    return prefix + person_id.replace("-", "_")
+
+
+def mermaid_label(name: str) -> str:
+    return name.replace('"', "'").replace("[", "(").replace("]", ")")
+
+
+CHILDREN_PER_ROW = 4
+
+
+def chart_node(node_id: str, person: dict) -> str:
+    return f'{node_id}["{mermaid_label(person["name"])}"]'
+
+
+def add_child_rows(
+    lines: list[str],
+    children: list[dict],
+    group_prefix: str,
+    link_from: str,
+    title: str | None = None,
+) -> None:
+    if not children:
+        return
+    row_ids = []
+    for row_index, start in enumerate(range(0, len(children), CHILDREN_PER_ROW), start=1):
+        chunk = children[start : start + CHILDREN_PER_ROW]
+        row_id = f"{group_prefix}r{row_index}"
+        row_ids.append(row_id)
+        label = title if title and row_index == 1 else " "
+        lines.append(f'  subgraph {row_id}["{label}"]')
+        lines.append("    direction LR")
+        node_ids = []
+        for child in chunk:
+            node_id = mermaid_id("c_", child["id"])
+            node_ids.append(node_id)
+            lines.append(f"    {chart_node(node_id, child)}")
+        if len(node_ids) > 1:
+            lines.append("    " + " ~~~ ".join(node_ids))
+        lines.append("  end")
+        for child in chunk:
+            lines.append(f'  click {mermaid_id("c_", child["id"])} "./{child["id"]}"')
+    for row_id in row_ids:
+        lines.append(f"  {link_from} --> {row_id}")
+    for earlier, later in zip(row_ids, row_ids[1:]):
+        lines.append(f"  {earlier} ~~~ {later}")
+
+
+def family_chart(person: dict, families: list[dict], people: dict[str, dict]) -> list[str]:
+    parents = parents_of(person["id"], families, people)
+    unions = []
+    for family in families:
+        partners = family.get("partners", [])
+        if person["id"] not in partners:
+            continue
+        spouse = next((people[pid] for pid in partners if pid != person["id"] and pid in people), None)
+        children = [people[cid] for cid in family.get("children", []) if cid in people]
+        if spouse or children:
+            unions.append((spouse, children))
+
+    if not parents and not unions:
+        return []
+
+    lines = ["```mermaid", "flowchart TB"]
+    self_id = mermaid_id("self_", person["id"])
+
+    if parents:
+        lines.append('  subgraph parents["Parents"]')
+        lines.append("    direction LR")
+        parent_ids = []
+        for parent in parents:
+            node_id = mermaid_id("p_", parent["id"])
+            parent_ids.append(node_id)
+            lines.append(f"    {chart_node(node_id, parent)}")
+        if len(parent_ids) == 2:
+            lines.append(f"    {parent_ids[0]} --- {parent_ids[1]}")
+        lines.append("  end")
+
+    # One marriage can put the person beside the spouse. Extra marriages keep
+    # the person outside so a later subgraph does not pull them off that row.
+    single_marriage = len(unions) == 1 and unions[0][0] is not None
+    if single_marriage:
+        spouse, children = unions[0]
+        spouse_id = mermaid_id("s_", spouse["id"])
+        lines.append('  subgraph home[" "]')
+        lines.append("    direction LR")
+        lines.append(f"    {chart_node(self_id, person)} --- {chart_node(spouse_id, spouse)}")
+        lines.append("  end")
+        if parents:
+            lines.append("  parents --> home")
+        add_child_rows(lines, children, "kids", "home")
+        lines.append(f'  click {spouse_id} "./{spouse["id"]}"')
+    else:
+        lines.append(f"  {chart_node(self_id, person)}")
+        if parents:
+            lines.append("  parents --> " + self_id)
+        for index, (spouse, children) in enumerate(unions, start=1):
+            if spouse:
+                spouse_id = mermaid_id("s_", spouse["id"])
+                lines.append(f"  {chart_node(spouse_id, spouse)}")
+                lines.append(f"  {self_id} --- {spouse_id}")
+                lines.append(f'  click {spouse_id} "./{spouse["id"]}"')
+                add_child_rows(lines, children, f"u{index}", spouse_id)
+            else:
+                add_child_rows(
+                    lines,
+                    children,
+                    f"u{index}",
+                    self_id,
+                    title="Other parent not recorded",
+                )
+
+    for parent in parents:
+        lines.append(f'  click {mermaid_id("p_", parent["id"])} "./{parent["id"]}"')
+
+    lines.append(f"  class {self_id} self")
+    lines.append("  classDef self stroke-width:2px")
+    lines.append("```")
+    return lines
+
+
 def link_list(people: list[dict]) -> list[str]:
     if not people:
         return ["None recorded."]
@@ -149,6 +270,11 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
     if person.get("aka"):
         lines.append("")
         lines.append("Also recorded as " + ", ".join(person["aka"]) + ".")
+
+    chart = family_chart(person, families, people)
+    if chart:
+        lines.append("")
+        lines.extend(chart)
 
     lines.extend(["", "## Parents", ""])
     lines.extend(link_list(parents_of(person["id"], families, people)))

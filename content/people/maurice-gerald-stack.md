@@ -6,6 +6,23 @@ title: "Maurice Gerald Stack"
 
 1874 – 1946
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_maurice_gerald_stack["Maurice Gerald Stack"] --- s_mary_elizabeth_flavin["Mary Elizabeth Flavin"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_rita_ann_stack_brown["Rita Ann Stack Brown"]
+  end
+  click c_rita_ann_stack_brown "./rita-ann-stack-brown"
+  home --> kidsr1
+  click s_mary_elizabeth_flavin "./mary-elizabeth-flavin"
+  class self_maurice_gerald_stack self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

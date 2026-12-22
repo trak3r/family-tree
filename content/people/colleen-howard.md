@@ -8,6 +8,23 @@ Dates not recorded.
 
 Also recorded as Dessie C. Howard, Dessie Colleen Howard.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_colleen_howard["Colleen Howard"] --- s_steven_addison_foster["Steven Addison Foster"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_stacy_lynn_foster["Stacy Lynn Foster"]
+  end
+  click c_stacy_lynn_foster "./stacy-lynn-foster"
+  home --> kidsr1
+  click s_steven_addison_foster "./steven-addison-foster"
+  class self_colleen_howard self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

@@ -6,6 +6,17 @@ title: "Lois Roth"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_lois_roth["Lois Roth"] --- s_thomas_davis_1917["Thomas Davis"]
+  end
+  click s_thomas_davis_1917 "./thomas-davis-1917"
+  class self_lois_roth self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

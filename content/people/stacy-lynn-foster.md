@@ -6,6 +6,22 @@ title: "Stacy Lynn Foster"
 
 b. November 22, 1974
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_steven_addison_foster["Steven Addison Foster"]
+    p_colleen_howard["Colleen Howard"]
+    p_steven_addison_foster --- p_colleen_howard
+  end
+  self_stacy_lynn_foster["Stacy Lynn Foster"]
+  parents --> self_stacy_lynn_foster
+  click p_steven_addison_foster "./steven-addison-foster"
+  click p_colleen_howard "./colleen-howard"
+  class self_stacy_lynn_foster self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992)

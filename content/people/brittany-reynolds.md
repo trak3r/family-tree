@@ -6,6 +6,22 @@ title: "Brittany Reynolds"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_chris_david_reynolds["Chris David Reynolds"]
+    p_christy_chris_reynolds["Christy"]
+    p_chris_david_reynolds --- p_christy_chris_reynolds
+  end
+  self_brittany_reynolds["Brittany Reynolds"]
+  parents --> self_brittany_reynolds
+  click p_chris_david_reynolds "./chris-david-reynolds"
+  click p_christy_chris_reynolds "./christy-chris-reynolds"
+  class self_brittany_reynolds self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/chris-david-reynolds|Chris David Reynolds]] (b. May 3, 1965)

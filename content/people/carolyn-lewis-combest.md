@@ -10,6 +10,35 @@ Birth place: Dixons Mills, Alabama
 
 Also recorded as Carolyn Combest Bailey, Carolyn Lewis Combest Bailey.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_lewis_lafayette_combest["Lewis Lafayette Combest"]
+    p_frances_myrl_norris["Frances Myrl Norris"]
+    p_lewis_lafayette_combest --- p_frances_myrl_norris
+  end
+  subgraph home[" "]
+    direction LR
+    self_carolyn_lewis_combest["Carolyn Lewis Combest"] --- s_james_bailey["James Bailey"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_mischell_gean_bailey["Mischell Gean Bailey"]
+    c_sherri_gayle_bailey["Sherri Gayle Bailey"]
+    c_mischell_gean_bailey ~~~ c_sherri_gayle_bailey
+  end
+  click c_mischell_gean_bailey "./mischell-gean-bailey"
+  click c_sherri_gayle_bailey "./sherri-gayle-bailey"
+  home --> kidsr1
+  click s_james_bailey "./james-bailey"
+  click p_lewis_lafayette_combest "./lewis-lafayette-combest"
+  click p_frances_myrl_norris "./frances-myrl-norris"
+  class self_carolyn_lewis_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/lewis-lafayette-combest|Lewis Lafayette Combest]] (February 13, 1918 – March 25, 2001)

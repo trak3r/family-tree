@@ -6,6 +6,26 @@ title: "James Bailey"
 
 b. January 3, 1943
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_james_bailey["James Bailey"] --- s_carolyn_lewis_combest["Carolyn Lewis Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_mischell_gean_bailey["Mischell Gean Bailey"]
+    c_sherri_gayle_bailey["Sherri Gayle Bailey"]
+    c_mischell_gean_bailey ~~~ c_sherri_gayle_bailey
+  end
+  click c_mischell_gean_bailey "./mischell-gean-bailey"
+  click c_sherri_gayle_bailey "./sherri-gayle-bailey"
+  home --> kidsr1
+  click s_carolyn_lewis_combest "./carolyn-lewis-combest"
+  class self_james_bailey self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

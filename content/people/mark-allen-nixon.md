@@ -6,6 +6,22 @@ title: "Mark Allen Nixon"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_douglas_smith_martin["Douglas Smith Martin"]
+    p_glenda_ann_davis["Glenda Ann Davis"]
+    p_douglas_smith_martin --- p_glenda_ann_davis
+  end
+  self_mark_allen_nixon["Mark Allen Nixon"]
+  parents --> self_mark_allen_nixon
+  click p_douglas_smith_martin "./douglas-smith-martin"
+  click p_glenda_ann_davis "./glenda-ann-davis"
+  class self_mark_allen_nixon self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/douglas-smith-martin|Douglas Smith Martin]] (b. April 10, 1944)

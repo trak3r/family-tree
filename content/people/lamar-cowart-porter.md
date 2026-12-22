@@ -6,6 +6,26 @@ title: "Lamar Cowart Porter"
 
 April 28, 1927 – 2012
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_lamar_cowart_porter["Lamar Cowart Porter"] --- s_hazel_mary_combest["Hazel Mary Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_dennis_lamar_porter["Dennis Lamar Porter"]
+    c_barry_hercial_porter["Barry Hercial Porter"]
+    c_dennis_lamar_porter ~~~ c_barry_hercial_porter
+  end
+  click c_dennis_lamar_porter "./dennis-lamar-porter"
+  click c_barry_hercial_porter "./barry-hercial-porter"
+  home --> kidsr1
+  click s_hazel_mary_combest "./hazel-mary-combest"
+  class self_lamar_cowart_porter self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

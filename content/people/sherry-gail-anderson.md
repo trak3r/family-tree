@@ -8,6 +8,26 @@ b. October 13, 1951
 
 Also recorded as Gail Keele, Sherry Gail Anderson.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_sherry_gail_anderson["Sherry Gail Anderson"] --- s_thomas_george_combest["Thomas George Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_crystal_combest["Crystal Combest"]
+    c_megan_combest["Megan Combest"]
+    c_crystal_combest ~~~ c_megan_combest
+  end
+  click c_crystal_combest "./crystal-combest"
+  click c_megan_combest "./megan-combest"
+  home --> kidsr1
+  click s_thomas_george_combest "./thomas-george-combest"
+  class self_sherry_gail_anderson self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

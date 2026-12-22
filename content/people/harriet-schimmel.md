@@ -8,6 +8,30 @@ October 8, 1878 – November 15, 1953
 
 Birth place: Germany
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_harriet_schimmel["Harriet Schimmel"] --- s_thomas_davis_wales["Thomas Davis"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_john_thomas_davis["John Thomas Davis"]
+    c_james_evans_davis["James Evans Davis"]
+    c_nellie_mae_davis["Nellie Mae Davis"]
+    c_thomas_davis_1917["Thomas Davis"]
+    c_john_thomas_davis ~~~ c_james_evans_davis ~~~ c_nellie_mae_davis ~~~ c_thomas_davis_1917
+  end
+  click c_john_thomas_davis "./john-thomas-davis"
+  click c_james_evans_davis "./james-evans-davis"
+  click c_nellie_mae_davis "./nellie-mae-davis"
+  click c_thomas_davis_1917 "./thomas-davis-1917"
+  home --> kidsr1
+  click s_thomas_davis_wales "./thomas-davis-wales"
+  class self_harriet_schimmel self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

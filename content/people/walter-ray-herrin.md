@@ -6,6 +6,26 @@ title: "Walter Ray Herrin"
 
 Dates not recorded.
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_walter_ray_herrin["Walter Ray Herrin"] --- s_patricia_kaye_combest["Patricia Kaye Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_gregory_allen_herrin["Gregory Allen Herrin"]
+    c_jason_scott_herrin["Jason Scott Herrin"]
+    c_gregory_allen_herrin ~~~ c_jason_scott_herrin
+  end
+  click c_gregory_allen_herrin "./gregory-allen-herrin"
+  click c_jason_scott_herrin "./jason-scott-herrin"
+  home --> kidsr1
+  click s_patricia_kaye_combest "./patricia-kaye-combest"
+  class self_walter_ray_herrin self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

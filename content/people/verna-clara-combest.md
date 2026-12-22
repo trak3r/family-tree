@@ -6,6 +6,37 @@ title: "Verna Clara Combest"
 
 October 27, 1921 – August 27, 1992
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_george_franklin_combest["George Franklin Combest"]
+    p_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+    p_george_franklin_combest --- p_bessie_blanche_boutwell
+  end
+  subgraph home[" "]
+    direction LR
+    self_verna_clara_combest["Verna Clara Combest"] --- s_charles_joseph_tennancour["Charles Joseph Tennancour"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_donna_lynne_tennancour["Donna Lynne Tennancour"]
+    c_sandra_lee_tennancour["Sandra Lee Tennancour"]
+    c_shirley_ann_tennancour["Shirley Ann Tennancour"]
+    c_donna_lynne_tennancour ~~~ c_sandra_lee_tennancour ~~~ c_shirley_ann_tennancour
+  end
+  click c_donna_lynne_tennancour "./donna-lynne-tennancour"
+  click c_sandra_lee_tennancour "./sandra-lee-tennancour"
+  click c_shirley_ann_tennancour "./shirley-ann-tennancour"
+  home --> kidsr1
+  click s_charles_joseph_tennancour "./charles-joseph-tennancour"
+  click p_george_franklin_combest "./george-franklin-combest"
+  click p_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  class self_verna_clara_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)

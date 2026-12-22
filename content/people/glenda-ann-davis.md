@@ -6,6 +6,32 @@ title: "Glenda Ann Davis"
 
 b. July 14, 1951
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_charles_wilson_davis["Charles Wilson Davis"]
+    p_helen_joyce_combest["Helen Joyce Combest"]
+    p_charles_wilson_davis --- p_helen_joyce_combest
+  end
+  subgraph home[" "]
+    direction LR
+    self_glenda_ann_davis["Glenda Ann Davis"] --- s_douglas_smith_martin["Douglas Smith Martin"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_mark_allen_nixon["Mark Allen Nixon"]
+  end
+  click c_mark_allen_nixon "./mark-allen-nixon"
+  home --> kidsr1
+  click s_douglas_smith_martin "./douglas-smith-martin"
+  click p_charles_wilson_davis "./charles-wilson-davis"
+  click p_helen_joyce_combest "./helen-joyce-combest"
+  class self_glenda_ann_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/charles-wilson-davis|Charles Wilson Davis]] (October 19, 1923 – September 4, 1991)

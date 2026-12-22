@@ -6,6 +6,30 @@ title: "Charles Wilson Davis"
 
 October 19, 1923 – September 4, 1991
 
+```mermaid
+flowchart TB
+  subgraph home[" "]
+    direction LR
+    self_charles_wilson_davis["Charles Wilson Davis"] --- s_helen_joyce_combest["Helen Joyce Combest"]
+  end
+  subgraph kidsr1[" "]
+    direction LR
+    c_charles_micheal_davis["Charles Micheal Davis"]
+    c_glenda_ann_davis["Glenda Ann Davis"]
+    c_david_wayne_davis["David Wayne Davis"]
+    c_cheryl_davis["Cheryl Davis"]
+    c_charles_micheal_davis ~~~ c_glenda_ann_davis ~~~ c_david_wayne_davis ~~~ c_cheryl_davis
+  end
+  click c_charles_micheal_davis "./charles-micheal-davis"
+  click c_glenda_ann_davis "./glenda-ann-davis"
+  click c_david_wayne_davis "./david-wayne-davis"
+  click c_cheryl_davis "./cheryl-davis"
+  home --> kidsr1
+  click s_helen_joyce_combest "./helen-joyce-combest"
+  class self_charles_wilson_davis self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 None recorded.

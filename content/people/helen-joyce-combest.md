@@ -6,6 +6,39 @@ title: "Helen Joyce Combest"
 
 November 2, 1928 – July 9, 2005
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_george_franklin_combest["George Franklin Combest"]
+    p_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+    p_george_franklin_combest --- p_bessie_blanche_boutwell
+  end
+  subgraph home[" "]
+    direction LR
+    self_helen_joyce_combest["Helen Joyce Combest"] --- s_charles_wilson_davis["Charles Wilson Davis"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_charles_micheal_davis["Charles Micheal Davis"]
+    c_glenda_ann_davis["Glenda Ann Davis"]
+    c_david_wayne_davis["David Wayne Davis"]
+    c_cheryl_davis["Cheryl Davis"]
+    c_charles_micheal_davis ~~~ c_glenda_ann_davis ~~~ c_david_wayne_davis ~~~ c_cheryl_davis
+  end
+  click c_charles_micheal_davis "./charles-micheal-davis"
+  click c_glenda_ann_davis "./glenda-ann-davis"
+  click c_david_wayne_davis "./david-wayne-davis"
+  click c_cheryl_davis "./cheryl-davis"
+  home --> kidsr1
+  click s_charles_wilson_davis "./charles-wilson-davis"
+  click p_george_franklin_combest "./george-franklin-combest"
+  click p_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  class self_helen_joyce_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)

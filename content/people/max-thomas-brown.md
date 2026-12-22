@@ -8,6 +8,32 @@ title: "Max Thomas Brown"
 
 Also recorded as Max Brown.
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_joseph_andrew_brown["Joseph Andrew Brown"]
+    p_cecil_clyde_steitz["Cecil Clyde Steitz"]
+    p_joseph_andrew_brown --- p_cecil_clyde_steitz
+  end
+  subgraph home[" "]
+    direction LR
+    self_max_thomas_brown["Max Thomas Brown"] --- s_rita_ann_stack_brown["Rita Ann Stack Brown"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_marie_cecile_brown["Marie Cecile Brown"]
+  end
+  click c_marie_cecile_brown "./marie-cecile-brown"
+  home --> kidsr1
+  click s_rita_ann_stack_brown "./rita-ann-stack-brown"
+  click p_joseph_andrew_brown "./joseph-andrew-brown"
+  click p_cecil_clyde_steitz "./cecil-clyde-steitz"
+  class self_max_thomas_brown self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/joseph-andrew-brown|Joseph Andrew Brown]] (1891 – 1967)

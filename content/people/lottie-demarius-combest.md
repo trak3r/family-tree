@@ -6,6 +6,37 @@ title: "Lottie Demarius Combest"
 
 February 28, 1916 – August 2, 2013
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_george_franklin_combest["George Franklin Combest"]
+    p_bessie_blanche_boutwell["Bessie Blanche Boutwell"]
+    p_george_franklin_combest --- p_bessie_blanche_boutwell
+  end
+  subgraph home[" "]
+    direction LR
+    self_lottie_demarius_combest["Lottie Demarius Combest"] --- s_sam_davis_reynolds["Sam Davis Reynolds"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_beth_reynolds["Beth Reynolds"]
+    c_william_james_reynolds["William James Reynolds"]
+    c_david_sam_reynolds["David Sam Reynolds"]
+    c_beth_reynolds ~~~ c_william_james_reynolds ~~~ c_david_sam_reynolds
+  end
+  click c_beth_reynolds "./beth-reynolds"
+  click c_william_james_reynolds "./william-james-reynolds"
+  click c_david_sam_reynolds "./david-sam-reynolds"
+  home --> kidsr1
+  click s_sam_davis_reynolds "./sam-davis-reynolds"
+  click p_george_franklin_combest "./george-franklin-combest"
+  click p_bessie_blanche_boutwell "./bessie-blanche-boutwell"
+  class self_lottie_demarius_combest self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)

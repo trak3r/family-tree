@@ -6,6 +6,35 @@ title: "Beth Reynolds"
 
 b. February 2, 1940
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_sam_davis_reynolds["Sam Davis Reynolds"]
+    p_lottie_demarius_combest["Lottie Demarius Combest"]
+    p_sam_davis_reynolds --- p_lottie_demarius_combest
+  end
+  subgraph home[" "]
+    direction LR
+    self_beth_reynolds["Beth Reynolds"] --- s_george_wayne_brown["George Wayne Brown"]
+  end
+  parents --> home
+  subgraph kidsr1[" "]
+    direction LR
+    c_steven_wayne_brown["Steven Wayne Brown"]
+    c_stuart_wayne_brown["Stuart Wayne Brown"]
+    c_steven_wayne_brown ~~~ c_stuart_wayne_brown
+  end
+  click c_steven_wayne_brown "./steven-wayne-brown"
+  click c_stuart_wayne_brown "./stuart-wayne-brown"
+  home --> kidsr1
+  click s_george_wayne_brown "./george-wayne-brown"
+  click p_sam_davis_reynolds "./sam-davis-reynolds"
+  click p_lottie_demarius_combest "./lottie-demarius-combest"
+  class self_beth_reynolds self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/sam-davis-reynolds|Sam Davis Reynolds]] (March 2, 1908 – October 31, 1997)

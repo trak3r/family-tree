@@ -6,6 +6,43 @@ title: "Steven Addison Foster"
 
 December 17, 1956 – November 15, 1992
 
+```mermaid
+flowchart TB
+  subgraph parents["Parents"]
+    direction LR
+    p_joe_duane_foster["Joe Duane Foster"]
+    p_mary_ella_davis["Mary Ella Davis"]
+    p_joe_duane_foster --- p_mary_ella_davis
+  end
+  self_steven_addison_foster["Steven Addison Foster"]
+  parents --> self_steven_addison_foster
+  s_colleen_howard["Colleen Howard"]
+  self_steven_addison_foster --- s_colleen_howard
+  click s_colleen_howard "./colleen-howard"
+  subgraph u1r1[" "]
+    direction LR
+    c_stacy_lynn_foster["Stacy Lynn Foster"]
+  end
+  click c_stacy_lynn_foster "./stacy-lynn-foster"
+  s_colleen_howard --> u1r1
+  s_jennifer_huff["Jennifer Huff"]
+  self_steven_addison_foster --- s_jennifer_huff
+  click s_jennifer_huff "./jennifer-huff"
+  subgraph u3r1["Other parent not recorded"]
+    direction LR
+    c_steven_addison_foster_ii["Steven Addison Foster II"]
+    c_sara_lee_foster["Sara Lee Foster"]
+    c_steven_addison_foster_ii ~~~ c_sara_lee_foster
+  end
+  click c_steven_addison_foster_ii "./steven-addison-foster-ii"
+  click c_sara_lee_foster "./sara-lee-foster"
+  self_steven_addison_foster --> u3r1
+  click p_joe_duane_foster "./joe-duane-foster"
+  click p_mary_ella_davis "./mary-ella-davis"
+  class self_steven_addison_foster self
+  classDef self stroke-width:2px
+```
+
 ## Parents
 
 - [[people/joe-duane-foster|Joe Duane Foster]] (March 27, 1928 – December 17, 1993)
