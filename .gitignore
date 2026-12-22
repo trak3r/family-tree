@@ -1,0 +1,9 @@
+.DS_Store
+.tmp-*
+.tmp-crops/
+__pycache__/
+*.pyc
+node_modules/
+public/
+.quartz/
+.quartz-cache/

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Davis family tree</title>
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="eyebrow">Davis family tree</p>
+        <h1>Davis family tree</h1>
+      </div>
+      <label class="search">
+        <span>Find a person</span>
+        <input id="search" type="search" placeholder="Name, year, or place" autocomplete="off" />
+      </label>
+    </header>
+
+    <main>
+      <section class="panel pedigree-panel">
+        <div class="panel-head">
+          <h2 id="pedigree-title">Pedigree</h2>
+          <button id="home" type="button">Back to Thomas</button>
+        </div>
+        <div id="pedigree" class="pedigree"></div>
+      </section>
+
+      <aside class="side">
+        <section class="panel">
+          <h2>Person</h2>
+          <div id="person"></div>
+        </section>
+        <section class="panel">
+          <h2>Matches</h2>
+          <ul id="matches" class="matches"></ul>
+        </section>
+        <section class="panel">
+          <h2>Open questions</h2>
+          <ul id="questions" class="questions"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

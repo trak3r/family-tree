@@ -1,0 +1,39 @@
+---
+title: "Carolyn Lewis Combest"
+---
+
+# Carolyn Lewis Combest
+
+June 22, 1943 – August 11, 2003
+
+Birth place: Dixons Mills, Alabama
+
+Also recorded as Carolyn Combest Bailey, Carolyn Lewis Combest Bailey.
+
+## Parents
+
+- [[people/lewis-lafayette-combest|Lewis Lafayette Combest]] (February 13, 1918 – March 25, 2001)
+- [[people/frances-myrl-norris|Frances Myrl Norris]] (October 13, 1918 – July 12, 2000)
+
+## Spouses
+
+- [[people/james-bailey|James Bailey]] (b. January 3, 1943)
+
+## Children
+
+- [[people/mischell-gean-bailey|Mischell Gean Bailey]] (b. November 18, 1968)
+- [[people/sherri-gayle-bailey|Sherri Gayle Bailey]] (b. May 4, 1970)
+
+## Notes
+
+The chart draws her on Lottie Reynolds's branch and still uses the Combest surname. Her 2003 obituary, Find a Grave, and a 1998 Dixons Mills news item place her as the daughter of Lewis and Frances Combest and the sister of Thomas Combest. She married James Bailey. Buried at Dunning Cemetery.
+
+The chart reads May 22, 1943. Find a Grave and a Social Security death-index listing give June 22, 1943.
+
+Democrat-Reporter and Find a Grave give August 11, 2003, in Gulfport. A Sun Herald death-notice index gives August 14, 2003.
+
+## Sources
+
+- Combes / Combest descendant chart
+- Find a Grave memorials for the Combest family
+- [Democrat-Reporter, August 21, 2003, Carolyn Lewis Combest Bailey obituary](https://drp.stparchive.com/Archive/DRP/DRP08212003P12.php)

@@ -1,0 +1,8 @@
+extends: default
+configuration:
+  pageTitle: Davis family tree
+  baseUrl: trak3r.github.io/family-tree
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
