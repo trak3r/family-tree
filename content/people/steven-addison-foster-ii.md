@@ -18,6 +18,10 @@ None recorded.
 
 None recorded.
 
+## Notes
+
+Born after Steven’s 1975 marriage to Dessie C. Howard and before his 1982 marriage to Jennifer L. Huff. No record found so far names his mother.
+
 ## Sources
 
 - Handwritten Davis pedigree

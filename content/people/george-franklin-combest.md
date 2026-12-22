@@ -4,7 +4,7 @@ title: "George Franklin Combest"
 
 # George Franklin Combest
 
-November 12, 1881 – May 5, 1971
+November 12, 1881 – May 24, 1971
 
 Also recorded as George Combest.
 
@@ -30,7 +30,7 @@ Also recorded as George Combest.
 
 ## Notes
 
-The chart reads May 5, 1971. The Twistwood transcription and Find a Grave give May 24, 1971.
+The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. The chart reads May 5, 1971.
 
 ## Sources
 

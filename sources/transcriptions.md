@@ -10,7 +10,7 @@ Root couple:
 
 - James Combest & Demarius Lewis
 - George Franklin Combest (November 12, 1881 – May 5, 1971) & Bessie Blanche Boutwell (November 9, 1889 – September 20, 198?)
-  - Later check: Twistwood Cemetery and Find a Grave give Bessie’s death as September 20, 1986. The same sources give George’s death as May 24, 1971, while the chart reads May 5.
+  - Later check: Twistwood Cemetery and Find a Grave give Bessie’s death as September 20, 1986. The same sources give George’s death as May 24, 1971. The tree uses May 24. The chart reads May 5.
 
 Children of George Franklin and Bessie Blanche, as laid out on the chart:
 
@@ -21,7 +21,7 @@ Children of George Franklin and Bessie Blanche, as laid out on the chart:
 - Verna Clara Combest (October 27, 1921 – August 27, 1992) & Charles Joseph Tennancour (August 15, 1923 – December 29, 1983)
 - Bessie Mae Combest (May 11, 1926 –), with three marriages listed
 - Helen Joyce Combest (November 2, 1928 –) & Charles Wilson Davis (October 19, 1923 – September 4, 1991). A handwritten “8/05?” appears beside Helen’s name.
-  - Later check: Twistwood and Find a Grave give Helen Joyce Combest Davis, November 2, 1928 – July 9, 2005. The handwritten month is still unresolved.
+  - Later check: Twistwood and Find a Grave give Helen Joyce Combest Davis, November 2, 1928 – July 9, 2005. The handwritten mark is treated as a misreading of that July death.
 - Hazel Mary Combest (November 2, 1928 –) & Lamar Cowart Porter (April 28, 1927 –)
 - Infant boy Combest, listed on its own line directly under Hazel’s family, at the same indent as the other children of George and Bessie, with no descendants of his own. Name and dates are still unknown.
 
@@ -77,8 +77,10 @@ The handwritten notes say Thomas Davis was from Wales and Harriet Schimmel was f
 
 ## Research notes, December 22, 2026
 
-- Carolyn Lewis Combest is drawn on Lottie Reynolds’s branch, married to James Bailey, with children Mischell Gean Bailey and Sherri Gayle Bailey. Her August 2003 obituary names her Carolyn Lewis Combest Bailey, says she was preceded in death by her parents Lewis and Frances Combest, and names her brother Thomas Combest. Find a Grave lists her as a child of Lewis L. Combest and Frances M. Norris Combest, born June 22, 1943, died August 11, 2003. The chart birth date reads May 22, 1943. The tree now places her with Lewis and Frances.
+- Carolyn Lewis Combest is drawn on Lottie Reynolds’s branch, married to James Bailey, with children Mischell Gean Bailey and Sherri Gayle Bailey. Her August 2003 obituary names her Carolyn Lewis Combest Bailey, says she was preceded in death by her parents Lewis and Frances Combest, and names her brother Thomas Combest. Find a Grave lists her as a child of Lewis L. Combest and Frances M. Norris Combest, born June 22, 1943, died August 11, 2003. The chart birth date reads May 22, 1943. The tree uses June 22 and places her with Lewis and Frances.
 - Crystal Combest Cliburn’s 2014 obituary names her parents as Thomas (Charlene) Combest and Gail (Stuart) Keele, and her sister as Megan. That supports Crystal and Megan as children of Thomas and Sherry Gail Anderson, with Charlene as Thomas’s later wife.
-- The handwritten Davis pedigree gives Steven Addison Foster only a birth date. Oak Grove Cemetery lists Steven Addison Foster, December 17, 1956 – November 15, 1992, father Joe Foster, and Sara Lee Foster, April 25, 1985 – July 26, 1985, father Steven A. Foster, in the same lot. The mothers of Steven’s children are still unnamed.
+- The handwritten Davis pedigree gives Steven Addison Foster only a birth date. Oak Grove Cemetery lists Steven Addison Foster, December 17, 1956 – November 15, 1992, father Joe Foster, and Sara Lee Foster, April 25, 1985 – July 26, 1985, father Steven A. Foster, in the same lot.
+- The Ohio marriage index records Steven A. Foster, age 18, marrying Dessie C. Howard, age 17, in Delaware County on July 28, 1975, and marrying Jennifer L. Huff, age 22, in Franklin County on May 27, 1982. The pedigree calls the wives Colleen Howard and Jennifer Huff. Dessie C. Foster remarried in Delaware County on October 8, 1982. Alma Howard’s 2014 obituary names her daughter Dessie Colleen.
+- A Delaware County marriage record for May 12, 2001, names a bride born November 22, 1974, father Foster, Steven A., and mother Howard, Dessie C. The license lists the bride as Stacy Kelly. The tree treats her as Stacy Lynn Foster and places Stacy with Steven and Colleen Howard. Steven Addison Foster II and Sara Lee Foster are still unassigned to a mother.
 - Find a Grave names George Franklin Combest’s parents as James Madison Combest, May 22, 1839 – April 3, 1931, and Damaris Lewis Combest, November 9, 1845 – April 18, 1915. The chart spells the mother Demarius Lewis.
-- Page 2 of the 2012 Ancestry printout was not recovered.
+- The 2012 Ancestry printout is page 1 of 2. Page 1 is the only page available.

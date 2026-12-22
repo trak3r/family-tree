@@ -39,3 +39,15 @@ Lists Bessie Blanche Boutwell Combest, George Franklin Combest, and Helen Joyce 
 ## [Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
 
 ## [Oak Grove Cemetery burial listing, Delaware, Ohio](https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm)
+
+## [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
+
+Checked December 22, 2026. Records Steven A. Foster’s marriages to Dessie C. Howard in 1975 and Jennifer L. Huff in 1982, and Dessie C. Foster’s 1982 remarriage.
+
+## [Delaware County, Ohio, marriage record, May 12, 2001](https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf)
+
+Case 00201177PML. The bride’s birth date is November 22, 1974. The record names her father as Foster, Steven A., and her mother as Howard, Dessie C.
+
+## [Alma Howard obituary, Delaware Gazette, March 2014](https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095)
+
+Names her daughter Dessie Colleen, of the Galena and Sunbury Howard family.

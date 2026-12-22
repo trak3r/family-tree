@@ -28,7 +28,7 @@ Also recorded as Carolyn Combest Bailey, Carolyn Lewis Combest Bailey.
 
 The chart draws her on Lottie Reynolds's branch and still uses the Combest surname. Her 2003 obituary, Find a Grave, and a 1998 Dixons Mills news item place her as the daughter of Lewis and Frances Combest and the sister of Thomas Combest. She married James Bailey. Buried at Dunning Cemetery.
 
-The chart reads May 22, 1943. Find a Grave and a Social Security death-index listing give June 22, 1943.
+The tree uses June 22, 1943, from Find a Grave and a Social Security death-index listing. The chart reads May 22, 1943.
 
 Democrat-Reporter and Find a Grave give August 11, 2003, in Gulfport. A Sun Herald death-notice index gives August 14, 2003.
 

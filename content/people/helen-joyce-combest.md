@@ -8,7 +8,7 @@ November 2, 1928 – July 9, 2005
 
 ## Parents
 
-- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 5, 1971)
+- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)
 - [[people/bessie-blanche-boutwell|Bessie Blanche Boutwell]] (November 9, 1889 – September 20, 1986)
 
 ## Spouses
@@ -24,7 +24,7 @@ November 2, 1928 – July 9, 2005
 
 ## Notes
 
-Twin of Hazel Mary Combest. Handwritten 8/05? appears beside the name. Twistwood, Find a Grave, and a Social Security record cited there give July 9, 2005.
+Twin of Hazel Mary Combest. The tree uses July 9, 2005, from Twistwood, Find a Grave, and a Social Security record cited there. The handwritten 8/05? beside her name is treated as a misreading of that July death.
 
 ## Sources
 

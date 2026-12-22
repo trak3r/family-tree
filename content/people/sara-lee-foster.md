@@ -20,7 +20,7 @@ None recorded.
 
 ## Notes
 
-Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. Mother is not named.
+Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. She was born after Steven’s 1982 marriage to Jennifer L. Huff. No record found so far names her mother.
 
 ## Sources
 

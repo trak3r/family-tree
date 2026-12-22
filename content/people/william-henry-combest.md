@@ -8,7 +8,7 @@ May 15, 1913 – December 5, 1989
 
 ## Parents
 
-- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 5, 1971)
+- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)
 - [[people/bessie-blanche-boutwell|Bessie Blanche Boutwell]] (November 9, 1889 – September 20, 1986)
 
 ## Spouses

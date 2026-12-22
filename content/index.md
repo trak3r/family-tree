@@ -12,9 +12,5 @@ Browse [[people/|all people]], or use search and the graph to move between relat
 
 ## Open questions
 
-- Helen Joyce Davis died July 9, 2005, but the handwritten mark beside her name still reads 8/05?.
-- Carolyn Lewis Combest's chart birth date is May 22, 1943. Find a Grave and a death-index listing give June 22, 1943.
-- George Franklin Combest's chart death date is May 5, 1971. The cemetery transcription and Find a Grave give May 24, 1971.
 - Infant boy Combest is drawn as a sibling of Hazel Mary, but his name and dates are still unknown.
-- Steven Addison Foster lists both Colleen Howard and Jennifer Huff. The chart does not say which marriage belongs to Stacy Lynn or Steven Addison II, and Sara Lee Foster's mother is also unnamed.
-- Ancestry printout is page 1 of 2; page 2 is missing.
+- Steven Addison Foster II and Sara Lee Foster are still not assigned to a mother. Stacy Lynn Foster’s 2001 marriage record names her mother as Dessie C. Howard, the wife Steven married in 1975. Steven married Jennifer L. Huff in 1982. No record found so far names the mother of Steven Addison II, born in 1978, or of Sara Lee, born in 1985.

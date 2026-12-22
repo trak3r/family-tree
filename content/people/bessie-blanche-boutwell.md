@@ -12,7 +12,7 @@ None recorded.
 
 ## Spouses
 
-- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 5, 1971)
+- [[people/george-franklin-combest|George Franklin Combest]] (November 12, 1881 – May 24, 1971)
 
 ## Children
 

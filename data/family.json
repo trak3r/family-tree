@@ -56,6 +56,24 @@
       "id": "oak-grove",
       "title": "Oak Grove Cemetery burial listing, Delaware, Ohio",
       "url": "https://www.interment.net/data/us/oh/delaware/oakgrove/oakgrove_fofy.htm"
+    },
+    {
+      "id": "ohio-marriage-index",
+      "title": "Ohio marriage index, Henschen and Associates",
+      "url": "https://hacourts.henschen.com/VitStats/",
+      "notes": "Checked December 22, 2026. Records Steven A. Foster’s marriages to Dessie C. Howard in 1975 and Jennifer L. Huff in 1982, and Dessie C. Foster’s 1982 remarriage."
+    },
+    {
+      "id": "delaware-marriage-2001",
+      "title": "Delaware County, Ohio, marriage record, May 12, 2001",
+      "url": "https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf",
+      "notes": "Case 00201177PML. The bride’s birth date is November 22, 1974. The record names her father as Foster, Steven A., and her mother as Howard, Dessie C."
+    },
+    {
+      "id": "alma-howard-obit",
+      "title": "Alma Howard obituary, Delaware Gazette, March 2014",
+      "url": "https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095",
+      "notes": "Names her daughter Dessie Colleen, of the Galena and Sunbury Howard family."
     }
   ],
   "people": [
@@ -96,7 +114,7 @@
       "name": "George Franklin Combest",
       "sex": "M",
       "birth": "1881-11-12",
-      "death": "1971-05-05",
+      "death": "1971-05-24",
       "aka": [
         "George Combest"
       ],
@@ -106,7 +124,7 @@
         "findagrave-combest",
         "twistwood"
       ],
-      "deathNote": "The chart reads May 5, 1971. The Twistwood transcription and Find a Grave give May 24, 1971."
+      "deathNote": "The tree uses May 24, 1971, from the Twistwood transcription and Find a Grave. The chart reads May 5, 1971."
     },
     {
       "id": "bessie-blanche-boutwell",
@@ -233,7 +251,7 @@
       "name": "Helen Joyce Combest",
       "sex": "F",
       "birth": "1928-11-02",
-      "notes": "Twin of Hazel Mary Combest. Handwritten 8/05? appears beside the name. Twistwood, Find a Grave, and a Social Security record cited there give July 9, 2005.",
+      "notes": "Twin of Hazel Mary Combest. The tree uses July 9, 2005, from Twistwood, Find a Grave, and a Social Security record cited there. The handwritten 8/05? beside her name is treated as a misreading of that July death.",
       "sources": [
         "combest-chart",
         "findagrave-combest",
@@ -650,7 +668,7 @@
         "findagrave-combest",
         "democrat-reporter-2003"
       ],
-      "birthNote": "The chart reads May 22, 1943. Find a Grave and a Social Security death-index listing give June 22, 1943.",
+      "birthNote": "The tree uses June 22, 1943, from Find a Grave and a Social Security death-index listing. The chart reads May 22, 1943.",
       "birthPlace": "Dixons Mills, Alabama",
       "death": "2003-08-11",
       "deathNote": "Democrat-Reporter and Find a Grave give August 11, 2003, in Gulfport. A Sun Herald death-notice index gives August 14, 2003.",
@@ -1291,25 +1309,38 @@
       "birth": "1956-12-17",
       "sources": [
         "davis-chart",
-        "oak-grove"
+        "oak-grove",
+        "ohio-marriage-index"
       ],
       "death": "1992-11-15",
-      "notes": "The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster."
+      "notes": "The handwritten pedigree gives only the birth date. Oak Grove Cemetery lists Steven Addison Foster, born December 17, 1956, died November 15, 1992, father Joe Foster. The Ohio marriage index records his marriage to Dessie C. Howard on July 28, 1975, in Delaware County, and his marriage to Jennifer L. Huff on May 27, 1982, in Franklin County. The chart calls the first wife Colleen Howard."
     },
     {
       "id": "colleen-howard",
       "name": "Colleen Howard",
       "sex": "F",
+      "aka": [
+        "Dessie C. Howard",
+        "Dessie Colleen Howard"
+      ],
+      "notes": "The handwritten pedigree names her Colleen Howard. The Ohio marriage index records Steven A. Foster, age 18, marrying Dessie C. Howard, age 17, both of Delaware County, on July 28, 1975. She remarried as Dessie C. Foster on October 8, 1982, also in Delaware County. Alma Howard’s 2014 obituary names her daughter Dessie Colleen. No Ohio marriage was found for a bride named Colleen Howard and a groom named Steven Foster.",
       "sources": [
-        "davis-chart"
+        "davis-chart",
+        "ohio-marriage-index",
+        "alma-howard-obit"
       ]
     },
     {
       "id": "jennifer-huff",
       "name": "Jennifer Huff",
       "sex": "F",
+      "aka": [
+        "Jennifer L. Huff"
+      ],
+      "notes": "The handwritten pedigree names her Jennifer Huff. The Ohio marriage index records Steven A. Foster, age 25, marrying Jennife L. Huff, age 22, both of Franklin County, on May 27, 1982. The index truncates Jennifer to seven letters. Her earlier marriage is not identified here.",
       "sources": [
-        "davis-chart"
+        "davis-chart",
+        "ohio-marriage-index"
       ]
     },
     {
@@ -1317,6 +1348,7 @@
       "name": "Steven Addison Foster II",
       "sex": "M",
       "birth": "1978-12-14",
+      "notes": "Born after Steven’s 1975 marriage to Dessie C. Howard and before his 1982 marriage to Jennifer L. Huff. No record found so far names his mother.",
       "sources": [
         "davis-chart"
       ]
@@ -1326,8 +1358,11 @@
       "name": "Stacy Lynn Foster",
       "sex": "F",
       "birth": "1974-11-22",
+      "notes": "A Delaware County marriage record from May 12, 2001, names a bride born November 22, 1974, in Franklin County, with father Foster, Steven A., and mother Howard, Dessie C. The license lists the bride as Stacy Kelly. That birth date matches Stacy Lynn Foster, and Dessie C. Howard is the wife Steven married in 1975.",
       "sources": [
-        "davis-chart"
+        "davis-chart",
+        "delaware-marriage-2001",
+        "ohio-marriage-index"
       ]
     },
     {
@@ -1485,7 +1520,7 @@
       "sex": "F",
       "birth": "1985-04-25",
       "death": "1985-07-26",
-      "notes": "Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. Mother is not named.",
+      "notes": "Not on the handwritten pedigree. Oak Grove Cemetery lists Sara Lee Foster, father Steven A. Foster, in the same lot as Steven Addison Foster. She was born after Steven’s 1982 marriage to Jennifer L. Huff. No record found so far names her mother.",
       "sources": [
         "oak-grove"
       ]
@@ -1987,7 +2022,11 @@
         "steven-addison-foster",
         "colleen-howard"
       ],
-      "children": []
+      "marriage": "1975-07-28",
+      "children": [
+        "stacy-lynn-foster"
+      ],
+      "notes": "Ohio marriage index: Steven A. Foster and Dessie C. Howard, Delaware County, July 28, 1975. Stacy Lynn is placed here because her 2001 marriage record names her mother as Dessie C. Howard."
     },
     {
       "id": "f-steven-jennifer",
@@ -1995,7 +2034,9 @@
         "steven-addison-foster",
         "jennifer-huff"
       ],
-      "children": []
+      "marriage": "1982-05-27",
+      "children": [],
+      "notes": "Ohio marriage index: Steven A. Foster and Jennifer L. Huff, Franklin County, May 27, 1982. No child is assigned to this marriage yet."
     },
     {
       "id": "f-steven-foster-children",
@@ -2004,10 +2045,9 @@
       ],
       "children": [
         "steven-addison-foster-ii",
-        "stacy-lynn-foster",
         "sara-lee-foster"
       ],
-      "notes": "Chart lists Stacy Lynn and Steven Addison II under Steven without naming the mother. Sara Lee is added from the Oak Grove listing and is also unassigned to a mother."
+      "notes": "The chart lists Steven Addison II under Steven without naming the mother. Sara Lee is added from the Oak Grove listing. Neither mother has been confirmed."
     },
     {
       "id": "f-robert-elizabeth-brown",
@@ -2081,11 +2121,7 @@
     }
   ],
   "openQuestions": [
-    "Helen Joyce Davis died July 9, 2005, but the handwritten mark beside her name still reads 8/05?.",
-    "Carolyn Lewis Combest's chart birth date is May 22, 1943. Find a Grave and a death-index listing give June 22, 1943.",
-    "George Franklin Combest's chart death date is May 5, 1971. The cemetery transcription and Find a Grave give May 24, 1971.",
     "Infant boy Combest is drawn as a sibling of Hazel Mary, but his name and dates are still unknown.",
-    "Steven Addison Foster lists both Colleen Howard and Jennifer Huff. The chart does not say which marriage belongs to Stacy Lynn or Steven Addison II, and Sara Lee Foster's mother is also unnamed.",
-    "Ancestry printout is page 1 of 2; page 2 is missing."
+    "Steven Addison Foster II and Sara Lee Foster are still not assigned to a mother. Stacy Lynn Foster’s 2001 marriage record names her mother as Dessie C. Howard, the wife Steven married in 1975. Steven married Jennifer L. Huff in 1982. No record found so far names the mother of Steven Addison II, born in 1978, or of Sara Lee, born in 1985."
   ]
 }

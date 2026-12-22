@@ -6,18 +6,26 @@ title: "Jennifer Huff"
 
 Dates not recorded.
 
+Also recorded as Jennifer L. Huff.
+
 ## Parents
 
 None recorded.
 
 ## Spouses
 
-- [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992)
+- [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992; married May 27, 1982)
+  - Ohio marriage index: Steven A. Foster and Jennifer L. Huff, Franklin County, May 27, 1982. No child is assigned to this marriage yet.
 
 ## Children
 
 None recorded.
 
+## Notes
+
+The handwritten pedigree names her Jennifer Huff. The Ohio marriage index records Steven A. Foster, age 25, marrying Jennife L. Huff, age 22, both of Franklin County, on May 27, 1982. The index truncates Jennifer to seven letters. Her earlier marriage is not identified here.
+
 ## Sources
 
 - Handwritten Davis pedigree
+- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)

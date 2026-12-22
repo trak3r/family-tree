@@ -6,18 +6,27 @@ title: "Colleen Howard"
 
 Dates not recorded.
 
+Also recorded as Dessie C. Howard, Dessie Colleen Howard.
+
 ## Parents
 
 None recorded.
 
 ## Spouses
 
-- [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992)
+- [[people/steven-addison-foster|Steven Addison Foster]] (December 17, 1956 – November 15, 1992; married July 28, 1975)
+  - Ohio marriage index: Steven A. Foster and Dessie C. Howard, Delaware County, July 28, 1975. Stacy Lynn is placed here because her 2001 marriage record names her mother as Dessie C. Howard.
 
 ## Children
 
-None recorded.
+- [[people/stacy-lynn-foster|Stacy Lynn Foster]] (b. November 22, 1974)
+
+## Notes
+
+The handwritten pedigree names her Colleen Howard. The Ohio marriage index records Steven A. Foster, age 18, marrying Dessie C. Howard, age 17, both of Delaware County, on July 28, 1975. She remarried as Dessie C. Foster on October 8, 1982, also in Delaware County. Alma Howard’s 2014 obituary names her daughter Dessie Colleen. No Ohio marriage was found for a bride named Colleen Howard and a groom named Steven Foster.
 
 ## Sources
 
 - Handwritten Davis pedigree
+- [Ohio marriage index, Henschen and Associates](https://hacourts.henschen.com/VitStats/)
+- [Alma Howard obituary, Delaware Gazette, March 2014](https://www.legacy.com/us/obituaries/delgazette/name/alma-howard-obituary?id=11490095)

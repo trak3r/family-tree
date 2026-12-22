@@ -62,7 +62,7 @@ title: "People"
 - [[people/eva-renee-davis|Eva Renee Davis]] — b. May 30, 1998
 - [[people/frances-glen-roberts|Frances Glen Roberts]] — b. February 19, 1939
 - [[people/frances-myrl-norris|Frances Myrl Norris]] — October 13, 1918 – July 12, 2000
-- [[people/george-franklin-combest|George Franklin Combest]] — November 12, 1881 – May 5, 1971
+- [[people/george-franklin-combest|George Franklin Combest]] — November 12, 1881 – May 24, 1971
 - [[people/george-wayne-brown|George Wayne Brown]] — b. May 15, 1937
 - [[people/glenda-ann-davis|Glenda Ann Davis]] — b. July 14, 1951
 - [[people/gregory-allen-herrin|Gregory Allen Herrin]] — b. June 8, 1966
