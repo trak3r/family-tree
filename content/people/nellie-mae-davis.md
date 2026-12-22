@@ -37,6 +37,11 @@ flowchart TB
 
 None recorded.
 
+## Notes
+
+The handwritten pedigree gives Nellie Mae Davis, born May 19, 1911. The 1930 census index lists Nellie Davis, daughter, age 18, born in Ohio, in the household of Thomas and Hattie Davis. That age fits a 1911 birth. The tree keeps the pedigree date.
+
 ## Sources
 
 - Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- [1930 census index, household of Thomas Davis](https://www.familysearch.org/ark:/61903/1:1:X47W-RB6) — The index lists Nellie Davis, daughter, age 18, born in Ohio, in the household of Thomas Davis and Hattie Davis.

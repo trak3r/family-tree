@@ -4,6 +4,8 @@ title: "Thomas Davis (September 29, 1917 – February 2, 1972)"
 
 <p class="lifespan">September 29, 1917 – February 2, 1972</p>
 
+Burial place: [[places/green-lawn|Green Lawn Cemetery, Columbus, Ohio]]
+
 ```mermaid
 flowchart TB
   subgraph parents["Parents"]
@@ -53,6 +55,16 @@ flowchart TB
 - [[people/barbara-ann-davis|Barbara Ann Davis]] (b. September 9, 1944)
 - [[people/donna-sue-davis|Donna Sue Davis]] (b. August 8, 1945)
 
+## Notes
+
+The handwritten pedigree gives September 29, 1917 to February 2, 1972. The Green Lawn transcription lists Thomas Davis, born October 24, 1917, died January 2, 1972, father Davis, Thomas. The tree keeps the pedigree dates. A different Green Lawn burial, Thomas J. Davis, died May 21, 1944, father Davis, David J., is not this person.
+
+The pedigree gives September 29, 1917. The Green Lawn transcription gives October 24, 1917.
+
+The pedigree gives February 2, 1972. The Green Lawn transcription gives January 2, 1972.
+
 ## Sources
 
 - Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- Cemetery: [[records/green-lawn-d|Green Lawn Cemetery transcription, surnames D, Columbus, Ohio]] — [open record](http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm)
+- [Green Lawn transcription](http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm) — The transcription lists Thomas Davis, born October 24, 1917, died January 2, 1972, father Davis, Thomas.

@@ -20,3 +20,7 @@ Each source has its own page. Private family documents are named here, and their
 - Marriage: [[records/delaware-marriage-2001|Delaware County, Ohio, marriage record, May 12, 2001]]
 - Obituary: [[records/alma-howard-obit|Alma Howard obituary, Delaware Gazette, March 2014]]
 - Cemetery: [[records/new-phalti|New Phalti Cemetery transcription, Jasper County, Mississippi]]
+- Cemetery: [[records/green-lawn-d|Green Lawn Cemetery transcription, surnames D, Columbus, Ohio]]
+- Cemetery: [[records/green-lawn-s|Green Lawn Cemetery transcription, surnames S, Columbus, Ohio]]
+- Index: [[records/ohio-death-index|Ohio History Connection death record index]]
+- Index: [[records/columbus-obituary-index|Columbus News and Obituary Index]]

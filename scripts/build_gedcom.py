@@ -53,7 +53,7 @@ def xref(kind: str, ident: str) -> str:
 
 
 def esc(text: str) -> str:
-    return text.replace("@", "@@")
+    return " ".join(text.replace("@", "@@").split())
 
 
 def main() -> None:

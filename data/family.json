@@ -94,6 +94,34 @@
       "url": "https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html",
       "kind": "cemetery",
       "notes": "Lists William H. Combest, born May 5, 1913, died December 5, 1989. The tree uses May 15, 1913, from the family chart."
+    },
+    {
+      "id": "green-lawn-d",
+      "title": "Green Lawn Cemetery transcription, surnames D, Columbus, Ohio",
+      "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+      "notes": "Checked December 22, 2026. Lists Davis, Hattie, born October 8, 1878, died November 15, 1953, father Schimmel, John; Davis, James E, born December 18, 1905, died April 25, 1974, father Davis, Thomas; Davis, Thomas, birth year 1873, died September 10, 1955, father's name blank; and Davis, Thomas, born October 24, 1917, died January 2, 1972, father Davis, Thomas.",
+      "kind": "cemetery"
+    },
+    {
+      "id": "green-lawn-s",
+      "title": "Green Lawn Cemetery transcription, surnames S, Columbus, Ohio",
+      "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-s.htm",
+      "notes": "Checked December 22, 2026. Lists Schimmel, John, born May 23, 1849, died May 5, 1913, and Schimmel, Josephine, born August 22, 1854, died January 16, 1934, father Hessler, John.",
+      "kind": "cemetery"
+    },
+    {
+      "id": "ohio-death-index",
+      "title": "Ohio History Connection death record index",
+      "url": "https://resources.ohiohistory.org/death/search_dc.php",
+      "notes": "Checked December 22, 2026. The index lists Thomas Davis, died September 10, 1955, in Franklin County. Searches for Hattie Davis and Harriet Davis in 1953 returned no entries. Certificates from 1954 to 1970 are available only on kiosk computers at the Ohio History Connection.",
+      "kind": "index"
+    },
+    {
+      "id": "columbus-obituary-index",
+      "title": "Columbus News and Obituary Index",
+      "url": "https://digital-collections.columbuslibrary.org/digital/collection/p16802coll35",
+      "notes": "Checked December 22, 2026. Lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A, and a Mrs. Hattie Davis obituary on November 16, 1953, page 5A. The index entries have no obituary image or text.",
+      "kind": "index"
     }
   ],
   "people": [
@@ -1232,9 +1260,64 @@
       "birthPlace": "Wales",
       "sources": [
         "davis-chart",
-        "ancestry-notes"
+        "ancestry-notes",
+        "green-lawn-d",
+        "ohio-death-index",
+        "columbus-obituary-index"
       ],
-      "birthPlaceId": "wales"
+      "birthPlaceId": "wales",
+      "burialPlace": "Green Lawn Cemetery, Columbus, Ohio",
+      "burialPlaceId": "green-lawn",
+      "notes": "The handwritten pedigree gives December 1874 to September 10, 1955, says he was from Wales, and names no parents. Later records identify a Franklin County household with Harriet, recorded as Hattie. Those records still name no father or mother.\n\nThe FamilySearch index for the 1900 census lists Thomas Davis as head, age 24, born December 1876 in Wales, father born in Wales, mother born in Wales, immigrated in 1885, and married an estimated 1894, in Milo, Columbus, Franklin County. Hattie is his wife, born October 1878 in Ohio, with her father and mother both born in Germany. Johnnie is their son, age 6, born in Ohio. The household also lists a sister-in-law indexed as Annie Shrumel. The FamilySearch marriage index lists Thomas Davis and Hattie Schimmel, married in 1894 in Franklinton, Columbus, Franklin County. The birth index for their son lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis. The 1910 census image says it is available after a login or a visit to a discovery center, and it was not opened. The marriage image and the birth image were not opened.\n\nThe 1910 census index lists Thomas as head in Columbus Ward 5, enumeration district 24, sheet 5B, age 35, estimated birth 1875 in Wales, immigrated in 1881, father and mother born in Wales. Hattie is his wife, age 32, born in Ohio. John T. is their son, age 14. James S. is their son, age 4. The father-in-law is indexed as John Schwind, age 60, born in Germany. The 1930 census index lists Thomas as head in Columbus, enumeration district 155, sheet 10B, age 55, estimated birth 1875 in Wales, immigrated in 1882, father and mother born in Wales. Hattie is his wife, age 51, born in Ohio. James is their son, age 24. Nellie is their daughter, age 18. The 1950 census index lists Thomas as head in Clinton Township, Franklin County, enumerated April 10, 1950, age 75, estimated birth 1875 in Wales, married, retired, and with citizenship status yes. Hattie is his wife, age 71, born in Ohio. James E. is their son, age 44, born in Ohio.\n\nThe Green Lawn transcription lists Thomas Davis, birth year 1873, died September 10, 1955, with the father's-name field blank. Find a Grave memorial 76435698 gives birth year 1873, death on September 10, 1955, and burial at Green Lawn Cemetery, and it links no family members. The Ohio History Connection death index lists Thomas Davis, died September 10, 1955, in Franklin County. Certificates from 1954 to 1970 can be viewed only on kiosk computers at the Ohio History Connection, so the certificate was not read. The Columbus News and Obituary Index lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A. The index entry has no obituary image or text, and the Dispatch text was not read.\n\nThe line stops here because no record read so far names his parents. The census indexes give only the parents' birthplaces. The cemetery transcription leaves the father blank. Find a Grave links no parents. The unread marriage image, the unread 1894 birth image, the 1910 census image, the 1955 death certificate, and the Dispatch obituary are the remaining records most likely to name an earlier generation. Other Davis households were left unattached because no record links them to this Thomas and Hattie.",
+      "birthNote": "The tree keeps December 1874 from the handwritten pedigree. Green Lawn and Find a Grave give 1873. The 1900 census index gives December 1876 and age 24. The 1910 and 1930 indexes estimate 1875, and the 1950 index gives age 75 with an estimated birth of 1875. Immigration is 1885 on the 1900 index, 1881 on the 1910 index, and 1882 on the 1930 index.",
+      "deathNote": "The pedigree, the Green Lawn transcription, Find a Grave, and the Ohio death index agree on September 10, 1955.",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/76435698/thomas-davis",
+          "fact": "Find a Grave gives birth year 1873, death on September 10, 1955, and burial at Green Lawn Cemetery, with no family members linked."
+        },
+        {
+          "title": "1900 census index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MMZP-6FX",
+          "fact": "The index lists Thomas Davis as head, age 24, born December 1876 in Wales, parents born in Wales, immigrated in 1885, with wife Hattie and son Johnnie."
+        },
+        {
+          "title": "1910 census index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:ML6M-538",
+          "fact": "The index lists Thomas Davis as head in Columbus Ward 5, age 35, born in Wales, parents born in Wales, immigrated in 1881, with wife Hattie, sons John T. and James S., and father-in-law indexed as John Schwind."
+        },
+        {
+          "title": "1930 census index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X47W-RB6",
+          "fact": "The index lists Thomas Davis as head, age 55, born in Wales, parents born in Wales, immigrated in 1882, with wife Hattie, son James, and daughter Nellie."
+        },
+        {
+          "title": "1950 census index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6JKT-JK8M",
+          "fact": "The index lists Thomas Davis as head in Clinton Township, age 75, born in Wales, retired, with wife Hattie and son James E."
+        },
+        {
+          "title": "1894 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XZ59-C45",
+          "fact": "The index lists Thomas Davis and Hattie Schimmel, married in 1894 in Franklinton, Columbus, Franklin County."
+        },
+        {
+          "title": "Green Lawn transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+          "fact": "The transcription lists Thomas Davis, birth year 1873, died September 10, 1955, with the father's-name field blank."
+        },
+        {
+          "title": "Ohio death index search",
+          "url": "https://resources.ohiohistory.org/death/search_dc.php",
+          "fact": "The index lists Thomas Davis, died September 10, 1955, in Franklin County. The certificate image is not available off-site."
+        },
+        {
+          "title": "Columbus Dispatch obituary index, September 12, 1955",
+          "url": "https://digital-collections.columbuslibrary.org/digital/collection/p16802coll35/id/357722",
+          "fact": "The index lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A, and does not include the obituary text."
+        }
+      ]
     },
     {
       "id": "harriet-schimmel",
@@ -1245,9 +1328,48 @@
       "birthPlace": "Germany",
       "sources": [
         "davis-chart",
-        "ancestry-notes"
+        "ancestry-notes",
+        "green-lawn-d",
+        "green-lawn-s",
+        "columbus-obituary-index"
       ],
-      "birthPlaceId": "germany"
+      "birthPlaceId": "germany",
+      "burialPlace": "Green Lawn Cemetery, Columbus, Ohio",
+      "burialPlaceId": "green-lawn",
+      "aka": [
+        "Hattie",
+        "Hattie Schimmel Davis"
+      ],
+      "notes": "The handwritten pedigree calls her Harriet Schimmel, born October 8, 1878, died November 15, 1953, says she was from Germany, and names no parents. Census indexes, the Green Lawn transcription, and Find a Grave call her Hattie.\n\nThe 1900 census index lists Hattie Davis as wife, age 22, born October 1878 in Ohio, father born in Germany, mother born in Germany. The 1910 census index lists her as wife, age 32, born in Ohio, and lists John Schwind, age 60, born in Germany, as the father-in-law in that household. The 1930 census index lists her as wife, age 51, born in Ohio. The 1950 census index lists her as wife, age 71, born in Ohio. The 1894 marriage index names her Hattie Schimmel.\n\nFind a Grave memorial 28715473 lists Hattie Schimmel Davis, October 8, 1878 to November 15, 1953, buried at Green Lawn Cemetery, with no parents or spouse linked. The Green Lawn transcription lists Davis, Hattie, born October 8, 1878, died November 15, 1953, and names her father as Schimmel, John. The same cemetery transcription lists Schimmel, John, born May 23, 1849, died May 5, 1913, and Schimmel, Josephine, born August 22, 1854, died January 16, 1934, with Josephine's father given as Hessler, John. The tree still records no parents. The cemetery names a father, and the matching John and Josephine entries are recorded here, but they have not been added as parents because the pedigree does not name them and no other record read so far confirms that those two burials are her parents.\n\nThe Ohio History Connection death index covers 1913 to 1944 and 1954 to 1970. Searches for Hattie Davis and Harriet Davis in 1953 returned no entries. The Columbus News and Obituary Index lists a Mrs. Hattie Davis obituary in the Columbus Dispatch on November 16, 1953, page 5A. The index entry has no obituary image or text, and the Dispatch text was not read. Her parents remain unnamed on the tree because the pedigree names none, the census indexes give only birthplaces, and the cemetery father's name has not been confirmed by a second record that identifies this Hattie.",
+      "birthNote": "The pedigree and Find a Grave agree on October 8, 1878. The pedigree says Germany. The 1900, 1910, 1930, and 1950 census indexes say Ohio. The 1900 index gives age 22, while an October 1878 birth would make her 21 on the 1900 census date.",
+      "deathNote": "The pedigree, the Green Lawn transcription, and Find a Grave agree on November 15, 1953.",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/28715473/hattie-davis",
+          "fact": "Find a Grave lists Hattie Schimmel Davis, born October 8, 1878, died November 15, 1953, buried at Green Lawn Cemetery, with no family members linked."
+        },
+        {
+          "title": "1900 census index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MMZP-6FF",
+          "fact": "The index lists Hattie Davis as wife, age 22, born October 1878 in Ohio, father and mother born in Germany."
+        },
+        {
+          "title": "Green Lawn transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+          "fact": "The transcription lists Davis, Hattie, born October 8, 1878, died November 15, 1953, father Schimmel, John."
+        },
+        {
+          "title": "Green Lawn Schimmel transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-s.htm",
+          "fact": "The transcription lists Schimmel, John, born May 23, 1849, died May 5, 1913, and Schimmel, Josephine, born August 22, 1854, died January 16, 1934, father Hessler, John."
+        },
+        {
+          "title": "Columbus Dispatch obituary index, November 16, 1953",
+          "url": "https://digital-collections.columbuslibrary.org/digital/collection/p16802coll35/id/355927",
+          "fact": "The index lists a Mrs. Hattie Davis obituary in the Columbus Dispatch on November 16, 1953, page 5A, and does not include the obituary text."
+        }
+      ]
     },
     {
       "id": "john-thomas-davis",
@@ -1256,6 +1378,14 @@
       "birth": "1894-12-21",
       "sources": [
         "davis-chart"
+      ],
+      "notes": "The handwritten pedigree gives December 21, 1894. The 1900 census index lists Johnnie Davis, son, age 6, born in Ohio. The 1910 census index lists John T. Davis, son, age 14, born in Ohio. The FamilySearch birth index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis, and gives no day or month. The birth image was not opened. The tree keeps the pedigree date.",
+      "records": [
+        {
+          "title": "1894 birth index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X6HX-WVV",
+          "fact": "The index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis."
+        }
       ]
     },
     {
@@ -1273,7 +1403,19 @@
       "sex": "M",
       "birth": "1905-12-08",
       "sources": [
-        "davis-chart"
+        "davis-chart",
+        "green-lawn-d"
+      ],
+      "burialPlace": "Green Lawn Cemetery, Columbus, Ohio",
+      "burialPlaceId": "green-lawn",
+      "notes": "The handwritten pedigree gives James Evans Davis, born December 8, 1905, and records no death date. The 1910 census index lists James S. Davis, son, age 4, born in Ohio. The 1930 census index lists James Davis, son, age 24, born in Ohio. The 1950 census index lists James E. Davis, son, age 44, born in Ohio. The Green Lawn transcription lists James E. Davis, born December 18, 1905, died April 25, 1974, father Davis, Thomas. The tree keeps the pedigree birth date. The cemetery death date is recorded here and has not been entered as the tree death date, because the pedigree does not give a death date.",
+      "birthNote": "The pedigree gives December 8, 1905. The Green Lawn transcription gives December 18, 1905.",
+      "records": [
+        {
+          "title": "Green Lawn transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+          "fact": "The transcription lists James E. Davis, born December 18, 1905, died April 25, 1974, father Davis, Thomas."
+        }
       ]
     },
     {
@@ -1283,7 +1425,20 @@
       "birth": "1917-09-29",
       "death": "1972-02-02",
       "sources": [
-        "davis-chart"
+        "davis-chart",
+        "green-lawn-d"
+      ],
+      "burialPlace": "Green Lawn Cemetery, Columbus, Ohio",
+      "burialPlaceId": "green-lawn",
+      "notes": "The handwritten pedigree gives September 29, 1917 to February 2, 1972. The Green Lawn transcription lists Thomas Davis, born October 24, 1917, died January 2, 1972, father Davis, Thomas. The tree keeps the pedigree dates. A different Green Lawn burial, Thomas J. Davis, died May 21, 1944, father Davis, David J., is not this person.",
+      "birthNote": "The pedigree gives September 29, 1917. The Green Lawn transcription gives October 24, 1917.",
+      "deathNote": "The pedigree gives February 2, 1972. The Green Lawn transcription gives January 2, 1972.",
+      "records": [
+        {
+          "title": "Green Lawn transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+          "fact": "The transcription lists Thomas Davis, born October 24, 1917, died January 2, 1972, father Davis, Thomas."
+        }
       ]
     },
     {
@@ -1312,6 +1467,14 @@
       "birth": "1911-05-19",
       "sources": [
         "davis-chart"
+      ],
+      "notes": "The handwritten pedigree gives Nellie Mae Davis, born May 19, 1911. The 1930 census index lists Nellie Davis, daughter, age 18, born in Ohio, in the household of Thomas and Hattie Davis. That age fits a 1911 birth. The tree keeps the pedigree date.",
+      "records": [
+        {
+          "title": "1930 census index, household of Thomas Davis",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X47W-RB6",
+          "fact": "The index lists Nellie Davis, daughter, age 18, born in Ohio, in the household of Thomas Davis and Hattie Davis."
+        }
       ]
     },
     {
@@ -2443,6 +2606,15 @@
       "lat": 40.2867,
       "lon": -83.0747,
       "precision": "cemetery"
+    },
+    {
+      "id": "green-lawn",
+      "name": "Green Lawn Cemetery, Columbus, Ohio",
+      "kind": "cemetery",
+      "lat": 39.9403,
+      "lon": -83.0325,
+      "precision": "cemetery",
+      "notes": "Find a Grave and the Green Lawn transcription place Thomas Davis, Hattie Davis, James E. Davis, and the younger Thomas Davis here. The map marker uses the cemetery coordinates published by Find a Grave."
     }
   ]
 }

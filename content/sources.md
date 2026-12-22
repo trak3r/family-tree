@@ -73,3 +73,27 @@ Names her daughter Dessie Colleen, of the Galena and Sunbury Howard family.
 [Open the public record](https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html)
 
 Lists William H. Combest, born May 5, 1913, died December 5, 1989. The tree uses May 15, 1913, from the family chart.
+
+## Cemetery: [[records/green-lawn-d|Green Lawn Cemetery transcription, surnames D, Columbus, Ohio]]
+
+[Open the public record](http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm)
+
+Checked December 22, 2026. Lists Davis, Hattie, born October 8, 1878, died November 15, 1953, father Schimmel, John; Davis, James E, born December 18, 1905, died April 25, 1974, father Davis, Thomas; Davis, Thomas, birth year 1873, died September 10, 1955, father's name blank; and Davis, Thomas, born October 24, 1917, died January 2, 1972, father Davis, Thomas.
+
+## Cemetery: [[records/green-lawn-s|Green Lawn Cemetery transcription, surnames S, Columbus, Ohio]]
+
+[Open the public record](http://www.centralohiogravesearch.com/uploads/cem-greenlawn-s.htm)
+
+Checked December 22, 2026. Lists Schimmel, John, born May 23, 1849, died May 5, 1913, and Schimmel, Josephine, born August 22, 1854, died January 16, 1934, father Hessler, John.
+
+## Index: [[records/ohio-death-index|Ohio History Connection death record index]]
+
+[Open the public record](https://resources.ohiohistory.org/death/search_dc.php)
+
+Checked December 22, 2026. The index lists Thomas Davis, died September 10, 1955, in Franklin County. Searches for Hattie Davis and Harriet Davis in 1953 returned no entries. Certificates from 1954 to 1970 are available only on kiosk computers at the Ohio History Connection.
+
+## Index: [[records/columbus-obituary-index|Columbus News and Obituary Index]]
+
+[Open the public record](https://digital-collections.columbuslibrary.org/digital/collection/p16802coll35)
+
+Checked December 22, 2026. Lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A, and a Mrs. Hattie Davis obituary on November 16, 1953, page 5A. The index entries have no obituary image or text.

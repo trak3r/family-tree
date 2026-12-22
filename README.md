@@ -8,6 +8,8 @@ The published site is [https://trak3r.github.io/family-tree/](https://trak3r.git
 
 This repository and the public site keep names, dates, relationships, and research notes.
 
+Person notes record the public records that were checked, any date or place conflicts, and why a line stops when no record names the next generation. Chart dates stay on the page when a later record disagrees.
+
 They do not include:
 
 - source photographs
@@ -56,4 +58,4 @@ python3 scripts/build_wiki.py
 
 ## Sources
 
-Readable notes from the family documents are in `sources/transcriptions.md`. Person pages keep chart placements that a public record has not confirmed.
+Readable notes from the family documents are in `sources/transcriptions.md`. Person pages keep chart placements that a public record has not confirmed. Verified research and the reason a line cannot yet be extended belong in that person's notes.

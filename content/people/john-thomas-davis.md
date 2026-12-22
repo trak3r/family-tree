@@ -47,6 +47,11 @@ flowchart TB
 - [[people/jack-edward-davis|Jack Edward Davis]] (January 22, 1922 – March 23, 1958)
 - [[people/mary-ella-davis|Mary Ella Davis]] (b. September 15, 1928)
 
+## Notes
+
+The handwritten pedigree gives December 21, 1894. The 1900 census index lists Johnnie Davis, son, age 6, born in Ohio. The 1910 census index lists John T. Davis, son, age 14, born in Ohio. The FamilySearch birth index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis, and gives no day or month. The birth image was not opened. The tree keeps the pedigree date.
+
 ## Sources
 
 - Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
+- [1894 birth index](https://www.familysearch.org/ark:/61903/1:1:X6HX-WVV) — The index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis.
