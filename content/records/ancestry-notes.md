@@ -2,7 +2,7 @@
 title: "Ancestry notes for the Davis and Schimmel lines"
 ---
 
-Kind: Notes
+<p class="record-kind">Notes</p>
 
 Supports the handwritten notes that Thomas Davis was from Wales and Harriet Schimmel was from Germany.
 

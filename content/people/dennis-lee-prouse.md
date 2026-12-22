@@ -2,7 +2,7 @@
 title: "Dennis Lee Prouse"
 ---
 
-b. October 8, 1950
+<p class="lifespan">b. October 8, 1950</p>
 
 ```mermaid
 flowchart TB

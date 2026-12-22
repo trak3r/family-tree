@@ -2,7 +2,7 @@
 title: "Barbara Ann Davis"
 ---
 
-b. September 9, 1944
+<p class="lifespan">b. September 9, 1944</p>
 
 ```mermaid
 flowchart TB

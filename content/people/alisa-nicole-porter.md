@@ -2,7 +2,7 @@
 title: "Alisa Nicole Porter"
 ---
 
-b. June 18, 1983
+<p class="lifespan">b. June 18, 1983</p>
 
 ```mermaid
 flowchart TB

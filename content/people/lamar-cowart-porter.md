@@ -2,7 +2,7 @@
 title: "Lamar Cowart Porter"
 ---
 
-April 28, 1927 – 2012
+<p class="lifespan">April 28, 1927 – 2012</p>
 
 ```mermaid
 flowchart TB

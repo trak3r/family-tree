@@ -2,7 +2,7 @@
 title: "Belle F Osborn"
 ---
 
-1860 – 1936
+<p class="lifespan">1860 – 1936</p>
 
 ```mermaid
 flowchart TB

@@ -2,9 +2,9 @@
 title: "Steven Addison Foster"
 ---
 
-December 17, 1956 – November 15, 1992
+<p class="lifespan">December 17, 1956 – November 15, 1992</p>
 
-Burial Place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
+Burial place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
 
 ```mermaid
 flowchart TB

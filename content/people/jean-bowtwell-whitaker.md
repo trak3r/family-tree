@@ -2,7 +2,7 @@
 title: "Jean Bowtwell Whitaker"
 ---
 
-b. January 25, 1950
+<p class="lifespan">b. January 25, 1950</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Patricia Kaye Combest"
 ---
 
-b. February 8, 1946
+<p class="lifespan">b. February 8, 1946</p>
 
 ```mermaid
 flowchart TB

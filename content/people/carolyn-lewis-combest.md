@@ -2,11 +2,11 @@
 title: "Carolyn Lewis Combest"
 ---
 
-June 22, 1943 – August 11, 2003
+<p class="lifespan">June 22, 1943 – August 11, 2003</p>
 
-Birth Place: [[places/dixons-mills|Dixons Mills, Alabama]]
+Birth place: [[places/dixons-mills|Dixons Mills, Alabama]]
 
-Burial Place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
+Burial place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
 
 Also recorded as Carolyn Combest Bailey, Carolyn Lewis Combest Bailey.
 

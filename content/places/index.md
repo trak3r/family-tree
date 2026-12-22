@@ -1,5 +1,7 @@
 ---
 title: "Places"
+cssclasses:
+  - hide-folder-listing
 ---
 
 These are birthplaces and burial places already named by a source. A country or county marker is the center of that area, not a street address. People with no recorded place are left off the map.

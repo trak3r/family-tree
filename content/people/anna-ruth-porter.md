@@ -2,7 +2,7 @@
 title: "Anna Ruth Porter"
 ---
 
-b. November 27, 1994
+<p class="lifespan">b. November 27, 1994</p>
 
 ```mermaid
 flowchart TB

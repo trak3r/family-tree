@@ -2,7 +2,7 @@
 title: "Frances Glen Roberts"
 ---
 
-b. February 19, 1939
+<p class="lifespan">b. February 19, 1939</p>
 
 ```mermaid
 flowchart TB

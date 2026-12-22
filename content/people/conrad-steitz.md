@@ -2,7 +2,7 @@
 title: "Conrad Steitz"
 ---
 
-1861 – 1921
+<p class="lifespan">1861 – 1921</p>
 
 ```mermaid
 flowchart TB

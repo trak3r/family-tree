@@ -2,7 +2,7 @@
 title: "Dena Lee Stephens"
 ---
 
-b. May 9, 1969
+<p class="lifespan">b. May 9, 1969</p>
 
 ```mermaid
 flowchart TB

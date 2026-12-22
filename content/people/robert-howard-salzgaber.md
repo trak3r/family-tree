@@ -2,7 +2,7 @@
 title: "Robert Howard Salzgaber"
 ---
 
-December 8, 1918 – October 1978
+<p class="lifespan">December 8, 1918 – October 1978</p>
 
 ```mermaid
 flowchart TB

@@ -2,9 +2,9 @@
 title: "William Henry Combest"
 ---
 
-May 15, 1913 – December 5, 1989
+<p class="lifespan">May 15, 1913 – December 5, 1989</p>
 
-Burial Place: [[places/new-phalti|New Phalti Cemetery, Paulding, Jasper County, Mississippi]]
+Burial place: [[places/new-phalti|New Phalti Cemetery, Paulding, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

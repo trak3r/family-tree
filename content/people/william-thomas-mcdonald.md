@@ -2,7 +2,7 @@
 title: "William Thomas McDonald"
 ---
 
-b. November 20, 1967
+<p class="lifespan">b. November 20, 1967</p>
 
 ```mermaid
 flowchart TB

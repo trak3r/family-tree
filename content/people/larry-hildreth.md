@@ -2,7 +2,7 @@
 title: "Larry Hildreth"
 ---
 
-b. August 26, 1952
+<p class="lifespan">b. August 26, 1952</p>
 
 ```mermaid
 flowchart TB

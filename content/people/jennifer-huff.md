@@ -2,7 +2,7 @@
 title: "Jennifer Huff"
 ---
 
-Dates not recorded.
+<p class="lifespan">Dates not recorded.</p>
 
 Also recorded as Jennifer L. Huff.
 

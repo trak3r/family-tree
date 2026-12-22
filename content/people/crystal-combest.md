@@ -2,7 +2,7 @@
 title: "Crystal Combest"
 ---
 
-November 27, 1974 – June 4, 2014
+<p class="lifespan">November 27, 1974 – June 4, 2014</p>
 
 Also recorded as Crystal Combest Cliburn.
 

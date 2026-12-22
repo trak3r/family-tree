@@ -2,7 +2,7 @@
 title: "James Alan Zust"
 ---
 
-b. March 13, 1945
+<p class="lifespan">b. March 13, 1945</p>
 
 ```mermaid
 flowchart TB

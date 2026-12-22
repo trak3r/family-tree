@@ -2,7 +2,7 @@
 title: "Eugene Arthur Sweda"
 ---
 
-December 22, 1928 – December 13, 1993
+<p class="lifespan">December 22, 1928 – December 13, 1993</p>
 
 ```mermaid
 flowchart TB

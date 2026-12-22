@@ -2,7 +2,7 @@
 title: "Shirley Ann Tennancour"
 ---
 
-b. May 19, 1956
+<p class="lifespan">b. May 19, 1956</p>
 
 ```mermaid
 flowchart TB

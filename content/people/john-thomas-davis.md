@@ -2,7 +2,7 @@
 title: "John Thomas Davis"
 ---
 
-b. December 21, 1894
+<p class="lifespan">b. December 21, 1894</p>
 
 ```mermaid
 flowchart TB

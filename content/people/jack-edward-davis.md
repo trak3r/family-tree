@@ -2,7 +2,7 @@
 title: "Jack Edward Davis"
 ---
 
-January 22, 1922 – March 23, 1958
+<p class="lifespan">January 22, 1922 – March 23, 1958</p>
 
 Also recorded as Jack Davis.
 

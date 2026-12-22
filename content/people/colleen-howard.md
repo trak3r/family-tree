@@ -2,7 +2,7 @@
 title: "Colleen Howard"
 ---
 
-Dates not recorded.
+<p class="lifespan">Dates not recorded.</p>
 
 Also recorded as Dessie C. Howard, Dessie Colleen Howard.
 

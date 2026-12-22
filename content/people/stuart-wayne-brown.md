@@ -2,7 +2,7 @@
 title: "Stuart Wayne Brown"
 ---
 
-b. August 24, 1971
+<p class="lifespan">b. August 24, 1971</p>
 
 ```mermaid
 flowchart TB

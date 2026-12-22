@@ -15,8 +15,8 @@ configuration:
       lightMode:
         light: "#f3e6c4"
         lightgray: "#e2d0a8"
-        gray: "#7a6548"
-        darkgray: "#4a3a28"
+        gray: "#5c4a32"
+        darkgray: "#3d2e1e"
         dark: "#2c2116"
         secondary: "#6b3f1d"
         tertiary: "#8a6232"
@@ -25,11 +25,26 @@ configuration:
       darkMode:
         light: "#1c1610"
         lightgray: "#3a2e22"
-        gray: "#b8a484"
-        darkgray: "#e4d3b4"
+        gray: "#cbb892"
+        darkgray: "#ead9ba"
         dark: "#f3e6cc"
         secondary: "#e2c08a"
         tertiary: "#c4a574"
         highlight: rgba(196, 165, 116, 0.18)
         textHighlight: "#8a6a2a88"
-
+plugins:
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    options:
+      title: Browse
+  - source: "@quartz-community/folder-page"
+    options:
+      showFolderCount: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/trak3r/family-tree
+        Discord Community: null

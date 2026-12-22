@@ -2,7 +2,7 @@
 title: "Joshua Lee Hildreth"
 ---
 
-b. March 9, 1973
+<p class="lifespan">b. March 9, 1973</p>
 
 ```mermaid
 flowchart TB

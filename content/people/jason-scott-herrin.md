@@ -2,7 +2,7 @@
 title: "Jason Scott Herrin"
 ---
 
-b. June 18, 1969
+<p class="lifespan">b. June 18, 1969</p>
 
 ```mermaid
 flowchart TB

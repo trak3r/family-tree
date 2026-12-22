@@ -2,7 +2,7 @@
 title: "Gregory Allen Herrin"
 ---
 
-b. June 8, 1966
+<p class="lifespan">b. June 8, 1966</p>
 
 ```mermaid
 flowchart TB

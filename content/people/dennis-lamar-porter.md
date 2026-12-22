@@ -2,7 +2,7 @@
 title: "Dennis Lamar Porter"
 ---
 
-b. January 13, 1953
+<p class="lifespan">b. January 13, 1953</p>
 
 ```mermaid
 flowchart TB

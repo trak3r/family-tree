@@ -2,7 +2,7 @@
 title: "Max Thomas Brown"
 ---
 
-1917 – 1994
+<p class="lifespan">1917 – 1994</p>
 
 Also recorded as Max Brown.
 

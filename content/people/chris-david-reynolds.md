@@ -2,7 +2,7 @@
 title: "Chris David Reynolds"
 ---
 
-b. May 3, 1965
+<p class="lifespan">b. May 3, 1965</p>
 
 ```mermaid
 flowchart TB

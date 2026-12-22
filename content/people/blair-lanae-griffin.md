@@ -2,7 +2,7 @@
 title: "Blair LaNae Griffin"
 ---
 
-b. August 24, 1985
+<p class="lifespan">b. August 24, 1985</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Verna Clara Combest"
 ---
 
-October 27, 1921 – August 27, 1992
+<p class="lifespan">October 27, 1921 – August 27, 1992</p>
 
 ```mermaid
 flowchart TB

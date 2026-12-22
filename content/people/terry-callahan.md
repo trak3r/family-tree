@@ -2,7 +2,7 @@
 title: "Terry Callahan"
 ---
 
-b. April 11, 1957
+<p class="lifespan">b. April 11, 1957</p>
 
 ```mermaid
 flowchart TB

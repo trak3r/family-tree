@@ -2,7 +2,7 @@
 title: "Maurice Gerald Stack"
 ---
 
-1874 – 1946
+<p class="lifespan">1874 – 1946</p>
 
 ```mermaid
 flowchart TB

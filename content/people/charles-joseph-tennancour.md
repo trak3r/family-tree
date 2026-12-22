@@ -2,7 +2,7 @@
 title: "Charles Joseph Tennancour"
 ---
 
-August 15, 1923 – December 29, 1983
+<p class="lifespan">August 15, 1923 – December 29, 1983</p>
 
 ```mermaid
 flowchart TB

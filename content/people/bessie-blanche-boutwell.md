@@ -2,9 +2,9 @@
 title: "Bessie Blanche Boutwell"
 ---
 
-November 9, 1889 – September 20, 1986
+<p class="lifespan">November 9, 1889 – September 20, 1986</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Susan Ann Foster"
 ---
 
-b. September 6, 1947
+<p class="lifespan">b. September 6, 1947</p>
 
 ```mermaid
 flowchart TB

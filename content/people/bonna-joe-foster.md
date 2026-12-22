@@ -2,7 +2,7 @@
 title: "Bonna Joe Foster"
 ---
 
-b. March 18, 1955
+<p class="lifespan">b. March 18, 1955</p>
 
 ```mermaid
 flowchart TB

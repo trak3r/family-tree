@@ -2,7 +2,7 @@
 title: "Christine Chatham"
 ---
 
-b. August 21, 1916
+<p class="lifespan">b. August 21, 1916</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Thomas George Combest"
 ---
 
-b. May 28, 1951
+<p class="lifespan">b. May 28, 1951</p>
 
 ```mermaid
 flowchart TB

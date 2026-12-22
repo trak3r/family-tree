@@ -2,7 +2,7 @@
 title: "Delaware County, Ohio, marriage record, May 12, 2001"
 ---
 
-Kind: Marriage
+<p class="record-kind">Marriage</p>
 
 [Open the public record](https://recordscenter.co.delaware.oh.us/wp-content/uploads/sites/31/2024/04/2001-724-Marriage-Record-Delaware-County-Ohio.pdf)
 

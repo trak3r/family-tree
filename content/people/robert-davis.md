@@ -2,7 +2,7 @@
 title: "Robert Davis"
 ---
 
-b. August 25, 1950
+<p class="lifespan">b. August 25, 1950</p>
 
 ```mermaid
 flowchart TB

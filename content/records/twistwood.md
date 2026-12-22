@@ -2,7 +2,7 @@
 title: "Rosehill Twistwood Cemetery transcription, Jasper County, Mississippi"
 ---
 
-Kind: Cemetery
+<p class="record-kind">Cemetery</p>
 
 [Open the public record](https://www.genealogytrails.com/miss/jasper/cemeteries/rosehill.html)
 

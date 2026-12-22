@@ -2,9 +2,9 @@
 title: "Helen Joyce Combest"
 ---
 
-November 2, 1928 – July 9, 2005
+<p class="lifespan">November 2, 1928 – July 9, 2005</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

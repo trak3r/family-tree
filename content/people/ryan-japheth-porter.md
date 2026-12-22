@@ -2,7 +2,7 @@
 title: "Ryan Japheth Porter"
 ---
 
-b. May 1, 1988
+<p class="lifespan">b. May 1, 1988</p>
 
 ```mermaid
 flowchart TB

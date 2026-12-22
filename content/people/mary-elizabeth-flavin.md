@@ -2,7 +2,7 @@
 title: "Mary Elizabeth Flavin"
 ---
 
-1877 – 1962
+<p class="lifespan">1877 – 1962</p>
 
 ```mermaid
 flowchart TB

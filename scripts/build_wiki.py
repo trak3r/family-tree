@@ -122,6 +122,34 @@ def mermaid_label(name: str) -> str:
 
 
 CHILDREN_PER_ROW = 4
+SURNAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+INDEX_FRONTMATTER = [
+    "cssclasses:",
+    "  - hide-folder-listing",
+]
+
+
+def typographic(text: str) -> str:
+    text = text.replace("...", "…").replace(" -- ", " — ")
+    converted: list[str] = []
+    opening = True
+    for char in text:
+        if char == '"':
+            converted.append("“" if opening else "”")
+            opening = not opening
+        else:
+            converted.append(char)
+    return "".join(converted)
+
+
+def surname_of(name: str) -> str:
+    cleaned = name.replace(".", " ").replace(",", " ")
+    parts = [part for part in cleaned.split() if part]
+    while parts and parts[-1].lower() in SURNAME_SUFFIXES:
+        parts.pop()
+    if len(parts) < 2:
+        return ""
+    return parts[-1]
 
 
 def chart_node(node_id: str, person: dict) -> str:
@@ -289,16 +317,16 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
     ]
 
     span = lifespan(person)
-    lines.append(span if span else "Dates not recorded.")
+    lines.append(f'<p class="lifespan">{span if span else "Dates not recorded."}</p>')
     places = {place["id"]: place for place in data.get("places", [])}
     birth = place_link(person.get("birthPlaceId"), person.get("birthPlace"), places)
     if birth:
         lines.append("")
-        lines.append(f"Birth Place: {birth}")
+        lines.append(f"Birth place: {birth}")
     burial = place_link(person.get("burialPlaceId"), person.get("burialPlace"), places)
     if burial:
         lines.append("")
-        lines.append(f"Burial Place: {burial}")
+        lines.append(f"Burial place: {burial}")
     if person.get("aka"):
         lines.append("")
         lines.append("Also recorded as " + ", ".join(person["aka"]) + ".")
@@ -335,7 +363,7 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
     if notes:
         lines.extend(["", "## Notes", ""])
         for note in notes:
-            lines.append(note)
+            lines.append(typographic(note))
             lines.append("")
         if lines[-1] == "":
             lines.pop()
@@ -348,40 +376,71 @@ def person_page(person: dict, data: dict, people: dict[str, dict], name_counts: 
 
 def home_page(data: dict, people: dict[str, dict]) -> str:
     home = people[data["meta"]["homePersonId"]]
+    people_count = len(data["people"])
+    place_count = len(data.get("places", []))
+    source_count = len(data.get("sources", []))
     lines = [
         "---",
         f"title: {yaml_quote(data['meta']['title'])}",
         "---",
         "",
-        "This wiki is a navigable family tree. Each person has a page with dates, parents, spouses, children, and sources.",
+        "This archive follows the Davis, Combest, and related families. Each person has a page with dates, kin, places, and sources.",
         "",
         f"Start with {wiki_link(home)}.",
         "",
-        "Browse [[people/|People]], [[places/|Places]], and [[sources|Sources]], or use search and the graph to move between relatives.",
+        f"The archive currently holds [[{'people/'}|{people_count} people]], [[{'places/'}|{place_count} places]], and [[sources|{source_count} sources]].",
+        "",
+        "Browse those indexes, or use search and the graph to move between relatives.",
         "",
     ]
     questions = data.get("openQuestions") or []
     if questions:
         lines.extend(["## Open Questions", ""])
         for question in questions:
-            lines.append(f"- {question}")
+            lines.append(f"- {typographic(question)}")
         lines.append("")
     return "\n".join(lines)
 
 
 def people_index(data: dict, name_counts: Counter) -> str:
+    grouped: dict[str, list[dict]] = {}
+    unnamed: list[dict] = []
+    for person in data["people"]:
+        surname = surname_of(person["name"])
+        if surname:
+            grouped.setdefault(surname, []).append(person)
+        else:
+            unnamed.append(person)
+
     lines = [
         "---",
         'title: "People"',
+        "cssclasses:",
+        "  - hide-folder-listing",
+        "  - people-index",
         "---",
         "",
+        "People are grouped by surname. Dates come from the same notes used on each person page.",
+        "",
     ]
-    for person in sorted(data["people"], key=lambda item: (item["name"].lower(), item["id"])):
+
+    def append_person(person: dict) -> None:
         label = page_title(person, name_counts)
         span = lifespan(person)
         suffix = f" — {span}" if span and name_counts[person["name"]] == 1 else ""
         lines.append(f"- [[people/{person['id']}|{label}]]{suffix}")
-    lines.append("")
+
+    for surname in sorted(grouped, key=str.lower):
+        lines.extend([f"## {surname}", ""])
+        for person in sorted(grouped[surname], key=lambda item: (item["name"].lower(), item["id"])):
+            append_person(person)
+        lines.append("")
+
+    if unnamed:
+        lines.extend(["## Names without a recorded surname", ""])
+        for person in sorted(unnamed, key=lambda item: (item["name"].lower(), item["id"])):
+            append_person(person)
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -409,7 +468,7 @@ def sources_page(data: dict) -> str:
             lines.append("Family document. The photograph is not published.")
             lines.append("")
         if source.get("notes"):
-            lines.append(source["notes"])
+            lines.append(typographic(source["notes"]))
             lines.append("")
     return "\n".join(lines)
 
@@ -433,7 +492,7 @@ def record_page(source: dict, people: list[dict], name_counts: Counter) -> str:
         "",
     ]
     if source.get("kind"):
-        lines.append(f"Kind: {kind_label(source['kind'])}")
+        lines.append(f'<p class="record-kind">{kind_label(source["kind"])}</p>')
         lines.append("")
     if source.get("url"):
         lines.append(f"[Open the public record]({source['url']})")
@@ -442,7 +501,7 @@ def record_page(source: dict, people: list[dict], name_counts: Counter) -> str:
         lines.append("Family document. The photograph is not published.")
         lines.append("")
     if source.get("notes"):
-        lines.append(source["notes"])
+        lines.append(typographic(source["notes"]))
         lines.append("")
     lines.extend(["## People Who Cite This Record", ""])
     cited = cited_by(source, people)
@@ -465,6 +524,7 @@ def places_index(data: dict) -> str:
     lines = [
         "---",
         'title: "Places"',
+        *INDEX_FRONTMATTER,
         "---",
         "",
         "These are birthplaces and burial places already named by a source. A country or county marker is the center of that area, not a street address. People with no recorded place are left off the map.",
@@ -487,7 +547,7 @@ def place_page(place: dict, people: list[dict], name_counts: Counter) -> str:
         "",
     ]
     if place.get("notes"):
-        lines.append(place["notes"])
+        lines.append(typographic(place["notes"]))
         lines.append("")
     if place.get("precision") in {"country", "county"}:
         lines.append("The map marker is the center of this area. The source does not name a smaller place.")
@@ -512,6 +572,7 @@ def records_index(data: dict) -> str:
     lines = [
         "---",
         'title: "Records"',
+        *INDEX_FRONTMATTER,
         "---",
         "",
         "Each source has its own page. Private family documents are named here, and their photographs are not published.",
@@ -548,7 +609,33 @@ def places_map(data: dict) -> str:
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
     html, body, #map {{ height: 100%; margin: 0; }}
-    body {{ background: #f3e6c4; }}
+    body {{
+      background: #f3e6c4;
+      color: #3a2c1c;
+      font: 15px/1.4 "Source Serif 4", "Iowan Old Style", Palatino, serif;
+    }}
+    .leaflet-container {{ background: #ead7ad; }}
+    .leaflet-bar a {{
+      background: #f6edd8;
+      color: #3a2c1c;
+      border-color: #d7c199;
+    }}
+    .leaflet-bar a:hover {{ background: #efe1c0; }}
+    .leaflet-popup-content-wrapper,
+    .leaflet-popup-tip {{
+      background: #f6edd8;
+      color: #3a2c1c;
+      box-shadow: 0 1px 2px rgba(70, 46, 18, 0.12), 0 8px 18px rgba(70, 46, 18, 0.14);
+    }}
+    .leaflet-popup-content a {{
+      color: #6b3f1d;
+      text-underline-offset: 0.15em;
+    }}
+    .leaflet-control-attribution {{
+      background: rgba(246, 237, 216, 0.88);
+      color: #5c4a32;
+    }}
+    .leaflet-control-attribution a {{ color: #6b3f1d; }}
   </style>
 </head>
 <body>

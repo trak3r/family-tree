@@ -2,7 +2,7 @@
 title: "Timothy Andrew Davis"
 ---
 
-b. January 3, 1957
+<p class="lifespan">b. January 3, 1957</p>
 
 ```mermaid
 flowchart TB

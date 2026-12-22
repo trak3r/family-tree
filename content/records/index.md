@@ -1,5 +1,7 @@
 ---
 title: "Records"
+cssclasses:
+  - hide-folder-listing
 ---
 
 Each source has its own page. Private family documents are named here, and their photographs are not published.

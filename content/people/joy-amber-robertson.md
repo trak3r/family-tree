@@ -2,7 +2,7 @@
 title: "Joy Amber Robertson"
 ---
 
-b. February 8, 1972
+<p class="lifespan">b. February 8, 1972</p>
 
 Also recorded as Joy Robertson.
 

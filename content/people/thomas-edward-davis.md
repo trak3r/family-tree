@@ -2,7 +2,7 @@
 title: "Thomas Edward Davis"
 ---
 
-b. November 12, 1972
+<p class="lifespan">b. November 12, 1972</p>
 
 Also recorded as Thomas Davis, Thomas E Davis.
 

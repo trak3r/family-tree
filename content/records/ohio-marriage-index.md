@@ -2,7 +2,7 @@
 title: "Ohio marriage index, Henschen and Associates"
 ---
 
-Kind: Index
+<p class="record-kind">Index</p>
 
 [Open the public record](https://hacourts.henschen.com/VitStats/)
 

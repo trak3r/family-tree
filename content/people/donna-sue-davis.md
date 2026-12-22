@@ -2,7 +2,7 @@
 title: "Donna Sue Davis"
 ---
 
-b. August 8, 1945
+<p class="lifespan">b. August 8, 1945</p>
 
 ```mermaid
 flowchart TB

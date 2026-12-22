@@ -2,7 +2,7 @@
 title: "Beth Reynolds"
 ---
 
-b. February 2, 1940
+<p class="lifespan">b. February 2, 1940</p>
 
 ```mermaid
 flowchart TB

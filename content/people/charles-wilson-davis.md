@@ -2,9 +2,9 @@
 title: "Charles Wilson Davis"
 ---
 
-October 19, 1923 – September 4, 1991
+<p class="lifespan">October 19, 1923 – September 4, 1991</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

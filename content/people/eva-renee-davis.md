@@ -2,7 +2,7 @@
 title: "Eva Renee Davis"
 ---
 
-b. May 30, 1998
+<p class="lifespan">b. May 30, 1998</p>
 
 Also recorded as Eva Davis.
 

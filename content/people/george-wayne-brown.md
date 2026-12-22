@@ -2,7 +2,7 @@
 title: "George Wayne Brown"
 ---
 
-b. May 15, 1937
+<p class="lifespan">b. May 15, 1937</p>
 
 ```mermaid
 flowchart TB

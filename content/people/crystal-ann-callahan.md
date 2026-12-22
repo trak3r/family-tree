@@ -2,7 +2,7 @@
 title: "Crystal Ann Callahan"
 ---
 
-Dates not recorded.
+<p class="lifespan">Dates not recorded.</p>
 
 ```mermaid
 flowchart TB

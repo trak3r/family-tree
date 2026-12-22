@@ -2,7 +2,7 @@
 title: "John Martin Foster"
 ---
 
-b. July 4, 1967
+<p class="lifespan">b. July 4, 1967</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "James Bailey"
 ---
 
-b. January 3, 1943
+<p class="lifespan">b. January 3, 1943</p>
 
 ```mermaid
 flowchart TB

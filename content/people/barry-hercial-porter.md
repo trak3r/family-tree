@@ -2,7 +2,7 @@
 title: "Barry Hercial Porter"
 ---
 
-October 2, 1955 – October 13, 1970
+<p class="lifespan">October 2, 1955 – October 13, 1970</p>
 
 ```mermaid
 flowchart TB

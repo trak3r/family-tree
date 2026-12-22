@@ -2,7 +2,7 @@
 title: "Thomas Davis (September 29, 1917 – February 2, 1972)"
 ---
 
-September 29, 1917 – February 2, 1972
+<p class="lifespan">September 29, 1917 – February 2, 1972</p>
 
 ```mermaid
 flowchart TB

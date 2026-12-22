@@ -2,9 +2,9 @@
 title: "Sara Lee Foster"
 ---
 
-April 25, 1985 – July 26, 1985
+<p class="lifespan">April 25, 1985 – July 26, 1985</p>
 
-Burial Place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
+Burial place: [[places/oak-grove|Oak Grove Cemetery, Delaware, Ohio]]
 
 ```mermaid
 flowchart TB

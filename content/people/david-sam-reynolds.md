@@ -2,9 +2,9 @@
 title: "David Sam Reynolds"
 ---
 
-May 20, 1947 – May 20, 1947
+<p class="lifespan">May 20, 1947 – May 20, 1947</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

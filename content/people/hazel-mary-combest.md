@@ -2,11 +2,11 @@
 title: "Hazel Mary Combest"
 ---
 
-November 2, 1928 – October 10, 2018
+<p class="lifespan">November 2, 1928 – October 10, 2018</p>
 
-Birth Place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
+Birth place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
 
-Burial Place: [[places/cedar-hill-bessemer|Cedar Hill Cemetery, Bessemer, Alabama]]
+Burial place: [[places/cedar-hill-bessemer|Cedar Hill Cemetery, Bessemer, Alabama]]
 
 ```mermaid
 flowchart TB

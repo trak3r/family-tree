@@ -2,9 +2,9 @@
 title: "Harriet Schimmel"
 ---
 
-October 8, 1878 – November 15, 1953
+<p class="lifespan">October 8, 1878 – November 15, 1953</p>
 
-Birth Place: [[places/germany|Germany]]
+Birth place: [[places/germany|Germany]]
 
 ```mermaid
 flowchart TB

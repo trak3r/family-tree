@@ -2,7 +2,7 @@
 title: "Crystal Combest Cliburn obituary, Chancellor Funeral Home, 2014"
 ---
 
-Kind: Obituary
+<p class="record-kind">Obituary</p>
 
 [Open the public record](https://www.chancellorfuneralhome.com/obituaries/crystal-cliburn)
 

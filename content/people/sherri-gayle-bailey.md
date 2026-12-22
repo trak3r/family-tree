@@ -2,7 +2,7 @@
 title: "Sherri Gayle Bailey"
 ---
 
-b. May 4, 1970
+<p class="lifespan">b. May 4, 1970</p>
 
 ```mermaid
 flowchart TB

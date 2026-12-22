@@ -2,7 +2,7 @@
 title: "Sandra Lee Tennancour"
 ---
 
-b. May 4, 1954
+<p class="lifespan">b. May 4, 1954</p>
 
 ```mermaid
 flowchart TB

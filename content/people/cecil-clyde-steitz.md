@@ -2,7 +2,7 @@
 title: "Cecil Clyde Steitz"
 ---
 
-1892 – 1969
+<p class="lifespan">1892 – 1969</p>
 
 ```mermaid
 flowchart TB

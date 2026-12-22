@@ -2,7 +2,7 @@
 title: "Candy Kay Wright"
 ---
 
-b. September 12, 1960
+<p class="lifespan">b. September 12, 1960</p>
 
 ```mermaid
 flowchart TB

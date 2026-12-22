@@ -2,7 +2,7 @@
 title: "Charles Micheal Davis"
 ---
 
-b. September 19, 1949
+<p class="lifespan">b. September 19, 1949</p>
 
 ```mermaid
 flowchart TB

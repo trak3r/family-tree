@@ -2,11 +2,11 @@
 title: "James Combest"
 ---
 
-May 22, 1839 – April 3, 1931
+<p class="lifespan">May 22, 1839 – April 3, 1931</p>
 
-Birth Place: [[places/dallas-county-alabama|Dallas County, Alabama]]
+Birth place: [[places/dallas-county-alabama|Dallas County, Alabama]]
 
-Burial Place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
+Burial place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
 
 Also recorded as James Madison Combest, James M Combest.
 

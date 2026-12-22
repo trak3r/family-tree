@@ -2,7 +2,7 @@
 title: "Glenda Ann Davis"
 ---
 
-b. July 14, 1951
+<p class="lifespan">b. July 14, 1951</p>
 
 ```mermaid
 flowchart TB

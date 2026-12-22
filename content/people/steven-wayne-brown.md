@@ -2,7 +2,7 @@
 title: "Steven Wayne Brown"
 ---
 
-b. June 19, 1968
+<p class="lifespan">b. June 19, 1968</p>
 
 ```mermaid
 flowchart TB

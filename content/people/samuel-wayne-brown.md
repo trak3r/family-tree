@@ -2,7 +2,7 @@
 title: "Samuel Wayne Brown Brown"
 ---
 
-Dates not recorded.
+<p class="lifespan">Dates not recorded.</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Stacy Lynn Foster"
 ---
 
-b. November 22, 1974
+<p class="lifespan">b. November 22, 1974</p>
 
 ```mermaid
 flowchart TB

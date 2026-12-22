@@ -2,7 +2,7 @@
 title: "Eliza J Thomas"
 ---
 
-1860 – 1921
+<p class="lifespan">1860 – 1921</p>
 
 ```mermaid
 flowchart TB

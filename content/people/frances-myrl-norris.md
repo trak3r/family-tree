@@ -2,9 +2,9 @@
 title: "Frances Myrl Norris"
 ---
 
-October 13, 1918 – July 12, 2000
+<p class="lifespan">October 13, 1918 – July 12, 2000</p>
 
-Burial Place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
+Burial place: [[places/dunning-cemetery|Dunning Cemetery, Marengo County, Alabama]]
 
 Also recorded as Frances M. Norris Combest, Frances Norris Combest.
 

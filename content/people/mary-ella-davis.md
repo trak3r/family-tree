@@ -2,7 +2,7 @@
 title: "Mary Ella Davis"
 ---
 
-b. September 15, 1928
+<p class="lifespan">b. September 15, 1928</p>
 
 ```mermaid
 flowchart TB

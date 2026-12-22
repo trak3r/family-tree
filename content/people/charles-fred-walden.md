@@ -2,7 +2,7 @@
 title: "Charles Fred Walden"
 ---
 
-b. September 29, 1954
+<p class="lifespan">b. September 29, 1954</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Marie Cecile Brown"
 ---
 
-b. April 22, 1947
+<p class="lifespan">b. April 22, 1947</p>
 
 Also recorded as Marie Brown.
 

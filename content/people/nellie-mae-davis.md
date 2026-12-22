@@ -2,7 +2,7 @@
 title: "Nellie Mae Davis"
 ---
 
-b. May 19, 1911
+<p class="lifespan">b. May 19, 1911</p>
 
 ```mermaid
 flowchart TB

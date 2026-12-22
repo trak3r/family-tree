@@ -2,7 +2,7 @@
 title: "Diana Lynn Reynolds"
 ---
 
-b. October 1, 1962
+<p class="lifespan">b. October 1, 1962</p>
 
 ```mermaid
 flowchart TB

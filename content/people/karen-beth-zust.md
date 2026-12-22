@@ -2,7 +2,7 @@
 title: "Karen Beth Zust"
 ---
 
-b. February 20, 1970
+<p class="lifespan">b. February 20, 1970</p>
 
 ```mermaid
 flowchart TB

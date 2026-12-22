@@ -2,7 +2,7 @@
 title: "Joe Duane Foster"
 ---
 
-March 27, 1928 – December 17, 1993
+<p class="lifespan">March 27, 1928 – December 17, 1993</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Donna Lynne Tennancour"
 ---
 
-b. January 24, 1952
+<p class="lifespan">b. January 24, 1952</p>
 
 ```mermaid
 flowchart TB

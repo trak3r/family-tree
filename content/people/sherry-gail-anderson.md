@@ -2,7 +2,7 @@
 title: "Sherry Gail Anderson"
 ---
 
-b. October 13, 1951
+<p class="lifespan">b. October 13, 1951</p>
 
 Also recorded as Gail Keele, Sherry Gail Anderson.
 

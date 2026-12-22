@@ -2,9 +2,9 @@
 title: "Thomas Davis (December 1874 – September 10, 1955)"
 ---
 
-December 1874 – September 10, 1955
+<p class="lifespan">December 1874 – September 10, 1955</p>
 
-Birth Place: [[places/wales|Wales]]
+Birth place: [[places/wales|Wales]]
 
 ```mermaid
 flowchart TB

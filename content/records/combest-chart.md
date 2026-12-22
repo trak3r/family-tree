@@ -2,7 +2,7 @@
 title: "Combes / Combest descendant chart"
 ---
 
-Kind: Chart
+<p class="record-kind">Chart</p>
 
 Family document. The photograph is not published.
 

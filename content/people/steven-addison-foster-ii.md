@@ -2,7 +2,7 @@
 title: "Steven Addison Foster II"
 ---
 
-b. December 14, 1978
+<p class="lifespan">b. December 14, 1978</p>
 
 ```mermaid
 flowchart TB

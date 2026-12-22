@@ -2,7 +2,7 @@
 title: "Amy Elizabeth Porter"
 ---
 
-b. October 1, 1985
+<p class="lifespan">b. October 1, 1985</p>
 
 ```mermaid
 flowchart TB

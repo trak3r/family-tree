@@ -2,11 +2,11 @@
 title: "Lottie Demarius Combest"
 ---
 
-February 28, 1916 – August 2, 2013
+<p class="lifespan">February 28, 1916 – August 2, 2013</p>
 
-Birth Place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
+Birth place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

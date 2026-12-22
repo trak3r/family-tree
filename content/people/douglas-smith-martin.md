@@ -2,7 +2,7 @@
 title: "Douglas Smith Martin"
 ---
 
-b. April 10, 1944
+<p class="lifespan">b. April 10, 1944</p>
 
 ```mermaid
 flowchart TB

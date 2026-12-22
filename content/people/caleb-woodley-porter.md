@@ -2,7 +2,7 @@
 title: "Caleb Woodley Porter"
 ---
 
-b. July 22, 1990
+<p class="lifespan">b. July 22, 1990</p>
 
 ```mermaid
 flowchart TB

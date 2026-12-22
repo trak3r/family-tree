@@ -2,7 +2,7 @@
 title: "Joseph Andrew Brown"
 ---
 
-1891 – 1967
+<p class="lifespan">1891 – 1967</p>
 
 ```mermaid
 flowchart TB

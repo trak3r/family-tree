@@ -2,7 +2,7 @@
 title: "Mischell Gean Bailey"
 ---
 
-b. November 18, 1968
+<p class="lifespan">b. November 18, 1968</p>
 
 ```mermaid
 flowchart TB

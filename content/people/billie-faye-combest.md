@@ -2,7 +2,7 @@
 title: "Billie Faye Combest"
 ---
 
-b. April 8, 1941
+<p class="lifespan">b. April 8, 1941</p>
 
 ```mermaid
 flowchart TB

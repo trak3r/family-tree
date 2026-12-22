@@ -2,7 +2,7 @@
 title: "William James Reynolds"
 ---
 
-b. June 24, 1935
+<p class="lifespan">b. June 24, 1935</p>
 
 ```mermaid
 flowchart TB

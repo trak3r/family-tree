@@ -2,7 +2,7 @@
 title: "Mary Louella Paterson"
 ---
 
-b. February 27, 1894
+<p class="lifespan">b. February 27, 1894</p>
 
 ```mermaid
 flowchart TB

@@ -2,9 +2,9 @@
 title: "Sam Davis Reynolds"
 ---
 
-March 2, 1908 – October 31, 1997
+<p class="lifespan">March 2, 1908 – October 31, 1997</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

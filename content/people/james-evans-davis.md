@@ -2,7 +2,7 @@
 title: "James Evans Davis"
 ---
 
-b. December 8, 1905
+<p class="lifespan">b. December 8, 1905</p>
 
 ```mermaid
 flowchart TB

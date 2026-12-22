@@ -2,7 +2,7 @@
 title: "Bernice Herron"
 ---
 
-November 25, 1915 – November 1968
+<p class="lifespan">November 25, 1915 – November 1968</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Dustin Davis Griffin"
 ---
 
-b. June 4, 1981
+<p class="lifespan">b. June 4, 1981</p>
 
 ```mermaid
 flowchart TB

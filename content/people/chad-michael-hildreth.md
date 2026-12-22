@@ -2,7 +2,7 @@
 title: "Chad Michael Hildreth"
 ---
 
-b. November 24, 1976
+<p class="lifespan">b. November 24, 1976</p>
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 title: "Rita Ann Stack Brown"
 ---
 
-1922 – 2011
+<p class="lifespan">1922 – 2011</p>
 
 Also recorded as Rita Brown.
 

@@ -2,7 +2,7 @@
 title: "Bessie Mae Combest"
 ---
 
-b. May 11, 1926
+<p class="lifespan">b. May 11, 1926</p>
 
 Also recorded as Bess Combest.
 

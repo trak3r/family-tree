@@ -2,7 +2,7 @@
 title: "Cheryl Davis"
 ---
 
-b. February 22, 1958
+<p class="lifespan">b. February 22, 1958</p>
 
 ```mermaid
 flowchart TB

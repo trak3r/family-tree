@@ -2,9 +2,9 @@
 title: "Willie Pleamon Griffin"
 ---
 
-April 16, 1952 – March 2, 1992
+<p class="lifespan">April 16, 1952 – March 2, 1992</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 ```mermaid
 flowchart TB

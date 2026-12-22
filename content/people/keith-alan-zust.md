@@ -2,7 +2,7 @@
 title: "Keith Alan Zust"
 ---
 
-b. October 11, 1974
+<p class="lifespan">b. October 11, 1974</p>
 
 ```mermaid
 flowchart TB

@@ -2,11 +2,11 @@
 title: "Demarius Lewis"
 ---
 
-November 9, 1845 – April 18, 1915
+<p class="lifespan">November 9, 1845 – April 18, 1915</p>
 
-Birth Place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
+Birth place: [[places/jasper-county-mississippi|Jasper County, Mississippi]]
 
-Burial Place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
+Burial place: [[places/hickory-grove|Hickory Grove, Jasper County, Mississippi]]
 
 Also recorded as Damaris Lewis Combest, Demarius Lewis.
 

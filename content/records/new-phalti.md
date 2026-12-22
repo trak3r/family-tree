@@ -2,7 +2,7 @@
 title: "New Phalti Cemetery transcription, Jasper County, Mississippi"
 ---
 
-Kind: Cemetery
+<p class="record-kind">Cemetery</p>
 
 [Open the public record](https://www.genealogytrails.com/miss/jasper/cemeteries/phaltinew.html)
 

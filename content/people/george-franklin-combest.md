@@ -2,9 +2,9 @@
 title: "George Franklin Combest"
 ---
 
-November 12, 1881 – May 24, 1971
+<p class="lifespan">November 12, 1881 – May 24, 1971</p>
 
-Burial Place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
+Burial place: [[places/rose-hill-twistwood|Rose Hill / Twistwood Cemetery, Jasper County, Mississippi]]
 
 Also recorded as George Combest.
 

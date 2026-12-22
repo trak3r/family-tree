@@ -2,7 +2,7 @@
 title: "Julia Mae Davis"
 ---
 
-b. October 22, 1939
+<p class="lifespan">b. October 22, 1939</p>
 
 ```mermaid
 flowchart TB

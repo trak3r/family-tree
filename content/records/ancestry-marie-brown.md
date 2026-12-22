@@ -2,7 +2,7 @@
 title: "Ancestry.com Marie Brown family tree, page 1 of 2"
 ---
 
-Kind: Compiled Tree
+<p class="record-kind">Compiled Tree</p>
 
 Printed February 17, 2012. Page 2 was not available.
 

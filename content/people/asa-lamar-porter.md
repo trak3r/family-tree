@@ -2,7 +2,7 @@
 title: "Asa Lamar Porter"
 ---
 
-b. July 21, 1992
+<p class="lifespan">b. July 21, 1992</p>
 
 ```mermaid
 flowchart TB

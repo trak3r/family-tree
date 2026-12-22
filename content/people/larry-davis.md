@@ -2,7 +2,7 @@
 title: "Larry Davis"
 ---
 
-b. August 1, 1946
+<p class="lifespan">b. August 1, 1946</p>
 
 ```mermaid
 flowchart TB

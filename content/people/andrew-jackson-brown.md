@@ -2,7 +2,7 @@
 title: "Andrew Jackson Brown"
 ---
 
-1855 – 1922
+<p class="lifespan">1855 – 1922</p>
 
 ```mermaid
 flowchart TB

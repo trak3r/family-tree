@@ -2,7 +2,7 @@
 title: "Pamela Joy Woodley"
 ---
 
-b. October 5, 1957
+<p class="lifespan">b. October 5, 1957</p>
 
 ```mermaid
 flowchart TB
