@@ -12,5 +12,6 @@ Checked December 22, 2026. Lists Davis, Hattie, born October 8, 1878, died Novem
 
 - [[people/harriet-schimmel|Harriet Schimmel]]
 - [[people/james-evans-davis|James Evans Davis]]
+- [[people/john-thomas-davis|John Thomas Davis]]
 - [[people/thomas-davis-wales|Thomas Davis (December 1874 – September 10, 1955)]]
 - [[people/thomas-davis-1917|Thomas Davis (September 29, 1917 – February 2, 1972)]]

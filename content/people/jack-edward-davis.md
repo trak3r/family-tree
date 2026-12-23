@@ -52,8 +52,18 @@ flowchart TB
 - [[people/robert-davis|Robert Davis]] (b. August 25, 1950)
 - [[people/timothy-andrew-davis|Timothy Andrew Davis]] (b. January 3, 1957)
 
+## Notes
+
+The handwritten Davis pedigree gives Jack Edward Davis, January 22, 1922 to March 23, 1958, son of John Thomas Davis and Mary Louella Paterson, married to Bessie Mae Combest on September 27, 1945. The Combes / Combest descendant chart gives the same dates and lists Larry Davis, Robert Davis, and Timothy Andrew Davis as their children. The family-tree placement notes call him Jack Davis and place him as the paternal grandfather in Larry Davis's line.
+
+Find a Grave memorial 207378862 gives January 23, 1922, born in Columbus, Franklin County, and March 22, 1958, died in Delaware, Delaware County, aged 36, buried at Sunset Cemetery in Galloway, Franklin County, Section 8 Lot 250 Space 3. It links no parents, spouse, or children. The memorial is one day later than the pedigree birth date and one day earlier than the pedigree death date. The tree keeps the pedigree dates. The same memorial links Jack to a 1930 census record, a 1940 census record, and an Ohio death record in Ancestry indexes. Those record texts were not read, so they do not yet confirm his household in 1930 or 1940, his parents' names, or the details on the death record beyond the memorial's Delaware death place.
+
 ## Sources
 
 - Chart: [[records/combest-chart|Combes / Combest descendant chart]] — family document, not published
 - Chart: [[records/davis-chart|Handwritten Davis pedigree]] — family document, not published
 - Notes: [[records/family-tree-notes|Family-tree placement notes]]
+- [Find a Grave memorial](https://www.findagrave.com/memorial/207378862/jack-edward-davis) — Find a Grave gives January 23, 1922, born in Columbus, Franklin County, and March 22, 1958, died in Delaware, Delaware County, buried at Sunset Cemetery in Galloway, Franklin County, Section 8 Lot 250 Space 3, with no family members linked.
+- [1930 census index](https://www.ancestry.com/search/collections/6224/records/72777428) — Linked from the Find a Grave memorial. The record text was not read.
+- [1940 census index](https://www.ancestry.com/search/collections/2442/records/31669725) — Linked from the Find a Grave memorial. The record text was not read.
+- [Ohio death record index](https://www.ancestry.com/search/collections/5763/records/2443113) — Linked from the Find a Grave memorial. The record text was not read.

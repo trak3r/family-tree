@@ -2,7 +2,7 @@
   "meta": {
     "title": "Davis Family Tree",
     "homePersonId": "thomas-edward-davis",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "notes": "Davis Family Tree compiled from family documents and later cemetery, obituary, and Find a Grave checks. Source photographs are not part of this public copy."
   },
   "sources": [
@@ -502,6 +502,29 @@
         "combest-chart",
         "davis-chart",
         "family-tree-notes"
+      ],
+      "notes": "The handwritten Davis pedigree gives Jack Edward Davis, January 22, 1922 to March 23, 1958, son of John Thomas Davis and Mary Louella Paterson, married to Bessie Mae Combest on September 27, 1945. The Combes / Combest descendant chart gives the same dates and lists Larry Davis, Robert Davis, and Timothy Andrew Davis as their children. The family-tree placement notes call him Jack Davis and place him as the paternal grandfather in Larry Davis's line.\n\nFind a Grave memorial 207378862 gives January 23, 1922, born in Columbus, Franklin County, and March 22, 1958, died in Delaware, Delaware County, aged 36, buried at Sunset Cemetery in Galloway, Franklin County, Section 8 Lot 250 Space 3. It links no parents, spouse, or children. The memorial is one day later than the pedigree birth date and one day earlier than the pedigree death date. The tree keeps the pedigree dates. The same memorial links Jack to a 1930 census record, a 1940 census record, and an Ohio death record in Ancestry indexes. Those record texts were not read, so they do not yet confirm his household in 1930 or 1940, his parents' names, or the details on the death record beyond the memorial's Delaware death place.",
+      "records": [
+        {
+          "title": "Find a Grave memorial",
+          "url": "https://www.findagrave.com/memorial/207378862/jack-edward-davis",
+          "fact": "Find a Grave gives January 23, 1922, born in Columbus, Franklin County, and March 22, 1958, died in Delaware, Delaware County, buried at Sunset Cemetery in Galloway, Franklin County, Section 8 Lot 250 Space 3, with no family members linked."
+        },
+        {
+          "title": "1930 census index",
+          "url": "https://www.ancestry.com/search/collections/6224/records/72777428",
+          "fact": "Linked from the Find a Grave memorial. The record text was not read."
+        },
+        {
+          "title": "1940 census index",
+          "url": "https://www.ancestry.com/search/collections/2442/records/31669725",
+          "fact": "Linked from the Find a Grave memorial. The record text was not read."
+        },
+        {
+          "title": "Ohio death record index",
+          "url": "https://www.ancestry.com/search/collections/5763/records/2443113",
+          "fact": "Linked from the Find a Grave memorial. The record text was not read."
+        }
       ]
     },
     {
@@ -1268,7 +1291,7 @@
       "birthPlaceId": "wales",
       "burialPlace": "Green Lawn Cemetery, Columbus, Ohio",
       "burialPlaceId": "green-lawn",
-      "notes": "The handwritten pedigree gives December 1874 to September 10, 1955, says he was from Wales, and names no parents. Later records identify a Franklin County household with Harriet, recorded as Hattie. Those records still name no father or mother.\n\nThe FamilySearch index for the 1900 census lists Thomas Davis as head, age 24, born December 1876 in Wales, father born in Wales, mother born in Wales, immigrated in 1885, and married an estimated 1894, in Milo, Columbus, Franklin County. Hattie is his wife, born October 1878 in Ohio, with her father and mother both born in Germany. Johnnie is their son, age 6, born in Ohio. The household also lists a sister-in-law indexed as Annie Shrumel. The FamilySearch marriage index lists Thomas Davis and Hattie Schimmel, married in 1894 in Franklinton, Columbus, Franklin County. The birth index for their son lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis. The 1910 census image says it is available after a login or a visit to a discovery center, and it was not opened. The marriage image and the birth image were not opened.\n\nThe 1910 census index lists Thomas as head in Columbus Ward 5, enumeration district 24, sheet 5B, age 35, estimated birth 1875 in Wales, immigrated in 1881, father and mother born in Wales. Hattie is his wife, age 32, born in Ohio. John T. is their son, age 14. James S. is their son, age 4. The father-in-law is indexed as John Schwind, age 60, born in Germany. The 1930 census index lists Thomas as head in Columbus, enumeration district 155, sheet 10B, age 55, estimated birth 1875 in Wales, immigrated in 1882, father and mother born in Wales. Hattie is his wife, age 51, born in Ohio. James is their son, age 24. Nellie is their daughter, age 18. The 1950 census index lists Thomas as head in Clinton Township, Franklin County, enumerated April 10, 1950, age 75, estimated birth 1875 in Wales, married, retired, and with citizenship status yes. Hattie is his wife, age 71, born in Ohio. James E. is their son, age 44, born in Ohio.\n\nThe Green Lawn transcription lists Thomas Davis, birth year 1873, died September 10, 1955, with the father's-name field blank. Find a Grave memorial 76435698 gives birth year 1873, death on September 10, 1955, and burial at Green Lawn Cemetery, and it links no family members. The Ohio History Connection death index lists Thomas Davis, died September 10, 1955, in Franklin County. Certificates from 1954 to 1970 can be viewed only on kiosk computers at the Ohio History Connection, so the certificate was not read. The Columbus News and Obituary Index lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A. The index entry has no obituary image or text, and the Dispatch text was not read.\n\nThe line stops here because no record read so far names his parents. The census indexes give only the parents' birthplaces. The cemetery transcription leaves the father blank. Find a Grave links no parents. The unread marriage image, the unread 1894 birth image, the 1910 census image, the 1955 death certificate, and the Dispatch obituary are the remaining records most likely to name an earlier generation. Other Davis households were left unattached because no record links them to this Thomas and Hattie.",
+      "notes": "The handwritten pedigree gives December 1874 to September 10, 1955, says he was from Wales, and names no parents. Later records identify a Franklin County household with Harriet, recorded as Hattie. Those records still name no father or mother.\n\nThe FamilySearch index for the 1900 census lists Thomas Davis as head, age 24, born December 1876 in Wales, father born in Wales, mother born in Wales, immigrated in 1885, and married an estimated 1894, in Milo, Columbus, Franklin County. Hattie is his wife, born October 1878 in Ohio, with her father and mother both born in Germany. Johnnie is their son, age 6, born in Ohio. The household also lists a sister-in-law indexed as Annie Shrumel. The FamilySearch marriage index lists Thomas Davis and Hattie Schimmel, married in 1894 in Franklinton, Columbus, Franklin County. The birth index for their son lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis. The 1910 census image says it is available after a login or a visit to a discovery center, and it was not opened. The marriage image and the birth image were not opened.\n\nThe 1910 census index lists Thomas as head in Columbus Ward 5, enumeration district 24, sheet 5B, age 35, estimated birth 1875 in Wales, immigrated in 1881, father and mother born in Wales. Hattie is his wife, age 32, born in Ohio. John T. is their son, age 14. James S. is their son, age 4. The father-in-law is indexed as John Schwind, age 60, born in Germany. The 1930 census index lists Thomas as head in Columbus, enumeration district 155, sheet 10B, age 55, estimated birth 1875 in Wales, immigrated in 1882, father and mother born in Wales. Hattie is his wife, age 51, born in Ohio. James is their son, age 24. Nellie is their daughter, age 18. The 1950 census index lists Thomas as head in Clinton Township, Franklin County, enumerated April 10, 1950, age 75, estimated birth 1875 in Wales, married, retired, and with citizenship status yes. Hattie is his wife, age 71, born in Ohio. James E. is their son, age 44, born in Ohio.\n\nThe Green Lawn transcription lists Thomas Davis, birth year 1873, died September 10, 1955, with the father's-name field blank. Find a Grave memorial 76435698 gives birth year 1873, death on September 10, 1955, and burial at Green Lawn Cemetery, and it links no family members. The Ohio History Connection death index lists Thomas Davis, died September 10, 1955, in Franklin County. Certificates from 1954 to 1970 can be viewed only on kiosk computers at the Ohio History Connection, so the certificate was not read. The Columbus News and Obituary Index lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A. The index entry has no obituary image or text, and the Dispatch text was not read.\n\nThe line stops here because no record read so far names his parents. The census indexes give only the parents' birthplaces. The cemetery transcription leaves the father blank. Find a Grave links no parents. The unread marriage image, the unread 1894 birth image, the 1910 census image, the 1955 death certificate, and the Dispatch obituary are the remaining records most likely to name an earlier generation. Other Davis households were left unattached because no record links them to this Thomas and Hattie.\n\nA December 23, 2026 check of Find a Grave memorial 76435698 found that it links this Thomas Davis to five Ancestry census records: the 1900, 1910, 1920, 1930, and 1950 censuses. The 1900, 1910, 1930, and 1950 indexes are the ones summarized above. The 1920 record, Ancestry collection 6061 record 76472225, was not read, so his 1920 age, address, household, and immigration entries are still unverified. The Green Lawn D transcription was rechecked on the same date: it lists Davis, Thomas, 1873 to September 10, 1955, and Davis, Hattie, October 8, 1878 to November 15, 1953, father Schimmel, John, and it still names no parent for Thomas. A Find a Grave search for Thomas Davis born in 1874 and died in 1955 returned Thomas G. Davis in Illinois and Thomas Napoleon Davis in Arkansas, not this Thomas, whose memorial gives birth year 1873.",
       "birthNote": "The tree keeps December 1874 from the handwritten pedigree. Green Lawn and Find a Grave give 1873. The 1900 census index gives December 1876 and age 24. The 1910 and 1930 indexes estimate 1875, and the 1950 index gives age 75 with an estimated birth of 1875. Immigration is 1885 on the 1900 index, 1881 on the 1910 index, and 1882 on the 1930 index.",
       "deathNote": "The pedigree, the Green Lawn transcription, Find a Grave, and the Ohio death index agree on September 10, 1955.",
       "records": [
@@ -1316,6 +1339,11 @@
           "title": "Columbus Dispatch obituary index, September 12, 1955",
           "url": "https://digital-collections.columbuslibrary.org/digital/collection/p16802coll35/id/357722",
           "fact": "The index lists a Thomas Davis obituary in the Columbus Dispatch on September 12, 1955, page 4A, and does not include the obituary text."
+        },
+        {
+          "title": "1920 census index",
+          "url": "https://www.ancestry.com/search/collections/6061/records/76472225",
+          "fact": "Linked from Find a Grave memorial 76435698. The record text was not read, so his 1920 age, address, household, and immigration entries are unverified."
         }
       ]
     },
@@ -1379,12 +1407,27 @@
       "sources": [
         "davis-chart"
       ],
-      "notes": "The handwritten pedigree gives December 21, 1894. The 1900 census index lists Johnnie Davis, son, age 6, born in Ohio. The 1910 census index lists John T. Davis, son, age 14, born in Ohio. The FamilySearch birth index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis, and gives no day or month. The birth image was not opened. The tree keeps the pedigree date.",
+      "notes": "The handwritten pedigree gives December 21, 1894. The 1900 census index lists Johnnie Davis, son, age 6, born in Ohio. The 1910 census index lists John T. Davis, son, age 14, born in Ohio. The FamilySearch birth index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis, and gives no day or month. The birth image was not opened. The tree keeps the pedigree date.\n\nThe pedigree gives his marriage to Mary Louella Paterson on June 7, 1916, and lists Jack Edward Davis, born January 22, 1922, and Mary Ella Davis, born September 15, 1928, in his line. James Evans Davis, Nellie Mae Davis, and the younger Thomas Davis are treated as children of Thomas Davis and Harriet Schimmel, not of John Thomas, because they were born before the 1916 marriage.\n\nNo death date, burial place, or Find a Grave memorial for John Thomas Davis was found in the December 23, 2026 checks. A Find a Grave search for John Thomas Davis born in 1894 in Ohio returned no matches. A search for John Davis born in 1894 in Franklin County returned John A. Davis, December 4, 1894 to June 23, 1960, at Pioneer Cemetery in Westerville, with no family members linked and a middle initial that is not Thomas, and John J. Davis, March 2, 1894 to November 29, 1948, at Alton Cemetery, whose parents are listed as Asa Davis and Mary Enterman Davis and whose spouse is listed as Lela C. Anderson Davis. Neither record was attached to this John Thomas. The Green Lawn transcription checked on the same date lists his father Thomas Davis, 1873 to September 10, 1955, and his mother Hattie Davis, October 8, 1878 to November 15, 1953, father John Schimmel, but it has no John Thomas Davis entry. His son Jack's Find a Grave memorial links Jack to 1930 and 1940 census records, but those texts were not read, so they do not yet confirm John Thomas's later household, occupation, or death.",
       "records": [
         {
           "title": "1894 birth index",
           "url": "https://www.familysearch.org/ark:/61903/1:1:X6HX-WVV",
           "fact": "The index lists John Thomas Davis, born in 1894 in Marion Township, Franklin County, father Thomas Davis, mother Hattie Davis."
+        },
+        {
+          "title": "Green Lawn transcription",
+          "url": "http://www.centralohiogravesearch.com/uploads/cem-greenlawn-d.htm",
+          "fact": "The transcription lists Thomas Davis, 1873 to September 10, 1955, and Hattie Davis, October 8, 1878 to November 15, 1953, father John Schimmel. It has no John Thomas Davis entry."
+        },
+        {
+          "title": "Find a Grave search, Ohio, born 1894",
+          "url": "https://www.findagrave.com/memorial/search?firstname=John+Thomas&lastname=Davis&birthyear=1894&locationId=state_37",
+          "fact": "The search for John Thomas Davis born in 1894 in Ohio returned no matches."
+        },
+        {
+          "title": "Find a Grave search, Franklin County, born 1894",
+          "url": "https://www.findagrave.com/memorial/search?firstname=John&lastname=Davis&birthyear=1894&locationId=county_2064",
+          "fact": "The search returned John A. Davis, December 4, 1894 to June 23, 1960, at Pioneer Cemetery in Westerville, with no family members linked, and John J. Davis, March 2, 1894 to November 29, 1948, at Alton Cemetery, parents Asa Davis and Mary Enterman Davis, spouse Lela C. Anderson Davis. Neither was attached to John Thomas Davis."
         }
       ]
     },
